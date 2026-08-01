@@ -3,6 +3,7 @@
 //   node scripts/build-dictionary.mjs
 
 import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { transliterate, indiceTonico, semAcento } from './translit.mjs';
@@ -26,6 +27,25 @@ const MOLDES_PROMPT = [
   'a picture of a {}',
 ];
 
+// Glosa em português, gerada por scripts/expand/build-glosses.mjs. Fica fora de
+// data/source/ porque este build varre aquela pasta esperando 5 ou 6 colunas.
+async function lerGlosas() {
+  const caminho = join(raiz, 'data', 'pt-glosses.tsv');
+  if (!existsSync(caminho)) return new Map();
+
+  const texto = await readFile(caminho, 'utf8');
+  const mapa = new Map();
+  for (const linha of texto.split('\n')) {
+    const limpa = linha.trim();
+    if (!limpa || limpa.startsWith('#')) continue;
+    const [en, pt] = limpa.split('\t');
+    // Célula vazia não pode virar pt: "" — o app usa `pt || en` como rótulo e
+    // string vazia é falsy mas não nullish, então renderizaria em branco.
+    if (en && pt?.trim()) mapa.set(en.trim(), pt.trim());
+  }
+  return mapa;
+}
+
 async function lerFontes() {
   const arquivos = (await readdir(dirFonte)).filter((f) => f.endsWith('.tsv')).sort();
   const linhas = [];
@@ -41,7 +61,7 @@ async function lerFontes() {
   return linhas;
 }
 
-function validar(linhas) {
+function validar(linhas, glosas) {
   const erros = [];
   const vistosEn = new Map();
   const entradas = [];
@@ -85,6 +105,8 @@ function validar(linhas) {
     entradas.push({
       id: en.replaceAll(' ', '_'),
       en,
+      // Chave ausente quando não há glosa; o app cai no rótulo em inglês.
+      ...(glosas.has(en) ? { pt: glosas.get(en) } : {}),
       ru,
       ru_acc: ruAcc,
       translit: transliterate(ruAcc, 'intl'),
@@ -107,7 +129,8 @@ function validar(linhas) {
 }
 
 const linhas = await lerFontes();
-const { entradas, erros, ignorados } = validar(linhas);
+const glosas = await lerGlosas();
+const { entradas, erros, ignorados } = validar(linhas, glosas);
 
 if (erros.length) {
   console.error(`\n${erros.length} problema(s) encontrado(s):\n`);
@@ -135,6 +158,7 @@ await writeFile(join(dirSaida, 'dictionary.json'), JSON.stringify(saida, null, 2
 const verificadas = entradas.filter((e) => e.verified).length;
 console.log(`✓ ${entradas.length} entradas em ${Object.keys(porCategoria).length} categorias`);
 console.log(`  ${verificadas} conferidas à mão, ${entradas.length - verificadas} importadas`);
+console.log(`  ${entradas.filter((e) => e.pt).length} com glosa em português`);
 if (ignorados) console.log(`  ${ignorados} ambíguas fora (use --incluir-ambiguos para somar)`);
 console.log(`✓ ${entradas.length * MOLDES_PROMPT.length} prompts para gerar embeddings`);
 console.log('→ dist/dictionary.json');

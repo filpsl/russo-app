@@ -63,6 +63,31 @@ qual dos dois você apontou.
 }
 ```
 
+### Glosa em português
+
+```bash
+node scripts/expand/build-glosses.mjs   # -> data/pt-glosses.tsv
+```
+
+O dicionário é `en → ru`; `translit_pt` é **pronúncia, não tradução** (`сту́л`
+vira `stúl`, não "cadeira"). A glosa vem do mesmo Wiktionary, aproveitando as
+páginas já em cache — a resposta que traz `{{t+|ru|...}}` traz `{{t+|pt|...}}`.
+
+Fica em `data/pt-glosses.tsv`, **fora de `data/source/`**, que o build varre
+inteiro esperando 5 ou 6 colunas. Isso também evita reescrever as 612 entradas
+curadas e deixa a glosa regerável sem tocar no vocabulário.
+
+Cobertura de 93%. Entradas sem glosa **não recebem a chave `pt`** no JSON —
+nunca `pt: ""`, que é falsy mas não nullish e faria `pt ?? en` renderizar em
+branco. O app cai no rótulo em inglês.
+
+Verbetes grandes (`dog`, `egg`, `water`) movem as traduções para uma subpágina
+e deixam só `{{see translation subpage}}`; o script segue o marcador. Sem isso a
+cobertura cai para 88% e perde justamente as palavras mais comuns.
+
+Vale a mesma ressalva de desambiguação da expansão russa: `chain` rendeu
+`cadeia`, que é a acepção abstrata, não a corrente física.
+
 ### `dist/embeddings.*`
 
 `Float32Array` / `Int8Array` row-major, uma linha L2-normalizada por entrada, na

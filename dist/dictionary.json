@@ -77,6 +77,7 @@
     {
       "id": "door",
       "en": "door",
+      "pt": "porta",
       "ru": "дверь",
       "ru_acc": "две́рь",
       "translit": "dvér'",
@@ -99,6 +100,7 @@
     {
       "id": "window",
       "en": "window",
+      "pt": "janela",
       "ru": "окно",
       "ru_acc": "окно́",
       "translit": "oknó",
@@ -121,6 +123,7 @@
     {
       "id": "wall",
       "en": "wall",
+      "pt": "muro",
       "ru": "стена",
       "ru_acc": "стена́",
       "translit": "stená",
@@ -143,6 +146,7 @@
     {
       "id": "floor",
       "en": "floor",
+      "pt": "piso",
       "ru": "пол",
       "ru_acc": "по́л",
       "translit": "pól",
@@ -165,6 +169,7 @@
     {
       "id": "ceiling",
       "en": "ceiling",
+      "pt": "teto",
       "ru": "потолок",
       "ru_acc": "потоло́к",
       "translit": "potolók",
@@ -187,6 +192,7 @@
     {
       "id": "roof",
       "en": "roof",
+      "pt": "telhado",
       "ru": "крыша",
       "ru_acc": "кры́ша",
       "translit": "krýsha",
@@ -209,6 +215,7 @@
     {
       "id": "stairs",
       "en": "stairs",
+      "pt": "escada",
       "ru": "лестница",
       "ru_acc": "ле́стница",
       "translit": "léstnitsa",
@@ -231,6 +238,7 @@
     {
       "id": "step",
       "en": "step",
+      "pt": "passo",
       "ru": "ступенька",
       "ru_acc": "ступе́нька",
       "translit": "stupén'ka",
@@ -275,6 +283,7 @@
     {
       "id": "kitchen",
       "en": "kitchen",
+      "pt": "cozinha",
       "ru": "кухня",
       "ru_acc": "ку́хня",
       "translit": "kúkhnya",
@@ -297,6 +306,7 @@
     {
       "id": "bathroom",
       "en": "bathroom",
+      "pt": "banheiro",
       "ru": "ванная",
       "ru_acc": "ва́нная",
       "translit": "vánnaya",
@@ -319,6 +329,7 @@
     {
       "id": "bedroom",
       "en": "bedroom",
+      "pt": "quarto",
       "ru": "спальня",
       "ru_acc": "спа́льня",
       "translit": "spál'nya",
@@ -341,6 +352,7 @@
     {
       "id": "living_room",
       "en": "living room",
+      "pt": "sala de estar",
       "ru": "гостиная",
       "ru_acc": "гости́ная",
       "translit": "gostínaya",
@@ -363,6 +375,7 @@
     {
       "id": "corridor",
       "en": "corridor",
+      "pt": "corredor",
       "ru": "коридор",
       "ru_acc": "коридо́р",
       "translit": "koridór",
@@ -385,6 +398,7 @@
     {
       "id": "balcony",
       "en": "balcony",
+      "pt": "sacada",
       "ru": "балкон",
       "ru_acc": "балко́н",
       "translit": "balkón",
@@ -407,6 +421,7 @@
     {
       "id": "attic",
       "en": "attic",
+      "pt": "sótão",
       "ru": "чердак",
       "ru_acc": "черда́к",
       "translit": "cherdák",
@@ -429,6 +444,7 @@
     {
       "id": "basement",
       "en": "basement",
+      "pt": "porão",
       "ru": "подвал",
       "ru_acc": "подва́л",
       "translit": "podvál",
@@ -473,6 +489,7 @@
     {
       "id": "gate",
       "en": "gate",
+      "pt": "portão",
       "ru": "ворота",
       "ru_acc": "воро́та",
       "translit": "voróta",
@@ -495,6 +512,7 @@
     {
       "id": "fence",
       "en": "fence",
+      "pt": "cerca",
       "ru": "забор",
       "ru_acc": "забо́р",
       "translit": "zabór",
@@ -517,6 +535,7 @@
     {
       "id": "garage",
       "en": "garage",
+      "pt": "garagem",
       "ru": "гараж",
       "ru_acc": "гара́ж",
       "translit": "garázh",
@@ -539,6 +558,7 @@
     {
       "id": "garden",
       "en": "garden",
+      "pt": "jardim",
       "ru": "сад",
       "ru_acc": "са́д",
       "translit": "sád",
@@ -561,6 +581,7 @@
     {
       "id": "yard",
       "en": "yard",
+      "pt": "quintal",
       "ru": "двор",
       "ru_acc": "дво́р",
       "translit": "dvór",
@@ -583,6 +604,7 @@
     {
       "id": "chimney",
       "en": "chimney",
+      "pt": "chaminé",
       "ru": "труба",
       "ru_acc": "труба́",
       "translit": "trubá",
@@ -605,6 +627,7 @@
     {
       "id": "fireplace",
       "en": "fireplace",
+      "pt": "lareira",
       "ru": "камин",
       "ru_acc": "ками́н",
       "translit": "kamín",
@@ -627,6 +650,7 @@
     {
       "id": "table",
       "en": "table",
+      "pt": "mesa",
       "ru": "стол",
       "ru_acc": "сто́л",
       "translit": "stól",
@@ -649,6 +673,7 @@
     {
       "id": "desk",
       "en": "desk",
+      "pt": "escrivaninha",
       "ru": "письменный стол",
       "ru_acc": "пи́сьменный сто́л",
       "translit": "pís'mennyy stól",
@@ -671,6 +696,7 @@
     {
       "id": "chair",
       "en": "chair",
+      "pt": "cadeira",
       "ru": "стул",
       "ru_acc": "сту́л",
       "translit": "stúl",
@@ -693,6 +719,7 @@
     {
       "id": "armchair",
       "en": "armchair",
+      "pt": "poltrona",
       "ru": "кресло",
       "ru_acc": "кре́сло",
       "translit": "kréslo",
@@ -715,6 +742,7 @@
     {
       "id": "sofa",
       "en": "sofa",
+      "pt": "sofá",
       "ru": "диван",
       "ru_acc": "дива́н",
       "translit": "diván",
@@ -737,6 +765,7 @@
     {
       "id": "stool",
       "en": "stool",
+      "pt": "banquinho",
       "ru": "табурет",
       "ru_acc": "табуре́т",
       "translit": "taburét",
@@ -759,6 +788,7 @@
     {
       "id": "bench",
       "en": "bench",
+      "pt": "banco",
       "ru": "скамейка",
       "ru_acc": "скаме́йка",
       "translit": "skaméyka",
@@ -781,6 +811,7 @@
     {
       "id": "bed",
       "en": "bed",
+      "pt": "cama",
       "ru": "кровать",
       "ru_acc": "крова́ть",
       "translit": "krovát'",
@@ -803,6 +834,7 @@
     {
       "id": "bunk_bed",
       "en": "bunk bed",
+      "pt": "beliche",
       "ru": "двухъярусная кровать",
       "ru_acc": "двухъя́русная крова́ть",
       "translit": "dvukhyárusnaya krovát'",
@@ -825,6 +857,7 @@
     {
       "id": "crib",
       "en": "crib",
+      "pt": "berço",
       "ru": "колыбель",
       "ru_acc": "колыбе́ль",
       "translit": "kolybél'",
@@ -847,6 +880,7 @@
     {
       "id": "shelf",
       "en": "shelf",
+      "pt": "prateleira",
       "ru": "полка",
       "ru_acc": "по́лка",
       "translit": "pólka",
@@ -869,6 +903,7 @@
     {
       "id": "bookshelf",
       "en": "bookshelf",
+      "pt": "estante",
       "ru": "книжная полка",
       "ru_acc": "кни́жная по́лка",
       "translit": "knízhnaya pólka",
@@ -891,6 +926,7 @@
     {
       "id": "bookcase",
       "en": "bookcase",
+      "pt": "estante",
       "ru": "книжный шкаф",
       "ru_acc": "кни́жный шка́ф",
       "translit": "knízhnyy shkáf",
@@ -913,6 +949,7 @@
     {
       "id": "wardrobe",
       "en": "wardrobe",
+      "pt": "guarda-roupa",
       "ru": "шкаф",
       "ru_acc": "шка́ф",
       "translit": "shkáf",
@@ -935,6 +972,7 @@
     {
       "id": "closet",
       "en": "closet",
+      "pt": "guarda-roupas",
       "ru": "гардероб",
       "ru_acc": "гардеро́б",
       "translit": "garderób",
@@ -957,6 +995,7 @@
     {
       "id": "drawer",
       "en": "drawer",
+      "pt": "gaveta",
       "ru": "ящик",
       "ru_acc": "я́щик",
       "translit": "yáshchik",
@@ -979,6 +1018,7 @@
     {
       "id": "chest_of_drawers",
       "en": "chest of drawers",
+      "pt": "gaveteiro",
       "ru": "комод",
       "ru_acc": "комо́д",
       "translit": "komód",
@@ -1001,6 +1041,7 @@
     {
       "id": "nightstand",
       "en": "nightstand",
+      "pt": "criado-mudo",
       "ru": "тумбочка",
       "ru_acc": "ту́мбочка",
       "translit": "túmbochka",
@@ -1023,6 +1064,7 @@
     {
       "id": "coffee_table",
       "en": "coffee table",
+      "pt": "mesa de centro",
       "ru": "журнальный столик",
       "ru_acc": "журна́льный сто́лик",
       "translit": "zhurnál'nyy stólik",
@@ -1045,6 +1087,7 @@
     {
       "id": "mirror",
       "en": "mirror",
+      "pt": "espelho",
       "ru": "зеркало",
       "ru_acc": "зе́ркало",
       "translit": "zérkalo",
@@ -1067,6 +1110,7 @@
     {
       "id": "carpet",
       "en": "carpet",
+      "pt": "carpete",
       "ru": "ковёр",
       "ru_acc": "ковёр",
       "translit": "kovyór",
@@ -1089,6 +1133,7 @@
     {
       "id": "rug",
       "en": "rug",
+      "pt": "tapete",
       "ru": "коврик",
       "ru_acc": "ко́врик",
       "translit": "kóvrik",
@@ -1111,6 +1156,7 @@
     {
       "id": "curtain",
       "en": "curtain",
+      "pt": "cortina",
       "ru": "штора",
       "ru_acc": "што́ра",
       "translit": "shtóra",
@@ -1155,6 +1201,7 @@
     {
       "id": "lamp",
       "en": "lamp",
+      "pt": "luminária",
       "ru": "лампа",
       "ru_acc": "ла́мпа",
       "translit": "lámpa",
@@ -1177,6 +1224,7 @@
     {
       "id": "floor_lamp",
       "en": "floor lamp",
+      "pt": "candeeiro de pé",
       "ru": "торшер",
       "ru_acc": "торше́р",
       "translit": "torshér",
@@ -1199,6 +1247,7 @@
     {
       "id": "chandelier",
       "en": "chandelier",
+      "pt": "lustre",
       "ru": "люстра",
       "ru_acc": "лю́стра",
       "translit": "lyústra",
@@ -1221,6 +1270,7 @@
     {
       "id": "light_bulb",
       "en": "light bulb",
+      "pt": "lâmpada",
       "ru": "лампочка",
       "ru_acc": "ла́мпочка",
       "translit": "lámpochka",
@@ -1243,6 +1293,7 @@
     {
       "id": "candle",
       "en": "candle",
+      "pt": "vela",
       "ru": "свеча",
       "ru_acc": "свеча́",
       "translit": "svechá",
@@ -1265,6 +1316,7 @@
     {
       "id": "candlestick",
       "en": "candlestick",
+      "pt": "castiçal",
       "ru": "подсвечник",
       "ru_acc": "подсве́чник",
       "translit": "podsvéchnik",
@@ -1287,6 +1339,7 @@
     {
       "id": "lantern",
       "en": "lantern",
+      "pt": "lanterna",
       "ru": "фонарь",
       "ru_acc": "фона́рь",
       "translit": "fonár'",
@@ -1309,6 +1362,7 @@
     {
       "id": "flashlight",
       "en": "flashlight",
+      "pt": "lanterna",
       "ru": "фонарик",
       "ru_acc": "фона́рик",
       "translit": "fonárik",
@@ -1331,6 +1385,7 @@
     {
       "id": "switch",
       "en": "switch",
+      "pt": "interruptor",
       "ru": "выключатель",
       "ru_acc": "выключа́тель",
       "translit": "vyklyuchátel'",
@@ -1353,6 +1408,7 @@
     {
       "id": "socket",
       "en": "socket",
+      "pt": "tomada",
       "ru": "розетка",
       "ru_acc": "розе́тка",
       "translit": "rozétka",
@@ -1375,6 +1431,7 @@
     {
       "id": "plug",
       "en": "plug",
+      "pt": "plugue",
       "ru": "вилка",
       "ru_acc": "ви́лка",
       "translit": "vílka",
@@ -1397,6 +1454,7 @@
     {
       "id": "wire",
       "en": "wire",
+      "pt": "arame",
       "ru": "провод",
       "ru_acc": "про́вод",
       "translit": "próvod",
@@ -1419,6 +1477,7 @@
     {
       "id": "extension_cord",
       "en": "extension cord",
+      "pt": "extensão",
       "ru": "удлинитель",
       "ru_acc": "удлини́тель",
       "translit": "udlinítel'",
@@ -1441,6 +1500,7 @@
     {
       "id": "key",
       "en": "key",
+      "pt": "chave",
       "ru": "ключ",
       "ru_acc": "клю́ч",
       "translit": "klyúch",
@@ -1463,6 +1523,7 @@
     {
       "id": "lock",
       "en": "lock",
+      "pt": "fechadura",
       "ru": "замок",
       "ru_acc": "замо́к",
       "translit": "zamók",
@@ -1485,6 +1546,7 @@
     {
       "id": "handle",
       "en": "handle",
+      "pt": "cabo",
       "ru": "ручка",
       "ru_acc": "ру́чка",
       "translit": "rúchka",
@@ -1507,6 +1569,7 @@
     {
       "id": "doorbell",
       "en": "doorbell",
+      "pt": "campainha",
       "ru": "звонок",
       "ru_acc": "звоно́к",
       "translit": "zvonók",
@@ -1529,6 +1592,7 @@
     {
       "id": "peephole",
       "en": "peephole",
+      "pt": "olho mágico",
       "ru": "глазок",
       "ru_acc": "глазо́к",
       "translit": "glazók",
@@ -1551,6 +1615,7 @@
     {
       "id": "clock",
       "en": "clock",
+      "pt": "relógio",
       "ru": "часы",
       "ru_acc": "часы́",
       "translit": "chasý",
@@ -1573,6 +1638,7 @@
     {
       "id": "alarm_clock",
       "en": "alarm clock",
+      "pt": "despertador",
       "ru": "будильник",
       "ru_acc": "буди́льник",
       "translit": "budíl'nik",
@@ -1595,6 +1661,7 @@
     {
       "id": "picture",
       "en": "picture",
+      "pt": "figura",
       "ru": "картина",
       "ru_acc": "карти́на",
       "translit": "kartína",
@@ -1617,6 +1684,7 @@
     {
       "id": "poster",
       "en": "poster",
+      "pt": "cartaz",
       "ru": "плакат",
       "ru_acc": "плака́т",
       "translit": "plakát",
@@ -1639,6 +1707,7 @@
     {
       "id": "photograph",
       "en": "photograph",
+      "pt": "fotografia",
       "ru": "фотография",
       "ru_acc": "фотогра́фия",
       "translit": "fotográfiya",
@@ -1661,6 +1730,7 @@
     {
       "id": "frame",
       "en": "frame",
+      "pt": "estrutura",
       "ru": "рамка",
       "ru_acc": "ра́мка",
       "translit": "rámka",
@@ -1683,6 +1753,7 @@
     {
       "id": "vase",
       "en": "vase",
+      "pt": "vaso",
       "ru": "ваза",
       "ru_acc": "ва́за",
       "translit": "váza",
@@ -1705,6 +1776,7 @@
     {
       "id": "flowerpot",
       "en": "flowerpot",
+      "pt": "vaso de flores",
       "ru": "горшок",
       "ru_acc": "горшо́к",
       "translit": "gorshók",
@@ -1727,6 +1799,7 @@
     {
       "id": "statue",
       "en": "statue",
+      "pt": "estátua",
       "ru": "статуя",
       "ru_acc": "ста́туя",
       "translit": "státuya",
@@ -1749,6 +1822,7 @@
     {
       "id": "aquarium",
       "en": "aquarium",
+      "pt": "aquário",
       "ru": "аквариум",
       "ru_acc": "аква́риум",
       "translit": "akvárium",
@@ -1771,6 +1845,7 @@
     {
       "id": "pillow",
       "en": "pillow",
+      "pt": "travesseiro",
       "ru": "подушка",
       "ru_acc": "поду́шка",
       "translit": "podúshka",
@@ -1793,6 +1868,7 @@
     {
       "id": "blanket",
       "en": "blanket",
+      "pt": "cobertor",
       "ru": "одеяло",
       "ru_acc": "одея́ло",
       "translit": "odeyálo",
@@ -1815,6 +1891,7 @@
     {
       "id": "sheet",
       "en": "sheet",
+      "pt": "folha",
       "ru": "простыня",
       "ru_acc": "простыня́",
       "translit": "prostynyá",
@@ -1837,6 +1914,7 @@
     {
       "id": "mattress",
       "en": "mattress",
+      "pt": "colchão",
       "ru": "матрас",
       "ru_acc": "матра́с",
       "translit": "matrás",
@@ -1859,6 +1937,7 @@
     {
       "id": "bedspread",
       "en": "bedspread",
+      "pt": "colcha",
       "ru": "покрывало",
       "ru_acc": "покрыва́ло",
       "translit": "pokryválo",
@@ -1881,6 +1960,7 @@
     {
       "id": "towel",
       "en": "towel",
+      "pt": "toalha",
       "ru": "полотенце",
       "ru_acc": "полоте́нце",
       "translit": "poloténtse",
@@ -1903,6 +1983,7 @@
     {
       "id": "bathtub",
       "en": "bathtub",
+      "pt": "banheira",
       "ru": "ванна",
       "ru_acc": "ва́нна",
       "translit": "vánna",
@@ -1925,6 +2006,7 @@
     {
       "id": "shower",
       "en": "shower",
+      "pt": "aguaceiro",
       "ru": "душ",
       "ru_acc": "ду́ш",
       "translit": "dúsh",
@@ -1947,6 +2029,7 @@
     {
       "id": "sink",
       "en": "sink",
+      "pt": "pia",
       "ru": "раковина",
       "ru_acc": "ра́ковина",
       "translit": "rákovina",
@@ -1969,6 +2052,7 @@
     {
       "id": "toilet",
       "en": "toilet",
+      "pt": "lavatório",
       "ru": "туалет",
       "ru_acc": "туале́т",
       "translit": "tualét",
@@ -1991,6 +2075,7 @@
     {
       "id": "faucet",
       "en": "faucet",
+      "pt": "bica",
       "ru": "кран",
       "ru_acc": "кра́н",
       "translit": "krán",
@@ -2013,6 +2098,7 @@
     {
       "id": "soap",
       "en": "soap",
+      "pt": "sabão",
       "ru": "мыло",
       "ru_acc": "мы́ло",
       "translit": "mýlo",
@@ -2057,6 +2143,7 @@
     {
       "id": "toothbrush",
       "en": "toothbrush",
+      "pt": "escova de dentes",
       "ru": "зубная щётка",
       "ru_acc": "зубна́я щётка",
       "translit": "zubnáya shchótka",
@@ -2079,6 +2166,7 @@
     {
       "id": "toothpaste",
       "en": "toothpaste",
+      "pt": "pasta de dente",
       "ru": "зубная паста",
       "ru_acc": "зубна́я па́ста",
       "translit": "zubnáya pásta",
@@ -2101,6 +2189,7 @@
     {
       "id": "comb",
       "en": "comb",
+      "pt": "pente",
       "ru": "расчёска",
       "ru_acc": "расчёска",
       "translit": "raschóska",
@@ -2123,6 +2212,7 @@
     {
       "id": "hairbrush",
       "en": "hairbrush",
+      "pt": "escova de cabelo",
       "ru": "щётка для волос",
       "ru_acc": "щётка для воло́с",
       "translit": "shchótka dlya volós",
@@ -2145,6 +2235,7 @@
     {
       "id": "razor",
       "en": "razor",
+      "pt": "navalha",
       "ru": "бритва",
       "ru_acc": "бри́тва",
       "translit": "brítva",
@@ -2189,6 +2280,7 @@
     {
       "id": "scale",
       "en": "scale",
+      "pt": "escala",
       "ru": "весы",
       "ru_acc": "весы́",
       "translit": "vesý",
@@ -2211,6 +2303,7 @@
     {
       "id": "toilet_paper",
       "en": "toilet paper",
+      "pt": "papel higiênico",
       "ru": "туалетная бумага",
       "ru_acc": "туале́тная бума́га",
       "translit": "tualétnaya bumága",
@@ -2255,6 +2348,7 @@
     {
       "id": "broom",
       "en": "broom",
+      "pt": "vassoura",
       "ru": "метла",
       "ru_acc": "метла́",
       "translit": "metlá",
@@ -2277,6 +2371,7 @@
     {
       "id": "dustpan",
       "en": "dustpan",
+      "pt": "pá de lixo",
       "ru": "совок",
       "ru_acc": "сово́к",
       "translit": "sovók",
@@ -2299,6 +2394,7 @@
     {
       "id": "mop",
       "en": "mop",
+      "pt": "esfregão",
       "ru": "швабра",
       "ru_acc": "шва́бра",
       "translit": "shvábra",
@@ -2321,6 +2417,7 @@
     {
       "id": "bucket",
       "en": "bucket",
+      "pt": "balde",
       "ru": "ведро",
       "ru_acc": "ведро́",
       "translit": "vedró",
@@ -2343,6 +2440,7 @@
     {
       "id": "sponge",
       "en": "sponge",
+      "pt": "esponja",
       "ru": "губка",
       "ru_acc": "гу́бка",
       "translit": "gúbka",
@@ -2365,6 +2463,7 @@
     {
       "id": "rag",
       "en": "rag",
+      "pt": "farrapo",
       "ru": "тряпка",
       "ru_acc": "тря́пка",
       "translit": "tryápka",
@@ -2387,6 +2486,7 @@
     {
       "id": "vacuum_cleaner",
       "en": "vacuum cleaner",
+      "pt": "aspirador",
       "ru": "пылесос",
       "ru_acc": "пылесо́с",
       "translit": "pylesós",
@@ -2409,6 +2509,7 @@
     {
       "id": "washing_machine",
       "en": "washing machine",
+      "pt": "máquina de lavar roupa",
       "ru": "стиральная машина",
       "ru_acc": "стира́льная маши́на",
       "translit": "stirál'naya mashína",
@@ -2431,6 +2532,7 @@
     {
       "id": "dishwasher",
       "en": "dishwasher",
+      "pt": "lavalouça",
       "ru": "посудомоечная машина",
       "ru_acc": "посудомо́ечная маши́на",
       "translit": "posudomóyechnaya mashína",
@@ -2453,6 +2555,7 @@
     {
       "id": "iron",
       "en": "iron",
+      "pt": "ferro",
       "ru": "утюг",
       "ru_acc": "утю́г",
       "translit": "utyúg",
@@ -2475,6 +2578,7 @@
     {
       "id": "ironing_board",
       "en": "ironing board",
+      "pt": "tábua de passar roupa",
       "ru": "гладильная доска",
       "ru_acc": "глади́льная доска́",
       "translit": "gladíl'naya doská",
@@ -2519,6 +2623,7 @@
     {
       "id": "detergent",
       "en": "detergent",
+      "pt": "detergente",
       "ru": "моющее средство",
       "ru_acc": "мо́ющее сре́дство",
       "translit": "móyushcheye srédstvo",
@@ -2541,6 +2646,7 @@
     {
       "id": "fan",
       "en": "fan",
+      "pt": "leque",
       "ru": "вентилятор",
       "ru_acc": "вентиля́тор",
       "translit": "ventilyátor",
@@ -2563,6 +2669,7 @@
     {
       "id": "heater",
       "en": "heater",
+      "pt": "aquecedor",
       "ru": "обогреватель",
       "ru_acc": "обогрева́тель",
       "translit": "obogrevátel'",
@@ -2585,6 +2692,7 @@
     {
       "id": "air_conditioner",
       "en": "air conditioner",
+      "pt": "ar-condicionado",
       "ru": "кондиционер",
       "ru_acc": "кондиционе́р",
       "translit": "konditsionér",
@@ -2607,6 +2715,7 @@
     {
       "id": "radiator",
       "en": "radiator",
+      "pt": "irradiador",
       "ru": "батарея",
       "ru_acc": "батаре́я",
       "translit": "bataréya",
@@ -2629,6 +2738,7 @@
     {
       "id": "thermometer",
       "en": "thermometer",
+      "pt": "termômetro",
       "ru": "термометр",
       "ru_acc": "термо́метр",
       "translit": "termómetr",
@@ -2651,6 +2761,7 @@
     {
       "id": "umbrella",
       "en": "umbrella",
+      "pt": "guarda-chuva",
       "ru": "зонт",
       "ru_acc": "зо́нт",
       "translit": "zónt",
@@ -2673,6 +2784,7 @@
     {
       "id": "bag",
       "en": "bag",
+      "pt": "sacola",
       "ru": "сумка",
       "ru_acc": "су́мка",
       "translit": "súmka",
@@ -2695,6 +2807,7 @@
     {
       "id": "backpack",
       "en": "backpack",
+      "pt": "mochila",
       "ru": "рюкзак",
       "ru_acc": "рюкза́к",
       "translit": "ryukzák",
@@ -2717,6 +2830,7 @@
     {
       "id": "suitcase",
       "en": "suitcase",
+      "pt": "mala",
       "ru": "чемодан",
       "ru_acc": "чемода́н",
       "translit": "chemodán",
@@ -2739,6 +2853,7 @@
     {
       "id": "box",
       "en": "box",
+      "pt": "caixa",
       "ru": "коробка",
       "ru_acc": "коро́бка",
       "translit": "koróbka",
@@ -2761,6 +2876,7 @@
     {
       "id": "basket",
       "en": "basket",
+      "pt": "cesto",
       "ru": "корзина",
       "ru_acc": "корзи́на",
       "translit": "korzína",
@@ -2805,6 +2921,7 @@
     {
       "id": "bottle",
       "en": "bottle",
+      "pt": "garrafa",
       "ru": "бутылка",
       "ru_acc": "буты́лка",
       "translit": "butýlka",
@@ -2827,6 +2944,7 @@
     {
       "id": "can",
       "en": "can",
+      "pt": "lata",
       "ru": "консервная банка",
       "ru_acc": "консе́рвная ба́нка",
       "translit": "konsérvnaya bánka",
@@ -2849,6 +2967,7 @@
     {
       "id": "rope",
       "en": "rope",
+      "pt": "corda",
       "ru": "верёвка",
       "ru_acc": "верёвка",
       "translit": "veryóvka",
@@ -2871,6 +2990,7 @@
     {
       "id": "chain",
       "en": "chain",
+      "pt": "cadeia",
       "ru": "цепь",
       "ru_acc": "це́пь",
       "translit": "tsép'",
@@ -2893,6 +3013,7 @@
     {
       "id": "wallet",
       "en": "wallet",
+      "pt": "carteira",
       "ru": "кошелёк",
       "ru_acc": "кошелёк",
       "translit": "koshelyók",
@@ -2915,6 +3036,7 @@
     {
       "id": "purse",
       "en": "purse",
+      "pt": "moedeiro",
       "ru": "сумочка",
       "ru_acc": "су́мочка",
       "translit": "súmochka",
@@ -2937,6 +3059,7 @@
     {
       "id": "money",
       "en": "money",
+      "pt": "dinheiro",
       "ru": "деньги",
       "ru_acc": "де́ньги",
       "translit": "dén'gi",
@@ -2959,6 +3082,7 @@
     {
       "id": "coin",
       "en": "coin",
+      "pt": "moeda",
       "ru": "монета",
       "ru_acc": "моне́та",
       "translit": "monéta",
@@ -2981,6 +3105,7 @@
     {
       "id": "banknote",
       "en": "banknote",
+      "pt": "cédula",
       "ru": "банкнота",
       "ru_acc": "банкно́та",
       "translit": "banknóta",
@@ -3003,6 +3128,7 @@
     {
       "id": "credit_card",
       "en": "credit card",
+      "pt": "cartão de crédito",
       "ru": "кредитная карта",
       "ru_acc": "креди́тная ка́рта",
       "translit": "kredítnaya kárta",
@@ -3025,6 +3151,7 @@
     {
       "id": "ticket",
       "en": "ticket",
+      "pt": "bilhete",
       "ru": "билет",
       "ru_acc": "биле́т",
       "translit": "bilét",
@@ -3047,6 +3174,7 @@
     {
       "id": "gift",
       "en": "gift",
+      "pt": "presente",
       "ru": "подарок",
       "ru_acc": "пода́рок",
       "translit": "podárok",
@@ -3069,6 +3197,7 @@
     {
       "id": "balloon",
       "en": "balloon",
+      "pt": "balão",
       "ru": "воздушный шар",
       "ru_acc": "возду́шный ша́р",
       "translit": "vozdúshnyy shár",
@@ -3091,6 +3220,7 @@
     {
       "id": "toy",
       "en": "toy",
+      "pt": "brinquedo",
       "ru": "игрушка",
       "ru_acc": "игру́шка",
       "translit": "igrúshka",
@@ -3113,6 +3243,7 @@
     {
       "id": "doll",
       "en": "doll",
+      "pt": "boneca",
       "ru": "кукла",
       "ru_acc": "ку́кла",
       "translit": "kúkla",
@@ -3135,6 +3266,7 @@
     {
       "id": "teddy_bear",
       "en": "teddy bear",
+      "pt": "ursinho de pelúcia",
       "ru": "плюшевый мишка",
       "ru_acc": "плю́шевый ми́шка",
       "translit": "plyúshevyy míshka",
@@ -3157,6 +3289,7 @@
     {
       "id": "ball",
       "en": "ball",
+      "pt": "bola",
       "ru": "мяч",
       "ru_acc": "мя́ч",
       "translit": "myách",
@@ -3179,6 +3312,7 @@
     {
       "id": "kite",
       "en": "kite",
+      "pt": "milhafre",
       "ru": "воздушный змей",
       "ru_acc": "возду́шный зме́й",
       "translit": "vozdúshnyy zméy",
@@ -3201,6 +3335,7 @@
     {
       "id": "puzzle",
       "en": "puzzle",
+      "pt": "enigma",
       "ru": "пазл",
       "ru_acc": "па́зл",
       "translit": "pázl",
@@ -3223,6 +3358,7 @@
     {
       "id": "board_game",
       "en": "board game",
+      "pt": "jogo de tabuleiro",
       "ru": "настольная игра",
       "ru_acc": "насто́льная игра́",
       "translit": "nastól'naya igrá",
@@ -3289,6 +3425,7 @@
     {
       "id": "chess",
       "en": "chess",
+      "pt": "xadrez",
       "ru": "шахматы",
       "ru_acc": "ша́хматы",
       "translit": "shákhmaty",
@@ -3311,6 +3448,7 @@
     {
       "id": "plate",
       "en": "plate",
+      "pt": "prato",
       "ru": "тарелка",
       "ru_acc": "таре́лка",
       "translit": "tarélka",
@@ -3333,6 +3471,7 @@
     {
       "id": "bowl",
       "en": "bowl",
+      "pt": "tigela",
       "ru": "миска",
       "ru_acc": "ми́ска",
       "translit": "míska",
@@ -3355,6 +3494,7 @@
     {
       "id": "cup",
       "en": "cup",
+      "pt": "xícara",
       "ru": "чашка",
       "ru_acc": "ча́шка",
       "translit": "cháshka",
@@ -3377,6 +3517,7 @@
     {
       "id": "mug",
       "en": "mug",
+      "pt": "caneca",
       "ru": "кружка",
       "ru_acc": "кру́жка",
       "translit": "krúzhka",
@@ -3399,6 +3540,7 @@
     {
       "id": "glass",
       "en": "glass",
+      "pt": "vidro",
       "ru": "стакан",
       "ru_acc": "стака́н",
       "translit": "stakán",
@@ -3421,6 +3563,7 @@
     {
       "id": "wine_glass",
       "en": "wine glass",
+      "pt": "taça",
       "ru": "бокал",
       "ru_acc": "бока́л",
       "translit": "bokál",
@@ -3443,6 +3586,7 @@
     {
       "id": "saucer",
       "en": "saucer",
+      "pt": "pires",
       "ru": "блюдце",
       "ru_acc": "блю́дце",
       "translit": "blyúdtse",
@@ -3465,6 +3609,7 @@
     {
       "id": "fork",
       "en": "fork",
+      "pt": "forcado",
       "ru": "вилка",
       "ru_acc": "ви́лка",
       "translit": "vílka",
@@ -3487,6 +3632,7 @@
     {
       "id": "knife",
       "en": "knife",
+      "pt": "faca",
       "ru": "нож",
       "ru_acc": "но́ж",
       "translit": "nózh",
@@ -3509,6 +3655,7 @@
     {
       "id": "spoon",
       "en": "spoon",
+      "pt": "colher",
       "ru": "ложка",
       "ru_acc": "ло́жка",
       "translit": "lózhka",
@@ -3531,6 +3678,7 @@
     {
       "id": "teaspoon",
       "en": "teaspoon",
+      "pt": "colher de chá",
       "ru": "чайная ложка",
       "ru_acc": "ча́йная ло́жка",
       "translit": "cháynaya lózhka",
@@ -3575,6 +3723,7 @@
     {
       "id": "pot",
       "en": "pot",
+      "pt": "pote",
       "ru": "кастрюля",
       "ru_acc": "кастрю́ля",
       "translit": "kastryúlya",
@@ -3597,6 +3746,7 @@
     {
       "id": "frying_pan",
       "en": "frying pan",
+      "pt": "frigideira",
       "ru": "сковорода",
       "ru_acc": "сковорода́",
       "translit": "skovorodá",
@@ -3619,6 +3769,7 @@
     {
       "id": "kettle",
       "en": "kettle",
+      "pt": "chaleira",
       "ru": "чайник",
       "ru_acc": "ча́йник",
       "translit": "cháynik",
@@ -3641,6 +3792,7 @@
     {
       "id": "teapot",
       "en": "teapot",
+      "pt": "bule",
       "ru": "заварочный чайник",
       "ru_acc": "зава́рочный ча́йник",
       "translit": "zavárochnyy cháynik",
@@ -3663,6 +3815,7 @@
     {
       "id": "lid",
       "en": "lid",
+      "pt": "tampa",
       "ru": "крышка",
       "ru_acc": "кры́шка",
       "translit": "krýshka",
@@ -3685,6 +3838,7 @@
     {
       "id": "tray",
       "en": "tray",
+      "pt": "bandeja",
       "ru": "поднос",
       "ru_acc": "подно́с",
       "translit": "podnós",
@@ -3707,6 +3861,7 @@
     {
       "id": "cutting_board",
       "en": "cutting board",
+      "pt": "tábua de cortar",
       "ru": "разделочная доска",
       "ru_acc": "разде́лочная доска́",
       "translit": "razdélochnaya doská",
@@ -3729,6 +3884,7 @@
     {
       "id": "grater",
       "en": "grater",
+      "pt": "ralador",
       "ru": "тёрка",
       "ru_acc": "тёрка",
       "translit": "tyórka",
@@ -3751,6 +3907,7 @@
     {
       "id": "whisk",
       "en": "whisk",
+      "pt": "lapada",
       "ru": "венчик",
       "ru_acc": "ве́нчик",
       "translit": "vénchik",
@@ -3773,6 +3930,7 @@
     {
       "id": "ladle",
       "en": "ladle",
+      "pt": "concha",
       "ru": "половник",
       "ru_acc": "поло́вник",
       "translit": "polóvnik",
@@ -3795,6 +3953,7 @@
     {
       "id": "spatula",
       "en": "spatula",
+      "pt": "espátula",
       "ru": "лопатка",
       "ru_acc": "лопа́тка",
       "translit": "lopátka",
@@ -3817,6 +3976,7 @@
     {
       "id": "colander",
       "en": "colander",
+      "pt": "escorredor",
       "ru": "дуршлаг",
       "ru_acc": "дуршла́г",
       "translit": "durshlág",
@@ -3839,6 +3999,7 @@
     {
       "id": "can_opener",
       "en": "can opener",
+      "pt": "abridor de lata",
       "ru": "консервный нож",
       "ru_acc": "консе́рвный но́ж",
       "translit": "konsérvnyy nózh",
@@ -3861,6 +4022,7 @@
     {
       "id": "corkscrew",
       "en": "corkscrew",
+      "pt": "saca-rolhas",
       "ru": "штопор",
       "ru_acc": "што́пор",
       "translit": "shtópor",
@@ -3883,6 +4045,7 @@
     {
       "id": "rolling_pin",
       "en": "rolling pin",
+      "pt": "rolo da massa",
       "ru": "скалка",
       "ru_acc": "ска́лка",
       "translit": "skálka",
@@ -3905,6 +4068,7 @@
     {
       "id": "refrigerator",
       "en": "refrigerator",
+      "pt": "geladeira",
       "ru": "холодильник",
       "ru_acc": "холоди́льник",
       "translit": "kholodíl'nik",
@@ -3927,6 +4091,7 @@
     {
       "id": "freezer",
       "en": "freezer",
+      "pt": "congelador",
       "ru": "морозильник",
       "ru_acc": "морози́льник",
       "translit": "morozíl'nik",
@@ -3949,6 +4114,7 @@
     {
       "id": "stove",
       "en": "stove",
+      "pt": "aquecedor",
       "ru": "плита",
       "ru_acc": "плита́",
       "translit": "plitá",
@@ -3971,6 +4137,7 @@
     {
       "id": "oven",
       "en": "oven",
+      "pt": "forno",
       "ru": "духовка",
       "ru_acc": "духо́вка",
       "translit": "dukhóvka",
@@ -3993,6 +4160,7 @@
     {
       "id": "microwave",
       "en": "microwave",
+      "pt": "micro-onda",
       "ru": "микроволновка",
       "ru_acc": "микроволно́вка",
       "translit": "mikrovolnóvka",
@@ -4015,6 +4183,7 @@
     {
       "id": "toaster",
       "en": "toaster",
+      "pt": "torradeira",
       "ru": "тостер",
       "ru_acc": "то́стер",
       "translit": "tóster",
@@ -4037,6 +4206,7 @@
     {
       "id": "blender",
       "en": "blender",
+      "pt": "liquidificador",
       "ru": "блендер",
       "ru_acc": "бле́ндер",
       "translit": "blénder",
@@ -4103,6 +4273,7 @@
     {
       "id": "juicer",
       "en": "juicer",
+      "pt": "espremedor",
       "ru": "соковыжималка",
       "ru_acc": "соковыжима́лка",
       "translit": "sokovyzhimálka",
@@ -4125,6 +4296,7 @@
     {
       "id": "napkin",
       "en": "napkin",
+      "pt": "guardanapo",
       "ru": "салфетка",
       "ru_acc": "салфе́тка",
       "translit": "salfétka",
@@ -4147,6 +4319,7 @@
     {
       "id": "tablecloth",
       "en": "tablecloth",
+      "pt": "toalha de mesa",
       "ru": "скатерть",
       "ru_acc": "ска́терть",
       "translit": "skátert'",
@@ -4169,6 +4342,7 @@
     {
       "id": "apron",
       "en": "apron",
+      "pt": "avental",
       "ru": "фартук",
       "ru_acc": "фа́ртук",
       "translit": "fártuk",
@@ -4213,6 +4387,7 @@
     {
       "id": "salt_shaker",
       "en": "salt shaker",
+      "pt": "saleiro",
       "ru": "солонка",
       "ru_acc": "соло́нка",
       "translit": "solónka",
@@ -4235,6 +4410,7 @@
     {
       "id": "straw",
       "en": "straw",
+      "pt": "palha",
       "ru": "соломинка",
       "ru_acc": "соло́минка",
       "translit": "solóminka",
@@ -4257,6 +4433,7 @@
     {
       "id": "bread",
       "en": "bread",
+      "pt": "pão",
       "ru": "хлеб",
       "ru_acc": "хле́б",
       "translit": "khléb",
@@ -4279,6 +4456,7 @@
     {
       "id": "loaf",
       "en": "loaf",
+      "pt": "pão",
       "ru": "батон",
       "ru_acc": "бато́н",
       "translit": "batón",
@@ -4301,6 +4479,7 @@
     {
       "id": "roll",
       "en": "roll",
+      "pt": "rolagem",
       "ru": "булочка",
       "ru_acc": "бу́лочка",
       "translit": "búlochka",
@@ -4323,6 +4502,7 @@
     {
       "id": "butter",
       "en": "butter",
+      "pt": "manteiga",
       "ru": "масло",
       "ru_acc": "ма́сло",
       "translit": "máslo",
@@ -4345,6 +4525,7 @@
     {
       "id": "cheese",
       "en": "cheese",
+      "pt": "queijo",
       "ru": "сыр",
       "ru_acc": "сы́р",
       "translit": "sýr",
@@ -4367,6 +4548,7 @@
     {
       "id": "egg",
       "en": "egg",
+      "pt": "ovo",
       "ru": "яйцо",
       "ru_acc": "яйцо́",
       "translit": "yaytsó",
@@ -4389,6 +4571,7 @@
     {
       "id": "milk",
       "en": "milk",
+      "pt": "leite",
       "ru": "молоко",
       "ru_acc": "молоко́",
       "translit": "molokó",
@@ -4411,6 +4594,7 @@
     {
       "id": "yogurt",
       "en": "yogurt",
+      "pt": "iogurte",
       "ru": "йогурт",
       "ru_acc": "йо́гурт",
       "translit": "yógurt",
@@ -4433,6 +4617,7 @@
     {
       "id": "cream",
       "en": "cream",
+      "pt": "creme",
       "ru": "сливки",
       "ru_acc": "сли́вки",
       "translit": "slívki",
@@ -4455,6 +4640,7 @@
     {
       "id": "sour_cream",
       "en": "sour cream",
+      "pt": "creme azedo",
       "ru": "сметана",
       "ru_acc": "смета́на",
       "translit": "smetána",
@@ -4477,6 +4663,7 @@
     {
       "id": "cottage_cheese",
       "en": "cottage cheese",
+      "pt": "cottage",
       "ru": "творог",
       "ru_acc": "творо́г",
       "translit": "tvoróg",
@@ -4499,6 +4686,7 @@
     {
       "id": "meat",
       "en": "meat",
+      "pt": "carne",
       "ru": "мясо",
       "ru_acc": "мя́со",
       "translit": "myáso",
@@ -4521,6 +4709,7 @@
     {
       "id": "beef",
       "en": "beef",
+      "pt": "carne de vaca",
       "ru": "говядина",
       "ru_acc": "говя́дина",
       "translit": "govyádina",
@@ -4543,6 +4732,7 @@
     {
       "id": "pork",
       "en": "pork",
+      "pt": "carne de porco",
       "ru": "свинина",
       "ru_acc": "свини́на",
       "translit": "svinína",
@@ -4565,6 +4755,7 @@
     {
       "id": "chicken",
       "en": "chicken",
+      "pt": "frango",
       "ru": "курица",
       "ru_acc": "ку́рица",
       "translit": "kúritsa",
@@ -4587,6 +4778,7 @@
     {
       "id": "fish",
       "en": "fish",
+      "pt": "peixe",
       "ru": "рыба",
       "ru_acc": "ры́ба",
       "translit": "rýba",
@@ -4609,6 +4801,7 @@
     {
       "id": "sausage",
       "en": "sausage",
+      "pt": "salsicha",
       "ru": "колбаса",
       "ru_acc": "колбаса́",
       "translit": "kolbasá",
@@ -4631,6 +4824,7 @@
     {
       "id": "ham",
       "en": "ham",
+      "pt": "póplite",
       "ru": "ветчина",
       "ru_acc": "ветчина́",
       "translit": "vetchiná",
@@ -4653,6 +4847,7 @@
     {
       "id": "bacon",
       "en": "bacon",
+      "pt": "toucinho defumado",
       "ru": "бекон",
       "ru_acc": "беко́н",
       "translit": "bekón",
@@ -4675,6 +4870,7 @@
     {
       "id": "soup",
       "en": "soup",
+      "pt": "sopa",
       "ru": "суп",
       "ru_acc": "су́п",
       "translit": "súp",
@@ -4697,6 +4893,7 @@
     {
       "id": "salad",
       "en": "salad",
+      "pt": "salada",
       "ru": "салат",
       "ru_acc": "сала́т",
       "translit": "salát",
@@ -4719,6 +4916,7 @@
     {
       "id": "sandwich",
       "en": "sandwich",
+      "pt": "sanduíche",
       "ru": "бутерброд",
       "ru_acc": "бутербро́д",
       "translit": "buterbród",
@@ -4741,6 +4939,7 @@
     {
       "id": "pizza",
       "en": "pizza",
+      "pt": "pizza",
       "ru": "пицца",
       "ru_acc": "пи́цца",
       "translit": "pítstsa",
@@ -4763,6 +4962,7 @@
     {
       "id": "pasta",
       "en": "pasta",
+      "pt": "massa",
       "ru": "макароны",
       "ru_acc": "макаро́ны",
       "translit": "makaróny",
@@ -4785,6 +4985,7 @@
     {
       "id": "rice",
       "en": "rice",
+      "pt": "arroz",
       "ru": "рис",
       "ru_acc": "ри́с",
       "translit": "rís",
@@ -4807,6 +5008,7 @@
     {
       "id": "buckwheat",
       "en": "buckwheat",
+      "pt": "trigo-mouro",
       "ru": "гречка",
       "ru_acc": "гре́чка",
       "translit": "gréchka",
@@ -4829,6 +5031,7 @@
     {
       "id": "potato",
       "en": "potato",
+      "pt": "batata",
       "ru": "картофель",
       "ru_acc": "карто́фель",
       "translit": "kartófel'",
@@ -4851,6 +5054,7 @@
     {
       "id": "porridge",
       "en": "porridge",
+      "pt": "mingau",
       "ru": "каша",
       "ru_acc": "ка́ша",
       "translit": "kásha",
@@ -4873,6 +5077,7 @@
     {
       "id": "pancake",
       "en": "pancake",
+      "pt": "panqueca",
       "ru": "блин",
       "ru_acc": "бли́н",
       "translit": "blín",
@@ -4895,6 +5100,7 @@
     {
       "id": "dumpling",
       "en": "dumpling",
+      "pt": "bolinho",
       "ru": "пельмень",
       "ru_acc": "пельме́нь",
       "translit": "pel'mén'",
@@ -4917,6 +5123,7 @@
     {
       "id": "pie",
       "en": "pie",
+      "pt": "tarte",
       "ru": "пирог",
       "ru_acc": "пиро́г",
       "translit": "piróg",
@@ -4939,6 +5146,7 @@
     {
       "id": "cake",
       "en": "cake",
+      "pt": "bolo",
       "ru": "торт",
       "ru_acc": "то́рт",
       "translit": "tórt",
@@ -4961,6 +5169,7 @@
     {
       "id": "cookie",
       "en": "cookie",
+      "pt": "biscoito",
       "ru": "печенье",
       "ru_acc": "пече́нье",
       "translit": "pechén'ye",
@@ -4983,6 +5192,7 @@
     {
       "id": "candy",
       "en": "candy",
+      "pt": "rebuçado",
       "ru": "конфета",
       "ru_acc": "конфе́та",
       "translit": "konféta",
@@ -5005,6 +5215,7 @@
     {
       "id": "chocolate",
       "en": "chocolate",
+      "pt": "chocolate",
       "ru": "шоколад",
       "ru_acc": "шокола́д",
       "translit": "shokolád",
@@ -5027,6 +5238,7 @@
     {
       "id": "ice_cream",
       "en": "ice cream",
+      "pt": "gelado",
       "ru": "мороженое",
       "ru_acc": "моро́женое",
       "translit": "morózhenoye",
@@ -5049,6 +5261,7 @@
     {
       "id": "jam",
       "en": "jam",
+      "pt": "geleia",
       "ru": "варенье",
       "ru_acc": "варе́нье",
       "translit": "varén'ye",
@@ -5071,6 +5284,7 @@
     {
       "id": "honey",
       "en": "honey",
+      "pt": "mel",
       "ru": "мёд",
       "ru_acc": "мёд",
       "translit": "myód",
@@ -5093,6 +5307,7 @@
     {
       "id": "sugar",
       "en": "sugar",
+      "pt": "açúcar",
       "ru": "сахар",
       "ru_acc": "са́хар",
       "translit": "sákhar",
@@ -5115,6 +5330,7 @@
     {
       "id": "salt",
       "en": "salt",
+      "pt": "sal",
       "ru": "соль",
       "ru_acc": "со́ль",
       "translit": "sól'",
@@ -5137,6 +5353,7 @@
     {
       "id": "pepper",
       "en": "pepper",
+      "pt": "pimenta",
       "ru": "перец",
       "ru_acc": "пе́рец",
       "translit": "pérets",
@@ -5159,6 +5376,7 @@
     {
       "id": "oil",
       "en": "oil",
+      "pt": "óleo",
       "ru": "масло",
       "ru_acc": "ма́сло",
       "translit": "máslo",
@@ -5181,6 +5399,7 @@
     {
       "id": "vinegar",
       "en": "vinegar",
+      "pt": "vinagre",
       "ru": "уксус",
       "ru_acc": "у́ксус",
       "translit": "úksus",
@@ -5203,6 +5422,7 @@
     {
       "id": "flour",
       "en": "flour",
+      "pt": "farinha",
       "ru": "мука",
       "ru_acc": "мука́",
       "translit": "muká",
@@ -5225,6 +5445,7 @@
     {
       "id": "apple",
       "en": "apple",
+      "pt": "maçã",
       "ru": "яблоко",
       "ru_acc": "я́блоко",
       "translit": "yábloko",
@@ -5247,6 +5468,7 @@
     {
       "id": "pear",
       "en": "pear",
+      "pt": "pera",
       "ru": "груша",
       "ru_acc": "гру́ша",
       "translit": "grúsha",
@@ -5269,6 +5491,7 @@
     {
       "id": "banana",
       "en": "banana",
+      "pt": "banana",
       "ru": "банан",
       "ru_acc": "бана́н",
       "translit": "banán",
@@ -5291,6 +5514,7 @@
     {
       "id": "orange",
       "en": "orange",
+      "pt": "laranjeira",
       "ru": "апельсин",
       "ru_acc": "апельси́н",
       "translit": "apel'sín",
@@ -5313,6 +5537,7 @@
     {
       "id": "tangerine",
       "en": "tangerine",
+      "pt": "tangerina",
       "ru": "мандарин",
       "ru_acc": "мандари́н",
       "translit": "mandarín",
@@ -5335,6 +5560,7 @@
     {
       "id": "lemon",
       "en": "lemon",
+      "pt": "limão",
       "ru": "лимон",
       "ru_acc": "лимо́н",
       "translit": "limón",
@@ -5357,6 +5583,7 @@
     {
       "id": "lime",
       "en": "lime",
+      "pt": "cal",
       "ru": "лайм",
       "ru_acc": "ла́йм",
       "translit": "láym",
@@ -5379,6 +5606,7 @@
     {
       "id": "grape",
       "en": "grape",
+      "pt": "uva",
       "ru": "виноград",
       "ru_acc": "виногра́д",
       "translit": "vinográd",
@@ -5401,6 +5629,7 @@
     {
       "id": "strawberry",
       "en": "strawberry",
+      "pt": "morango",
       "ru": "клубника",
       "ru_acc": "клубни́ка",
       "translit": "klubníka",
@@ -5423,6 +5652,7 @@
     {
       "id": "raspberry",
       "en": "raspberry",
+      "pt": "framboeseira",
       "ru": "малина",
       "ru_acc": "мали́на",
       "translit": "malína",
@@ -5445,6 +5675,7 @@
     {
       "id": "blueberry",
       "en": "blueberry",
+      "pt": "mirtilo",
       "ru": "черника",
       "ru_acc": "черни́ка",
       "translit": "cherníka",
@@ -5467,6 +5698,7 @@
     {
       "id": "cherry",
       "en": "cherry",
+      "pt": "cereja",
       "ru": "вишня",
       "ru_acc": "ви́шня",
       "translit": "víshnya",
@@ -5489,6 +5721,7 @@
     {
       "id": "peach",
       "en": "peach",
+      "pt": "pessegueiro",
       "ru": "персик",
       "ru_acc": "пе́рсик",
       "translit": "pérsik",
@@ -5511,6 +5744,7 @@
     {
       "id": "apricot",
       "en": "apricot",
+      "pt": "damasco",
       "ru": "абрикос",
       "ru_acc": "абрико́с",
       "translit": "abrikós",
@@ -5533,6 +5767,7 @@
     {
       "id": "plum",
       "en": "plum",
+      "pt": "ameixa",
       "ru": "слива",
       "ru_acc": "сли́ва",
       "translit": "slíva",
@@ -5555,6 +5790,7 @@
     {
       "id": "watermelon",
       "en": "watermelon",
+      "pt": "melancia",
       "ru": "арбуз",
       "ru_acc": "арбу́з",
       "translit": "arbúz",
@@ -5577,6 +5813,7 @@
     {
       "id": "melon",
       "en": "melon",
+      "pt": "melão",
       "ru": "дыня",
       "ru_acc": "ды́ня",
       "translit": "dýnya",
@@ -5599,6 +5836,7 @@
     {
       "id": "pineapple",
       "en": "pineapple",
+      "pt": "ananás",
       "ru": "ананас",
       "ru_acc": "анана́с",
       "translit": "ananás",
@@ -5621,6 +5859,7 @@
     {
       "id": "mango",
       "en": "mango",
+      "pt": "mangueira",
       "ru": "манго",
       "ru_acc": "ма́нго",
       "translit": "mángo",
@@ -5643,6 +5882,7 @@
     {
       "id": "avocado",
       "en": "avocado",
+      "pt": "abacate",
       "ru": "авокадо",
       "ru_acc": "авока́до",
       "translit": "avokádo",
@@ -5665,6 +5905,7 @@
     {
       "id": "kiwi",
       "en": "kiwi",
+      "pt": "quivi",
       "ru": "киви",
       "ru_acc": "ки́ви",
       "translit": "kívi",
@@ -5687,6 +5928,7 @@
     {
       "id": "coconut",
       "en": "coconut",
+      "pt": "coco",
       "ru": "кокос",
       "ru_acc": "коко́с",
       "translit": "kokós",
@@ -5709,6 +5951,7 @@
     {
       "id": "tomato",
       "en": "tomato",
+      "pt": "tomateiro",
       "ru": "помидор",
       "ru_acc": "помидо́р",
       "translit": "pomidór",
@@ -5731,6 +5974,7 @@
     {
       "id": "cucumber",
       "en": "cucumber",
+      "pt": "pepineiro",
       "ru": "огурец",
       "ru_acc": "огуре́ц",
       "translit": "oguréts",
@@ -5753,6 +5997,7 @@
     {
       "id": "carrot",
       "en": "carrot",
+      "pt": "cenoura",
       "ru": "морковь",
       "ru_acc": "морко́вь",
       "translit": "morkóv'",
@@ -5775,6 +6020,7 @@
     {
       "id": "onion",
       "en": "onion",
+      "pt": "cebola",
       "ru": "лук",
       "ru_acc": "лу́к",
       "translit": "lúk",
@@ -5797,6 +6043,7 @@
     {
       "id": "garlic",
       "en": "garlic",
+      "pt": "alho",
       "ru": "чеснок",
       "ru_acc": "чесно́к",
       "translit": "chesnók",
@@ -5819,6 +6066,7 @@
     {
       "id": "cabbage",
       "en": "cabbage",
+      "pt": "repolho",
       "ru": "капуста",
       "ru_acc": "капу́ста",
       "translit": "kapústa",
@@ -5841,6 +6089,7 @@
     {
       "id": "beet",
       "en": "beet",
+      "pt": "beterraba",
       "ru": "свёкла",
       "ru_acc": "свёкла",
       "translit": "svyókla",
@@ -5863,6 +6112,7 @@
     {
       "id": "pumpkin",
       "en": "pumpkin",
+      "pt": "abóbora",
       "ru": "тыква",
       "ru_acc": "ты́ква",
       "translit": "týkva",
@@ -5907,6 +6157,7 @@
     {
       "id": "eggplant",
       "en": "eggplant",
+      "pt": "berinjela",
       "ru": "баклажан",
       "ru_acc": "баклажа́н",
       "translit": "baklazhán",
@@ -5929,6 +6180,7 @@
     {
       "id": "bell_pepper",
       "en": "bell pepper",
+      "pt": "pimentão",
       "ru": "болгарский перец",
       "ru_acc": "болга́рский пе́рец",
       "translit": "bolgárskiy pérets",
@@ -5951,6 +6203,7 @@
     {
       "id": "broccoli",
       "en": "broccoli",
+      "pt": "brócolis",
       "ru": "брокколи",
       "ru_acc": "бро́кколи",
       "translit": "brókkoli",
@@ -5973,6 +6226,7 @@
     {
       "id": "lettuce",
       "en": "lettuce",
+      "pt": "alface",
       "ru": "салат",
       "ru_acc": "сала́т",
       "translit": "salát",
@@ -5995,6 +6249,7 @@
     {
       "id": "spinach",
       "en": "spinach",
+      "pt": "espinafre",
       "ru": "шпинат",
       "ru_acc": "шпина́т",
       "translit": "shpinát",
@@ -6017,6 +6272,7 @@
     {
       "id": "mushroom",
       "en": "mushroom",
+      "pt": "cogumelo",
       "ru": "гриб",
       "ru_acc": "гри́б",
       "translit": "gríb",
@@ -6061,6 +6317,7 @@
     {
       "id": "pea",
       "en": "pea",
+      "pt": "ervilha",
       "ru": "горох",
       "ru_acc": "горо́х",
       "translit": "gorókh",
@@ -6105,6 +6362,7 @@
     {
       "id": "nut",
       "en": "nut",
+      "pt": "noz",
       "ru": "орех",
       "ru_acc": "оре́х",
       "translit": "orékh",
@@ -6127,6 +6385,7 @@
     {
       "id": "water",
       "en": "water",
+      "pt": "água",
       "ru": "вода",
       "ru_acc": "вода́",
       "translit": "vodá",
@@ -6149,6 +6408,7 @@
     {
       "id": "tea",
       "en": "tea",
+      "pt": "folha de chá",
       "ru": "чай",
       "ru_acc": "ча́й",
       "translit": "cháy",
@@ -6171,6 +6431,7 @@
     {
       "id": "coffee",
       "en": "coffee",
+      "pt": "café",
       "ru": "кофе",
       "ru_acc": "ко́фе",
       "translit": "kófe",
@@ -6193,6 +6454,7 @@
     {
       "id": "juice",
       "en": "juice",
+      "pt": "sumo",
       "ru": "сок",
       "ru_acc": "со́к",
       "translit": "sók",
@@ -6215,6 +6477,7 @@
     {
       "id": "soda",
       "en": "soda",
+      "pt": "soda cáustica",
       "ru": "газировка",
       "ru_acc": "газиро́вка",
       "translit": "gaziróvka",
@@ -6237,6 +6500,7 @@
     {
       "id": "beer",
       "en": "beer",
+      "pt": "cerveja",
       "ru": "пиво",
       "ru_acc": "пи́во",
       "translit": "pívo",
@@ -6259,6 +6523,7 @@
     {
       "id": "wine",
       "en": "wine",
+      "pt": "vinho",
       "ru": "вино",
       "ru_acc": "вино́",
       "translit": "vinó",
@@ -6281,6 +6546,7 @@
     {
       "id": "vodka",
       "en": "vodka",
+      "pt": "vodca",
       "ru": "водка",
       "ru_acc": "во́дка",
       "translit": "vódka",
@@ -6303,6 +6569,7 @@
     {
       "id": "kvass",
       "en": "kvass",
+      "pt": "kvas",
       "ru": "квас",
       "ru_acc": "ква́с",
       "translit": "kvás",
@@ -6325,6 +6592,7 @@
     {
       "id": "compote",
       "en": "compote",
+      "pt": "compota",
       "ru": "компот",
       "ru_acc": "компо́т",
       "translit": "kompót",
@@ -6347,6 +6615,7 @@
     {
       "id": "shirt",
       "en": "shirt",
+      "pt": "camisa",
       "ru": "рубашка",
       "ru_acc": "руба́шка",
       "translit": "rubáshka",
@@ -6391,6 +6660,7 @@
     {
       "id": "blouse",
       "en": "blouse",
+      "pt": "blusa",
       "ru": "блузка",
       "ru_acc": "блу́зка",
       "translit": "blúzka",
@@ -6413,6 +6683,7 @@
     {
       "id": "sweater",
       "en": "sweater",
+      "pt": "malha",
       "ru": "свитер",
       "ru_acc": "сви́тер",
       "translit": "svíter",
@@ -6435,6 +6706,7 @@
     {
       "id": "hoodie",
       "en": "hoodie",
+      "pt": "moletom",
       "ru": "худи",
       "ru_acc": "ху́ди",
       "translit": "khúdi",
@@ -6457,6 +6729,7 @@
     {
       "id": "jacket",
       "en": "jacket",
+      "pt": "jaqueta",
       "ru": "куртка",
       "ru_acc": "ку́ртка",
       "translit": "kúrtka",
@@ -6479,6 +6752,7 @@
     {
       "id": "coat",
       "en": "coat",
+      "pt": "casaco",
       "ru": "пальто",
       "ru_acc": "пальто́",
       "translit": "pal'tó",
@@ -6501,6 +6775,7 @@
     {
       "id": "raincoat",
       "en": "raincoat",
+      "pt": "capa de chuva",
       "ru": "плащ",
       "ru_acc": "пла́щ",
       "translit": "pláshch",
@@ -6523,6 +6798,7 @@
     {
       "id": "fur_coat",
       "en": "fur coat",
+      "pt": "casaco de pele",
       "ru": "шуба",
       "ru_acc": "шу́ба",
       "translit": "shúba",
@@ -6567,6 +6843,7 @@
     {
       "id": "suit",
       "en": "suit",
+      "pt": "terno",
       "ru": "костюм",
       "ru_acc": "костю́м",
       "translit": "kostyúm",
@@ -6589,6 +6866,7 @@
     {
       "id": "dress",
       "en": "dress",
+      "pt": "vestido",
       "ru": "платье",
       "ru_acc": "пла́тье",
       "translit": "plát'ye",
@@ -6611,6 +6889,7 @@
     {
       "id": "skirt",
       "en": "skirt",
+      "pt": "saia",
       "ru": "юбка",
       "ru_acc": "ю́бка",
       "translit": "yúbka",
@@ -6655,6 +6934,7 @@
     {
       "id": "jeans",
       "en": "jeans",
+      "pt": "jeans",
       "ru": "джинсы",
       "ru_acc": "джи́нсы",
       "translit": "dzhínsy",
@@ -6677,6 +6957,7 @@
     {
       "id": "shorts",
       "en": "shorts",
+      "pt": "calção",
       "ru": "шорты",
       "ru_acc": "шо́рты",
       "translit": "shórty",
@@ -6699,6 +6980,7 @@
     {
       "id": "underwear",
       "en": "underwear",
+      "pt": "roupa de baixo",
       "ru": "бельё",
       "ru_acc": "бельё",
       "translit": "bel'yó",
@@ -6743,6 +7025,7 @@
     {
       "id": "tights",
       "en": "tights",
+      "pt": "meia-calça",
       "ru": "колготки",
       "ru_acc": "колго́тки",
       "translit": "kolgótki",
@@ -6765,6 +7048,7 @@
     {
       "id": "pajamas",
       "en": "pajamas",
+      "pt": "pijama",
       "ru": "пижама",
       "ru_acc": "пижа́ма",
       "translit": "pizháma",
@@ -6787,6 +7071,7 @@
     {
       "id": "bathrobe",
       "en": "bathrobe",
+      "pt": "roupão",
       "ru": "халат",
       "ru_acc": "хала́т",
       "translit": "khalát",
@@ -6809,6 +7094,7 @@
     {
       "id": "swimsuit",
       "en": "swimsuit",
+      "pt": "traje de banho",
       "ru": "купальник",
       "ru_acc": "купа́льник",
       "translit": "kupál'nik",
@@ -6941,6 +7227,7 @@
     {
       "id": "shoelace",
       "en": "shoelace",
+      "pt": "ataca",
       "ru": "шнурок",
       "ru_acc": "шнуро́к",
       "translit": "shnurók",
@@ -6963,6 +7250,7 @@
     {
       "id": "hat",
       "en": "hat",
+      "pt": "chapéu",
       "ru": "шляпа",
       "ru_acc": "шля́па",
       "translit": "shlyápa",
@@ -6985,6 +7273,7 @@
     {
       "id": "cap",
       "en": "cap",
+      "pt": "boné",
       "ru": "кепка",
       "ru_acc": "ке́пка",
       "translit": "képka",
@@ -7029,6 +7318,7 @@
     {
       "id": "scarf",
       "en": "scarf",
+      "pt": "cachecol",
       "ru": "шарф",
       "ru_acc": "ша́рф",
       "translit": "shárf",
@@ -7095,6 +7385,7 @@
     {
       "id": "belt",
       "en": "belt",
+      "pt": "cinto",
       "ru": "ремень",
       "ru_acc": "реме́нь",
       "translit": "remén'",
@@ -7161,6 +7452,7 @@
     {
       "id": "sunglasses",
       "en": "sunglasses",
+      "pt": "óculos de sol",
       "ru": "солнечные очки",
       "ru_acc": "со́лнечные очки́",
       "translit": "sólnechnyye ochkí",
@@ -7183,6 +7475,7 @@
     {
       "id": "watch",
       "en": "watch",
+      "pt": "relógio",
       "ru": "часы",
       "ru_acc": "часы́",
       "translit": "chasý",
@@ -7205,6 +7498,7 @@
     {
       "id": "ring",
       "en": "ring",
+      "pt": "anel",
       "ru": "кольцо",
       "ru_acc": "кольцо́",
       "translit": "kol'tsó",
@@ -7227,6 +7521,7 @@
     {
       "id": "earring",
       "en": "earring",
+      "pt": "brinco",
       "ru": "серьга",
       "ru_acc": "серьга́",
       "translit": "ser'gá",
@@ -7249,6 +7544,7 @@
     {
       "id": "necklace",
       "en": "necklace",
+      "pt": "colar",
       "ru": "ожерелье",
       "ru_acc": "ожере́лье",
       "translit": "ozherél'ye",
@@ -7271,6 +7567,7 @@
     {
       "id": "bracelet",
       "en": "bracelet",
+      "pt": "bracelete",
       "ru": "браслет",
       "ru_acc": "брасле́т",
       "translit": "braslét",
@@ -7293,6 +7590,7 @@
     {
       "id": "button",
       "en": "button",
+      "pt": "botão",
       "ru": "пуговица",
       "ru_acc": "пу́говица",
       "translit": "púgovitsa",
@@ -7337,6 +7635,7 @@
     {
       "id": "pocket",
       "en": "pocket",
+      "pt": "bolso",
       "ru": "карман",
       "ru_acc": "карма́н",
       "translit": "karmán",
@@ -7359,6 +7658,7 @@
     {
       "id": "needle",
       "en": "needle",
+      "pt": "agulha",
       "ru": "игла",
       "ru_acc": "игла́",
       "translit": "iglá",
@@ -7381,6 +7681,7 @@
     {
       "id": "thread",
       "en": "thread",
+      "pt": "fio",
       "ru": "нитка",
       "ru_acc": "ни́тка",
       "translit": "nítka",
@@ -7403,6 +7704,7 @@
     {
       "id": "scissors",
       "en": "scissors",
+      "pt": "tesoura",
       "ru": "ножницы",
       "ru_acc": "но́жницы",
       "translit": "nózhnitsy",
@@ -7447,6 +7749,7 @@
     {
       "id": "head",
       "en": "head",
+      "pt": "cabeça",
       "ru": "голова",
       "ru_acc": "голова́",
       "translit": "golová",
@@ -7469,6 +7772,7 @@
     {
       "id": "face",
       "en": "face",
+      "pt": "cara",
       "ru": "лицо",
       "ru_acc": "лицо́",
       "translit": "litsó",
@@ -7491,6 +7795,7 @@
     {
       "id": "hair",
       "en": "hair",
+      "pt": "pelo",
       "ru": "волосы",
       "ru_acc": "во́лосы",
       "translit": "vólosy",
@@ -7513,6 +7818,7 @@
     {
       "id": "eye",
       "en": "eye",
+      "pt": "olho",
       "ru": "глаз",
       "ru_acc": "гла́з",
       "translit": "gláz",
@@ -7535,6 +7841,7 @@
     {
       "id": "nose",
       "en": "nose",
+      "pt": "nariz",
       "ru": "нос",
       "ru_acc": "но́с",
       "translit": "nós",
@@ -7557,6 +7864,7 @@
     {
       "id": "mouth",
       "en": "mouth",
+      "pt": "boca",
       "ru": "рот",
       "ru_acc": "ро́т",
       "translit": "rót",
@@ -7579,6 +7887,7 @@
     {
       "id": "ear",
       "en": "ear",
+      "pt": "ouvido",
       "ru": "ухо",
       "ru_acc": "у́хо",
       "translit": "úkho",
@@ -7601,6 +7910,7 @@
     {
       "id": "tooth",
       "en": "tooth",
+      "pt": "dente",
       "ru": "зуб",
       "ru_acc": "зу́б",
       "translit": "zúb",
@@ -7623,6 +7933,7 @@
     {
       "id": "tongue",
       "en": "tongue",
+      "pt": "língua",
       "ru": "язык",
       "ru_acc": "язы́к",
       "translit": "yazýk",
@@ -7645,6 +7956,7 @@
     {
       "id": "neck",
       "en": "neck",
+      "pt": "pescoço",
       "ru": "шея",
       "ru_acc": "ше́я",
       "translit": "shéya",
@@ -7689,6 +8001,7 @@
     {
       "id": "arm",
       "en": "arm",
+      "pt": "braço",
       "ru": "рука",
       "ru_acc": "рука́",
       "translit": "ruká",
@@ -7711,6 +8024,7 @@
     {
       "id": "hand",
       "en": "hand",
+      "pt": "mão",
       "ru": "кисть",
       "ru_acc": "ки́сть",
       "translit": "kíst'",
@@ -7733,6 +8047,7 @@
     {
       "id": "finger",
       "en": "finger",
+      "pt": "dedo",
       "ru": "палец",
       "ru_acc": "па́лец",
       "translit": "pálets",
@@ -7755,6 +8070,7 @@
     {
       "id": "fingernail",
       "en": "fingernail",
+      "pt": "unha",
       "ru": "ноготь",
       "ru_acc": "но́готь",
       "translit": "nógot'",
@@ -7777,6 +8093,7 @@
     {
       "id": "leg",
       "en": "leg",
+      "pt": "perna",
       "ru": "нога",
       "ru_acc": "нога́",
       "translit": "nogá",
@@ -7799,6 +8116,7 @@
     {
       "id": "foot",
       "en": "foot",
+      "pt": "pé",
       "ru": "ступня",
       "ru_acc": "ступня́",
       "translit": "stupnyá",
@@ -7821,6 +8139,7 @@
     {
       "id": "knee",
       "en": "knee",
+      "pt": "joelho",
       "ru": "колено",
       "ru_acc": "коле́но",
       "translit": "koléno",
@@ -7843,6 +8162,7 @@
     {
       "id": "back",
       "en": "back",
+      "pt": "costas",
       "ru": "спина",
       "ru_acc": "спина́",
       "translit": "spiná",
@@ -7865,6 +8185,7 @@
     {
       "id": "chest",
       "en": "chest",
+      "pt": "baú",
       "ru": "грудь",
       "ru_acc": "гру́дь",
       "translit": "grúd'",
@@ -7887,6 +8208,7 @@
     {
       "id": "stomach",
       "en": "stomach",
+      "pt": "estômago",
       "ru": "живот",
       "ru_acc": "живо́т",
       "translit": "zhivót",
@@ -7909,6 +8231,7 @@
     {
       "id": "heart",
       "en": "heart",
+      "pt": "coração",
       "ru": "сердце",
       "ru_acc": "се́рдце",
       "translit": "sérdtse",
@@ -7931,6 +8254,7 @@
     {
       "id": "skin",
       "en": "skin",
+      "pt": "pele",
       "ru": "кожа",
       "ru_acc": "ко́жа",
       "translit": "kózha",
@@ -7953,6 +8277,7 @@
     {
       "id": "bone",
       "en": "bone",
+      "pt": "osso",
       "ru": "кость",
       "ru_acc": "ко́сть",
       "translit": "kóst'",
@@ -7975,6 +8300,7 @@
     {
       "id": "man",
       "en": "man",
+      "pt": "homem",
       "ru": "мужчина",
       "ru_acc": "мужчи́на",
       "translit": "muzhchína",
@@ -7997,6 +8323,7 @@
     {
       "id": "woman",
       "en": "woman",
+      "pt": "mulher",
       "ru": "женщина",
       "ru_acc": "же́нщина",
       "translit": "zhénshchina",
@@ -8019,6 +8346,7 @@
     {
       "id": "boy",
       "en": "boy",
+      "pt": "garoto",
       "ru": "мальчик",
       "ru_acc": "ма́льчик",
       "translit": "mál'chik",
@@ -8041,6 +8369,7 @@
     {
       "id": "girl",
       "en": "girl",
+      "pt": "garota",
       "ru": "девочка",
       "ru_acc": "де́вочка",
       "translit": "dévochka",
@@ -8063,6 +8392,7 @@
     {
       "id": "child",
       "en": "child",
+      "pt": "filho",
       "ru": "ребёнок",
       "ru_acc": "ребёнок",
       "translit": "rebyónok",
@@ -8085,6 +8415,7 @@
     {
       "id": "baby",
       "en": "baby",
+      "pt": "bebé",
       "ru": "младенец",
       "ru_acc": "младе́нец",
       "translit": "mladénets",
@@ -8107,6 +8438,7 @@
     {
       "id": "person",
       "en": "person",
+      "pt": "pessoa",
       "ru": "человек",
       "ru_acc": "челове́к",
       "translit": "chelovék",
@@ -8129,6 +8461,7 @@
     {
       "id": "family",
       "en": "family",
+      "pt": "família",
       "ru": "семья",
       "ru_acc": "семья́",
       "translit": "sem'yá",
@@ -8151,6 +8484,7 @@
     {
       "id": "friend",
       "en": "friend",
+      "pt": "amigo",
       "ru": "друг",
       "ru_acc": "дру́г",
       "translit": "drúg",
@@ -8173,6 +8507,7 @@
     {
       "id": "teacher",
       "en": "teacher",
+      "pt": "professor",
       "ru": "учитель",
       "ru_acc": "учи́тель",
       "translit": "uchítel'",
@@ -8195,6 +8530,7 @@
     {
       "id": "student",
       "en": "student",
+      "pt": "estudante",
       "ru": "студент",
       "ru_acc": "студе́нт",
       "translit": "studént",
@@ -8217,6 +8553,7 @@
     {
       "id": "doctor",
       "en": "doctor",
+      "pt": "doutor",
       "ru": "врач",
       "ru_acc": "вра́ч",
       "translit": "vrách",
@@ -8239,6 +8576,7 @@
     {
       "id": "engineer",
       "en": "engineer",
+      "pt": "engenheiro",
       "ru": "инженер",
       "ru_acc": "инжене́р",
       "translit": "inzhenér",
@@ -8261,6 +8599,7 @@
     {
       "id": "book",
       "en": "book",
+      "pt": "livro",
       "ru": "книга",
       "ru_acc": "кни́га",
       "translit": "kníga",
@@ -8283,6 +8622,7 @@
     {
       "id": "notebook",
       "en": "notebook",
+      "pt": "caderno",
       "ru": "тетрадь",
       "ru_acc": "тетра́дь",
       "translit": "tetrád'",
@@ -8305,6 +8645,7 @@
     {
       "id": "textbook",
       "en": "textbook",
+      "pt": "livro de texto",
       "ru": "учебник",
       "ru_acc": "уче́бник",
       "translit": "uchébnik",
@@ -8327,6 +8668,7 @@
     {
       "id": "dictionary",
       "en": "dictionary",
+      "pt": "dicionário",
       "ru": "словарь",
       "ru_acc": "слова́рь",
       "translit": "slovár'",
@@ -8349,6 +8691,7 @@
     {
       "id": "magazine",
       "en": "magazine",
+      "pt": "revista",
       "ru": "журнал",
       "ru_acc": "журна́л",
       "translit": "zhurnál",
@@ -8371,6 +8714,7 @@
     {
       "id": "newspaper",
       "en": "newspaper",
+      "pt": "jornal",
       "ru": "газета",
       "ru_acc": "газе́та",
       "translit": "gazéta",
@@ -8393,6 +8737,7 @@
     {
       "id": "paper",
       "en": "paper",
+      "pt": "papel",
       "ru": "бумага",
       "ru_acc": "бума́га",
       "translit": "bumága",
@@ -8415,6 +8760,7 @@
     {
       "id": "sheet_of_paper",
       "en": "sheet of paper",
+      "pt": "folha de papel",
       "ru": "лист",
       "ru_acc": "ли́ст",
       "translit": "líst",
@@ -8437,6 +8783,7 @@
     {
       "id": "page",
       "en": "page",
+      "pt": "página",
       "ru": "страница",
       "ru_acc": "страни́ца",
       "translit": "stranítsa",
@@ -8459,6 +8806,7 @@
     {
       "id": "pen",
       "en": "pen",
+      "pt": "curral",
       "ru": "ручка",
       "ru_acc": "ру́чка",
       "translit": "rúchka",
@@ -8481,6 +8829,7 @@
     {
       "id": "pencil",
       "en": "pencil",
+      "pt": "lápis",
       "ru": "карандаш",
       "ru_acc": "каранда́ш",
       "translit": "karandásh",
@@ -8503,6 +8852,7 @@
     {
       "id": "marker",
       "en": "marker",
+      "pt": "marco",
       "ru": "маркер",
       "ru_acc": "ма́ркер",
       "translit": "márker",
@@ -8525,6 +8875,7 @@
     {
       "id": "highlighter",
       "en": "highlighter",
+      "pt": "marcador fluorescente",
       "ru": "текстовыделитель",
       "ru_acc": "текстовыдели́тель",
       "translit": "tekstovydelítel'",
@@ -8547,6 +8898,7 @@
     {
       "id": "eraser",
       "en": "eraser",
+      "pt": "borracha",
       "ru": "ластик",
       "ru_acc": "ла́стик",
       "translit": "lástik",
@@ -8569,6 +8921,7 @@
     {
       "id": "pencil_sharpener",
       "en": "pencil sharpener",
+      "pt": "apontador",
       "ru": "точилка",
       "ru_acc": "точи́лка",
       "translit": "tochílka",
@@ -8591,6 +8944,7 @@
     {
       "id": "ruler",
       "en": "ruler",
+      "pt": "régua",
       "ru": "линейка",
       "ru_acc": "лине́йка",
       "translit": "linéyka",
@@ -8613,6 +8967,7 @@
     {
       "id": "compass",
       "en": "compass",
+      "pt": "bússola",
       "ru": "циркуль",
       "ru_acc": "ци́ркуль",
       "translit": "tsírkul'",
@@ -8635,6 +8990,7 @@
     {
       "id": "protractor",
       "en": "protractor",
+      "pt": "transferidor",
       "ru": "транспортир",
       "ru_acc": "транспорти́р",
       "translit": "transportír",
@@ -8657,6 +9013,7 @@
     {
       "id": "calculator",
       "en": "calculator",
+      "pt": "calculadora",
       "ru": "калькулятор",
       "ru_acc": "калькуля́тор",
       "translit": "kal'kulyátor",
@@ -8679,6 +9036,7 @@
     {
       "id": "glue",
       "en": "glue",
+      "pt": "cola",
       "ru": "клей",
       "ru_acc": "кле́й",
       "translit": "kléy",
@@ -8701,6 +9059,7 @@
     {
       "id": "tape",
       "en": "tape",
+      "pt": "fita",
       "ru": "скотч",
       "ru_acc": "ско́тч",
       "translit": "skótch",
@@ -8723,6 +9082,7 @@
     {
       "id": "stapler",
       "en": "stapler",
+      "pt": "grampeador",
       "ru": "степлер",
       "ru_acc": "сте́плер",
       "translit": "stépler",
@@ -8745,6 +9105,7 @@
     {
       "id": "paper_clip",
       "en": "paper clip",
+      "pt": "clipe",
       "ru": "скрепка",
       "ru_acc": "скре́пка",
       "translit": "skrépka",
@@ -8767,6 +9128,7 @@
     {
       "id": "folder",
       "en": "folder",
+      "pt": "pasta",
       "ru": "папка",
       "ru_acc": "па́пка",
       "translit": "pápka",
@@ -8789,6 +9151,7 @@
     {
       "id": "envelope",
       "en": "envelope",
+      "pt": "envelope",
       "ru": "конверт",
       "ru_acc": "конве́рт",
       "translit": "konvért",
@@ -8811,6 +9174,7 @@
     {
       "id": "stamp",
       "en": "stamp",
+      "pt": "pisada",
       "ru": "марка",
       "ru_acc": "ма́рка",
       "translit": "márka",
@@ -8833,6 +9197,7 @@
     {
       "id": "map",
       "en": "map",
+      "pt": "mapa",
       "ru": "карта",
       "ru_acc": "ка́рта",
       "translit": "kárta",
@@ -8855,6 +9220,7 @@
     {
       "id": "globe",
       "en": "globe",
+      "pt": "globo",
       "ru": "глобус",
       "ru_acc": "гло́бус",
       "translit": "glóbus",
@@ -8877,6 +9243,7 @@
     {
       "id": "blackboard",
       "en": "blackboard",
+      "pt": "lousa",
       "ru": "доска",
       "ru_acc": "доска́",
       "translit": "doská",
@@ -8899,6 +9266,7 @@
     {
       "id": "chalk",
       "en": "chalk",
+      "pt": "gesso",
       "ru": "мел",
       "ru_acc": "ме́л",
       "translit": "mél",
@@ -8921,6 +9289,7 @@
     {
       "id": "briefcase",
       "en": "briefcase",
+      "pt": "pasta",
       "ru": "портфель",
       "ru_acc": "портфе́ль",
       "translit": "portfél'",
@@ -8943,6 +9312,7 @@
     {
       "id": "pencil_case",
       "en": "pencil case",
+      "pt": "estojo",
       "ru": "пенал",
       "ru_acc": "пена́л",
       "translit": "penál",
@@ -8965,6 +9335,7 @@
     {
       "id": "diary",
       "en": "diary",
+      "pt": "diário",
       "ru": "дневник",
       "ru_acc": "дневни́к",
       "translit": "dnevník",
@@ -8987,6 +9358,7 @@
     {
       "id": "computer",
       "en": "computer",
+      "pt": "computador",
       "ru": "компьютер",
       "ru_acc": "компью́тер",
       "translit": "komp'yúter",
@@ -9009,6 +9381,7 @@
     {
       "id": "laptop",
       "en": "laptop",
+      "pt": "computador portátil",
       "ru": "ноутбук",
       "ru_acc": "ноутбу́к",
       "translit": "noutbúk",
@@ -9031,6 +9404,7 @@
     {
       "id": "monitor",
       "en": "monitor",
+      "pt": "monitor",
       "ru": "монитор",
       "ru_acc": "монито́р",
       "translit": "monitór",
@@ -9053,6 +9427,7 @@
     {
       "id": "screen",
       "en": "screen",
+      "pt": "anteparo",
       "ru": "экран",
       "ru_acc": "экра́н",
       "translit": "ekrán",
@@ -9075,6 +9450,7 @@
     {
       "id": "keyboard",
       "en": "keyboard",
+      "pt": "teclado",
       "ru": "клавиатура",
       "ru_acc": "клавиату́ра",
       "translit": "klaviatúra",
@@ -9097,6 +9473,7 @@
     {
       "id": "mouse",
       "en": "mouse",
+      "pt": "rato",
       "ru": "мышь",
       "ru_acc": "мы́шь",
       "translit": "mýsh'",
@@ -9119,6 +9496,7 @@
     {
       "id": "printer",
       "en": "printer",
+      "pt": "impressor",
       "ru": "принтер",
       "ru_acc": "при́нтер",
       "translit": "prínter",
@@ -9141,6 +9519,7 @@
     {
       "id": "scanner",
       "en": "scanner",
+      "pt": "escâner",
       "ru": "сканер",
       "ru_acc": "ска́нер",
       "translit": "skáner",
@@ -9163,6 +9542,7 @@
     {
       "id": "telephone",
       "en": "telephone",
+      "pt": "telefone",
       "ru": "телефон",
       "ru_acc": "телефо́н",
       "translit": "telefón",
@@ -9185,6 +9565,7 @@
     {
       "id": "smartphone",
       "en": "smartphone",
+      "pt": "smartphone",
       "ru": "смартфон",
       "ru_acc": "смартфо́н",
       "translit": "smartfón",
@@ -9207,6 +9588,7 @@
     {
       "id": "tablet",
       "en": "tablet",
+      "pt": "tabuleta",
       "ru": "планшет",
       "ru_acc": "планше́т",
       "translit": "planshét",
@@ -9229,6 +9611,7 @@
     {
       "id": "charger",
       "en": "charger",
+      "pt": "carregador",
       "ru": "зарядка",
       "ru_acc": "заря́дка",
       "translit": "zaryádka",
@@ -9251,6 +9634,7 @@
     {
       "id": "battery",
       "en": "battery",
+      "pt": "pilha",
       "ru": "батарейка",
       "ru_acc": "батаре́йка",
       "translit": "bataréyka",
@@ -9273,6 +9657,7 @@
     {
       "id": "headphones",
       "en": "headphones",
+      "pt": "fones",
       "ru": "наушники",
       "ru_acc": "нау́шники",
       "translit": "naúshniki",
@@ -9295,6 +9680,7 @@
     {
       "id": "speaker",
       "en": "speaker",
+      "pt": "falante",
       "ru": "колонка",
       "ru_acc": "коло́нка",
       "translit": "kolónka",
@@ -9317,6 +9703,7 @@
     {
       "id": "microphone",
       "en": "microphone",
+      "pt": "microfone",
       "ru": "микрофон",
       "ru_acc": "микрофо́н",
       "translit": "mikrofón",
@@ -9339,6 +9726,7 @@
     {
       "id": "camera",
       "en": "camera",
+      "pt": "câmara fotográfica",
       "ru": "фотоаппарат",
       "ru_acc": "фотоаппара́т",
       "translit": "fotoapparát",
@@ -9361,6 +9749,7 @@
     {
       "id": "video_camera",
       "en": "video camera",
+      "pt": "câmera de vídeo",
       "ru": "видеокамера",
       "ru_acc": "видеока́мера",
       "translit": "videokámera",
@@ -9383,6 +9772,7 @@
     {
       "id": "television",
       "en": "television",
+      "pt": "televisão",
       "ru": "телевизор",
       "ru_acc": "телеви́зор",
       "translit": "televízor",
@@ -9405,6 +9795,7 @@
     {
       "id": "remote_control",
       "en": "remote control",
+      "pt": "controle",
       "ru": "пульт",
       "ru_acc": "пу́льт",
       "translit": "púl't",
@@ -9427,6 +9818,7 @@
     {
       "id": "radio",
       "en": "radio",
+      "pt": "rádio",
       "ru": "радио",
       "ru_acc": "ра́дио",
       "translit": "rádio",
@@ -9471,6 +9863,7 @@
     {
       "id": "flash_drive",
       "en": "flash drive",
+      "pt": "pen-drive",
       "ru": "флешка",
       "ru_acc": "фле́шка",
       "translit": "fléshka",
@@ -9493,6 +9886,7 @@
     {
       "id": "cable",
       "en": "cable",
+      "pt": "cabo",
       "ru": "кабель",
       "ru_acc": "ка́бель",
       "translit": "kábel'",
@@ -9537,6 +9931,7 @@
     {
       "id": "drone",
       "en": "drone",
+      "pt": "zangão",
       "ru": "дрон",
       "ru_acc": "дро́н",
       "translit": "drón",
@@ -9559,6 +9954,7 @@
     {
       "id": "robot",
       "en": "robot",
+      "pt": "robot",
       "ru": "робот",
       "ru_acc": "ро́бот",
       "translit": "róbot",
@@ -9581,6 +9977,7 @@
     {
       "id": "hammer",
       "en": "hammer",
+      "pt": "martelo",
       "ru": "молоток",
       "ru_acc": "молото́к",
       "translit": "molotók",
@@ -9625,6 +10022,7 @@
     {
       "id": "screw",
       "en": "screw",
+      "pt": "parafuso",
       "ru": "шуруп",
       "ru_acc": "шуру́п",
       "translit": "shurúp",
@@ -9647,6 +10045,7 @@
     {
       "id": "screwdriver",
       "en": "screwdriver",
+      "pt": "chave de fenda",
       "ru": "отвёртка",
       "ru_acc": "отвёртка",
       "translit": "otvyórtka",
@@ -9691,6 +10090,7 @@
     {
       "id": "pliers",
       "en": "pliers",
+      "pt": "alicate",
       "ru": "плоскогубцы",
       "ru_acc": "плоскогу́бцы",
       "translit": "ploskogúbtsy",
@@ -9713,6 +10113,7 @@
     {
       "id": "saw",
       "en": "saw",
+      "pt": "serra",
       "ru": "пила",
       "ru_acc": "пила́",
       "translit": "pilá",
@@ -9735,6 +10136,7 @@
     {
       "id": "drill",
       "en": "drill",
+      "pt": "furadeira",
       "ru": "дрель",
       "ru_acc": "дре́ль",
       "translit": "drél'",
@@ -9757,6 +10159,7 @@
     {
       "id": "axe",
       "en": "axe",
+      "pt": "machado",
       "ru": "топор",
       "ru_acc": "топо́р",
       "translit": "topór",
@@ -9779,6 +10182,7 @@
     {
       "id": "shovel",
       "en": "shovel",
+      "pt": "pá",
       "ru": "лопата",
       "ru_acc": "лопа́та",
       "translit": "lopáta",
@@ -9801,6 +10205,7 @@
     {
       "id": "rake",
       "en": "rake",
+      "pt": "rastel",
       "ru": "грабли",
       "ru_acc": "гра́бли",
       "translit": "grábli",
@@ -9823,6 +10228,7 @@
     {
       "id": "tape_measure",
       "en": "tape measure",
+      "pt": "fita métrica",
       "ru": "рулетка",
       "ru_acc": "руле́тка",
       "translit": "rulétka",
@@ -9845,6 +10251,7 @@
     {
       "id": "level",
       "en": "level",
+      "pt": "nível",
       "ru": "уровень",
       "ru_acc": "у́ровень",
       "translit": "úroven'",
@@ -9867,6 +10274,7 @@
     {
       "id": "toolbox",
       "en": "toolbox",
+      "pt": "caixa de ferramentas",
       "ru": "ящик для инструментов",
       "ru_acc": "я́щик для инструме́нтов",
       "translit": "yáshchik dlya instruméntov",
@@ -9889,6 +10297,7 @@
     {
       "id": "ladder",
       "en": "ladder",
+      "pt": "escada",
       "ru": "стремянка",
       "ru_acc": "стремя́нка",
       "translit": "stremyánka",
@@ -9911,6 +10320,7 @@
     {
       "id": "paintbrush",
       "en": "paintbrush",
+      "pt": "pincel",
       "ru": "кисть",
       "ru_acc": "ки́сть",
       "translit": "kíst'",
@@ -9933,6 +10343,7 @@
     {
       "id": "paint",
       "en": "paint",
+      "pt": "pintura",
       "ru": "краска",
       "ru_acc": "кра́ска",
       "translit": "kráska",
@@ -9955,6 +10366,7 @@
     {
       "id": "guitar",
       "en": "guitar",
+      "pt": "guitarra",
       "ru": "гитара",
       "ru_acc": "гита́ра",
       "translit": "gitára",
@@ -9977,6 +10389,7 @@
     {
       "id": "piano",
       "en": "piano",
+      "pt": "piano",
       "ru": "пианино",
       "ru_acc": "пиани́но",
       "translit": "pianíno",
@@ -9999,6 +10412,7 @@
     {
       "id": "violin",
       "en": "violin",
+      "pt": "violino",
       "ru": "скрипка",
       "ru_acc": "скри́пка",
       "translit": "skrípka",
@@ -10021,6 +10435,7 @@
     {
       "id": "drum",
       "en": "drum",
+      "pt": "tambor",
       "ru": "барабан",
       "ru_acc": "бараба́н",
       "translit": "barabán",
@@ -10043,6 +10458,7 @@
     {
       "id": "flute",
       "en": "flute",
+      "pt": "flauta",
       "ru": "флейта",
       "ru_acc": "фле́йта",
       "translit": "fléyta",
@@ -10065,6 +10481,7 @@
     {
       "id": "trumpet",
       "en": "trumpet",
+      "pt": "trompete",
       "ru": "труба",
       "ru_acc": "труба́",
       "translit": "trubá",
@@ -10087,6 +10504,7 @@
     {
       "id": "accordion",
       "en": "accordion",
+      "pt": "acordeão",
       "ru": "гармонь",
       "ru_acc": "гармо́нь",
       "translit": "garmón'",
@@ -10109,6 +10527,7 @@
     {
       "id": "balalaika",
       "en": "balalaika",
+      "pt": "balalaica",
       "ru": "балалайка",
       "ru_acc": "балала́йка",
       "translit": "balaláyka",
@@ -10131,6 +10550,7 @@
     {
       "id": "saxophone",
       "en": "saxophone",
+      "pt": "saxofone",
       "ru": "саксофон",
       "ru_acc": "саксофо́н",
       "translit": "saksofón",
@@ -10153,6 +10573,7 @@
     {
       "id": "bicycle",
       "en": "bicycle",
+      "pt": "bicicleta",
       "ru": "велосипед",
       "ru_acc": "велосипе́д",
       "translit": "velosipéd",
@@ -10175,6 +10596,7 @@
     {
       "id": "skateboard",
       "en": "skateboard",
+      "pt": "skate",
       "ru": "скейтборд",
       "ru_acc": "скейтбо́рд",
       "translit": "skeytbórd",
@@ -10241,6 +10663,7 @@
     {
       "id": "racket",
       "en": "racket",
+      "pt": "raquete",
       "ru": "ракетка",
       "ru_acc": "раке́тка",
       "translit": "rakétka",
@@ -10263,6 +10686,7 @@
     {
       "id": "dumbbell",
       "en": "dumbbell",
+      "pt": "haltere",
       "ru": "гантель",
       "ru_acc": "ганте́ль",
       "translit": "gantél'",
@@ -10285,6 +10709,7 @@
     {
       "id": "jump_rope",
       "en": "jump rope",
+      "pt": "pula corda",
       "ru": "скакалка",
       "ru_acc": "скака́лка",
       "translit": "skakálka",
@@ -10307,6 +10732,7 @@
     {
       "id": "tent",
       "en": "tent",
+      "pt": "tenda",
       "ru": "палатка",
       "ru_acc": "пала́тка",
       "translit": "palátka",
@@ -10329,6 +10755,7 @@
     {
       "id": "sleeping_bag",
       "en": "sleeping bag",
+      "pt": "saco de dormir",
       "ru": "спальный мешок",
       "ru_acc": "спа́льный мешо́к",
       "translit": "spál'nyy meshók",
@@ -10351,6 +10778,7 @@
     {
       "id": "fishing_rod",
       "en": "fishing rod",
+      "pt": "cana de pesca",
       "ru": "удочка",
       "ru_acc": "у́дочка",
       "translit": "údochka",
@@ -10373,6 +10801,7 @@
     {
       "id": "binoculars",
       "en": "binoculars",
+      "pt": "binóculo",
       "ru": "бинокль",
       "ru_acc": "бино́кль",
       "translit": "binókl'",
@@ -10395,6 +10824,7 @@
     {
       "id": "car",
       "en": "car",
+      "pt": "carro",
       "ru": "машина",
       "ru_acc": "маши́на",
       "translit": "mashína",
@@ -10417,6 +10847,7 @@
     {
       "id": "bus",
       "en": "bus",
+      "pt": "machimbombo",
       "ru": "автобус",
       "ru_acc": "авто́бус",
       "translit": "avtóbus",
@@ -10461,6 +10892,7 @@
     {
       "id": "tram",
       "en": "tram",
+      "pt": "elétrico",
       "ru": "трамвай",
       "ru_acc": "трамва́й",
       "translit": "tramváy",
@@ -10483,6 +10915,7 @@
     {
       "id": "train",
       "en": "train",
+      "pt": "cauda",
       "ru": "поезд",
       "ru_acc": "по́езд",
       "translit": "póyezd",
@@ -10505,6 +10938,7 @@
     {
       "id": "subway",
       "en": "subway",
+      "pt": "metro",
       "ru": "метро",
       "ru_acc": "метро́",
       "translit": "metró",
@@ -10549,6 +10983,7 @@
     {
       "id": "taxi",
       "en": "taxi",
+      "pt": "táxi",
       "ru": "такси",
       "ru_acc": "такси́",
       "translit": "taksí",
@@ -10571,6 +11006,7 @@
     {
       "id": "motorcycle",
       "en": "motorcycle",
+      "pt": "motocicleta",
       "ru": "мотоцикл",
       "ru_acc": "мотоци́кл",
       "translit": "mototsíkl",
@@ -10593,6 +11029,7 @@
     {
       "id": "scooter",
       "en": "scooter",
+      "pt": "patinete",
       "ru": "самокат",
       "ru_acc": "самока́т",
       "translit": "samokát",
@@ -10615,6 +11052,7 @@
     {
       "id": "airplane",
       "en": "airplane",
+      "pt": "avião",
       "ru": "самолёт",
       "ru_acc": "самолёт",
       "translit": "samolyót",
@@ -10637,6 +11075,7 @@
     {
       "id": "helicopter",
       "en": "helicopter",
+      "pt": "helicóptero",
       "ru": "вертолёт",
       "ru_acc": "вертолёт",
       "translit": "vertolyót",
@@ -10659,6 +11098,7 @@
     {
       "id": "rocket",
       "en": "rocket",
+      "pt": "foguete",
       "ru": "ракета",
       "ru_acc": "раке́та",
       "translit": "rakéta",
@@ -10681,6 +11121,7 @@
     {
       "id": "ship",
       "en": "ship",
+      "pt": "navio",
       "ru": "корабль",
       "ru_acc": "кора́бль",
       "translit": "korábl'",
@@ -10703,6 +11144,7 @@
     {
       "id": "boat",
       "en": "boat",
+      "pt": "barco",
       "ru": "лодка",
       "ru_acc": "ло́дка",
       "translit": "lódka",
@@ -10747,6 +11189,7 @@
     {
       "id": "wheel",
       "en": "wheel",
+      "pt": "roda",
       "ru": "колесо",
       "ru_acc": "колесо́",
       "translit": "kolesó",
@@ -10791,6 +11234,7 @@
     {
       "id": "steering_wheel",
       "en": "steering wheel",
+      "pt": "volante",
       "ru": "руль",
       "ru_acc": "ру́ль",
       "translit": "rúl'",
@@ -10813,6 +11257,7 @@
     {
       "id": "engine",
       "en": "engine",
+      "pt": "motor",
       "ru": "двигатель",
       "ru_acc": "дви́гатель",
       "translit": "dvígatel'",
@@ -10835,6 +11280,7 @@
     {
       "id": "street",
       "en": "street",
+      "pt": "rua",
       "ru": "улица",
       "ru_acc": "у́лица",
       "translit": "úlitsa",
@@ -10857,6 +11303,7 @@
     {
       "id": "road",
       "en": "road",
+      "pt": "estrada",
       "ru": "дорога",
       "ru_acc": "доро́га",
       "translit": "doróga",
@@ -10879,6 +11326,7 @@
     {
       "id": "sidewalk",
       "en": "sidewalk",
+      "pt": "calçada",
       "ru": "тротуар",
       "ru_acc": "тротуа́р",
       "translit": "trotuár",
@@ -10901,6 +11349,7 @@
     {
       "id": "crosswalk",
       "en": "crosswalk",
+      "pt": "faixa de pedestres",
       "ru": "пешеходный переход",
       "ru_acc": "пешехо́дный перехо́д",
       "translit": "peshekhódnyy perekhód",
@@ -10923,6 +11372,7 @@
     {
       "id": "traffic_light",
       "en": "traffic light",
+      "pt": "semáforo",
       "ru": "светофор",
       "ru_acc": "светофо́р",
       "translit": "svetofór",
@@ -10967,6 +11417,7 @@
     {
       "id": "bridge",
       "en": "bridge",
+      "pt": "ponte",
       "ru": "мост",
       "ru_acc": "мо́ст",
       "translit": "móst",
@@ -10989,6 +11440,7 @@
     {
       "id": "tunnel",
       "en": "tunnel",
+      "pt": "túnel",
       "ru": "туннель",
       "ru_acc": "тунне́ль",
       "translit": "tunnél'",
@@ -11011,6 +11463,7 @@
     {
       "id": "building",
       "en": "building",
+      "pt": "construção",
       "ru": "здание",
       "ru_acc": "зда́ние",
       "translit": "zdániye",
@@ -11033,6 +11486,7 @@
     {
       "id": "house",
       "en": "house",
+      "pt": "casa",
       "ru": "дом",
       "ru_acc": "до́м",
       "translit": "dóm",
@@ -11055,6 +11509,7 @@
     {
       "id": "skyscraper",
       "en": "skyscraper",
+      "pt": "arranha-céus",
       "ru": "небоскрёб",
       "ru_acc": "небоскрёб",
       "translit": "neboskryób",
@@ -11077,6 +11532,7 @@
     {
       "id": "church",
       "en": "church",
+      "pt": "igreja",
       "ru": "церковь",
       "ru_acc": "це́рковь",
       "translit": "tsérkov'",
@@ -11099,6 +11555,7 @@
     {
       "id": "school",
       "en": "school",
+      "pt": "escola",
       "ru": "школа",
       "ru_acc": "шко́ла",
       "translit": "shkóla",
@@ -11121,6 +11578,7 @@
     {
       "id": "university",
       "en": "university",
+      "pt": "universidade",
       "ru": "университет",
       "ru_acc": "университе́т",
       "translit": "universitét",
@@ -11143,6 +11601,7 @@
     {
       "id": "hospital",
       "en": "hospital",
+      "pt": "hospital",
       "ru": "больница",
       "ru_acc": "больни́ца",
       "translit": "bol'nítsa",
@@ -11165,6 +11624,7 @@
     {
       "id": "store",
       "en": "store",
+      "pt": "depósito",
       "ru": "магазин",
       "ru_acc": "магази́н",
       "translit": "magazín",
@@ -11187,6 +11647,7 @@
     {
       "id": "market",
       "en": "market",
+      "pt": "feira",
       "ru": "рынок",
       "ru_acc": "ры́нок",
       "translit": "rýnok",
@@ -11209,6 +11670,7 @@
     {
       "id": "restaurant",
       "en": "restaurant",
+      "pt": "restaurante",
       "ru": "ресторан",
       "ru_acc": "рестора́н",
       "translit": "restorán",
@@ -11253,6 +11715,7 @@
     {
       "id": "hotel",
       "en": "hotel",
+      "pt": "hotel",
       "ru": "гостиница",
       "ru_acc": "гости́ница",
       "translit": "gostínitsa",
@@ -11275,6 +11738,7 @@
     {
       "id": "museum",
       "en": "museum",
+      "pt": "museu",
       "ru": "музей",
       "ru_acc": "музе́й",
       "translit": "muzéy",
@@ -11297,6 +11761,7 @@
     {
       "id": "theater",
       "en": "theater",
+      "pt": "teatro",
       "ru": "театр",
       "ru_acc": "теа́тр",
       "translit": "teátr",
@@ -11319,6 +11784,7 @@
     {
       "id": "library",
       "en": "library",
+      "pt": "biblioteca",
       "ru": "библиотека",
       "ru_acc": "библиоте́ка",
       "translit": "bibliotéka",
@@ -11341,6 +11807,7 @@
     {
       "id": "bank",
       "en": "bank",
+      "pt": "banco",
       "ru": "банк",
       "ru_acc": "ба́нк",
       "translit": "bánk",
@@ -11363,6 +11830,7 @@
     {
       "id": "post_office",
       "en": "post office",
+      "pt": "estação de correios",
       "ru": "почта",
       "ru_acc": "по́чта",
       "translit": "póchta",
@@ -11385,6 +11853,7 @@
     {
       "id": "pharmacy",
       "en": "pharmacy",
+      "pt": "farmácia",
       "ru": "аптека",
       "ru_acc": "апте́ка",
       "translit": "aptéka",
@@ -11407,6 +11876,7 @@
     {
       "id": "park",
       "en": "park",
+      "pt": "parque",
       "ru": "парк",
       "ru_acc": "па́рк",
       "translit": "párk",
@@ -11429,6 +11899,7 @@
     {
       "id": "square",
       "en": "square",
+      "pt": "quadrado",
       "ru": "площадь",
       "ru_acc": "пло́щадь",
       "translit": "plóshchad'",
@@ -11451,6 +11922,7 @@
     {
       "id": "stadium",
       "en": "stadium",
+      "pt": "estádio",
       "ru": "стадион",
       "ru_acc": "стадио́н",
       "translit": "stadión",
@@ -11473,6 +11945,7 @@
     {
       "id": "airport",
       "en": "airport",
+      "pt": "aeroporto",
       "ru": "аэропорт",
       "ru_acc": "аэропо́рт",
       "translit": "aeropórt",
@@ -11495,6 +11968,7 @@
     {
       "id": "station",
       "en": "station",
+      "pt": "estação",
       "ru": "вокзал",
       "ru_acc": "вокза́л",
       "translit": "vokzál",
@@ -11517,6 +11991,7 @@
     {
       "id": "bus_stop",
       "en": "bus stop",
+      "pt": "ponto de ônibus",
       "ru": "остановка",
       "ru_acc": "остано́вка",
       "translit": "ostanóvka",
@@ -11539,6 +12014,7 @@
     {
       "id": "parking_lot",
       "en": "parking lot",
+      "pt": "estacionamento",
       "ru": "парковка",
       "ru_acc": "парко́вка",
       "translit": "parkóvka",
@@ -11583,6 +12059,7 @@
     {
       "id": "streetlight",
       "en": "streetlight",
+      "pt": "iluminação pública",
       "ru": "фонарный столб",
       "ru_acc": "фона́рный сто́лб",
       "translit": "fonárnyy stólb",
@@ -11627,6 +12104,7 @@
     {
       "id": "tree",
       "en": "tree",
+      "pt": "árvore",
       "ru": "дерево",
       "ru_acc": "де́рево",
       "translit": "dérevo",
@@ -11649,6 +12127,7 @@
     {
       "id": "bush",
       "en": "bush",
+      "pt": "arbusto",
       "ru": "куст",
       "ru_acc": "ку́ст",
       "translit": "kúst",
@@ -11671,6 +12150,7 @@
     {
       "id": "grass",
       "en": "grass",
+      "pt": "grama",
       "ru": "трава",
       "ru_acc": "трава́",
       "translit": "travá",
@@ -11693,6 +12173,7 @@
     {
       "id": "flower",
       "en": "flower",
+      "pt": "flor",
       "ru": "цветок",
       "ru_acc": "цвето́к",
       "translit": "tsvetók",
@@ -11715,6 +12196,7 @@
     {
       "id": "leaf",
       "en": "leaf",
+      "pt": "folha",
       "ru": "лист дерева",
       "ru_acc": "ли́ст де́рева",
       "translit": "líst déreva",
@@ -11737,6 +12219,7 @@
     {
       "id": "branch",
       "en": "branch",
+      "pt": "galho",
       "ru": "ветка",
       "ru_acc": "ве́тка",
       "translit": "vétka",
@@ -11759,6 +12242,7 @@
     {
       "id": "root",
       "en": "root",
+      "pt": "raiz",
       "ru": "корень",
       "ru_acc": "ко́рень",
       "translit": "kóren'",
@@ -11803,6 +12287,7 @@
     {
       "id": "birch",
       "en": "birch",
+      "pt": "bétula",
       "ru": "берёза",
       "ru_acc": "берёза",
       "translit": "beryóza",
@@ -11825,6 +12310,7 @@
     {
       "id": "oak",
       "en": "oak",
+      "pt": "carvalho",
       "ru": "дуб",
       "ru_acc": "ду́б",
       "translit": "dúb",
@@ -11847,6 +12333,7 @@
     {
       "id": "pine",
       "en": "pine",
+      "pt": "pinheiro",
       "ru": "сосна",
       "ru_acc": "сосна́",
       "translit": "sosná",
@@ -11869,6 +12356,7 @@
     {
       "id": "rose",
       "en": "rose",
+      "pt": "rosa",
       "ru": "роза",
       "ru_acc": "ро́за",
       "translit": "róza",
@@ -11891,6 +12379,7 @@
     {
       "id": "tulip",
       "en": "tulip",
+      "pt": "túlipa",
       "ru": "тюльпан",
       "ru_acc": "тюльпа́н",
       "translit": "tyul'pán",
@@ -11913,6 +12402,7 @@
     {
       "id": "sunflower",
       "en": "sunflower",
+      "pt": "girassol",
       "ru": "подсолнух",
       "ru_acc": "подсо́лнух",
       "translit": "podsólnukh",
@@ -11935,6 +12425,7 @@
     {
       "id": "cactus",
       "en": "cactus",
+      "pt": "cacto",
       "ru": "кактус",
       "ru_acc": "ка́ктус",
       "translit": "káktus",
@@ -11957,6 +12448,7 @@
     {
       "id": "forest",
       "en": "forest",
+      "pt": "floresta",
       "ru": "лес",
       "ru_acc": "ле́с",
       "translit": "lés",
@@ -11979,6 +12471,7 @@
     {
       "id": "field",
       "en": "field",
+      "pt": "campo",
       "ru": "поле",
       "ru_acc": "по́ле",
       "translit": "póle",
@@ -12001,6 +12494,7 @@
     {
       "id": "mountain",
       "en": "mountain",
+      "pt": "montanha",
       "ru": "гора",
       "ru_acc": "гора́",
       "translit": "gorá",
@@ -12023,6 +12517,7 @@
     {
       "id": "hill",
       "en": "hill",
+      "pt": "colina",
       "ru": "холм",
       "ru_acc": "хо́лм",
       "translit": "khólm",
@@ -12045,6 +12540,7 @@
     {
       "id": "river",
       "en": "river",
+      "pt": "rio",
       "ru": "река",
       "ru_acc": "река́",
       "translit": "reká",
@@ -12067,6 +12563,7 @@
     {
       "id": "lake",
       "en": "lake",
+      "pt": "lago",
       "ru": "озеро",
       "ru_acc": "о́зеро",
       "translit": "ózero",
@@ -12089,6 +12586,7 @@
     {
       "id": "sea",
       "en": "sea",
+      "pt": "mar",
       "ru": "море",
       "ru_acc": "мо́ре",
       "translit": "móre",
@@ -12111,6 +12609,7 @@
     {
       "id": "ocean",
       "en": "ocean",
+      "pt": "oceano",
       "ru": "океан",
       "ru_acc": "океа́н",
       "translit": "okeán",
@@ -12133,6 +12632,7 @@
     {
       "id": "beach",
       "en": "beach",
+      "pt": "praia",
       "ru": "пляж",
       "ru_acc": "пля́ж",
       "translit": "plyázh",
@@ -12155,6 +12655,7 @@
     {
       "id": "sand",
       "en": "sand",
+      "pt": "areia",
       "ru": "песок",
       "ru_acc": "песо́к",
       "translit": "pesók",
@@ -12177,6 +12678,7 @@
     {
       "id": "stone",
       "en": "stone",
+      "pt": "pedra",
       "ru": "камень",
       "ru_acc": "ка́мень",
       "translit": "kámen'",
@@ -12199,6 +12701,7 @@
     {
       "id": "earth",
       "en": "earth",
+      "pt": "terra",
       "ru": "земля",
       "ru_acc": "земля́",
       "translit": "zemlyá",
@@ -12221,6 +12724,7 @@
     {
       "id": "sky",
       "en": "sky",
+      "pt": "céu",
       "ru": "небо",
       "ru_acc": "не́бо",
       "translit": "nébo",
@@ -12243,6 +12747,7 @@
     {
       "id": "sun",
       "en": "sun",
+      "pt": "sol",
       "ru": "солнце",
       "ru_acc": "со́лнце",
       "translit": "sólntse",
@@ -12265,6 +12770,7 @@
     {
       "id": "moon",
       "en": "moon",
+      "pt": "lua",
       "ru": "луна",
       "ru_acc": "луна́",
       "translit": "luná",
@@ -12287,6 +12793,7 @@
     {
       "id": "star",
       "en": "star",
+      "pt": "estrela",
       "ru": "звезда",
       "ru_acc": "звезда́",
       "translit": "zvezdá",
@@ -12309,6 +12816,7 @@
     {
       "id": "cloud",
       "en": "cloud",
+      "pt": "nuvem",
       "ru": "облако",
       "ru_acc": "о́блако",
       "translit": "óblako",
@@ -12331,6 +12839,7 @@
     {
       "id": "rain",
       "en": "rain",
+      "pt": "chuva",
       "ru": "дождь",
       "ru_acc": "до́ждь",
       "translit": "dózhd'",
@@ -12353,6 +12862,7 @@
     {
       "id": "snow",
       "en": "snow",
+      "pt": "neve",
       "ru": "снег",
       "ru_acc": "сне́г",
       "translit": "snég",
@@ -12375,6 +12885,7 @@
     {
       "id": "ice",
       "en": "ice",
+      "pt": "gelo",
       "ru": "лёд",
       "ru_acc": "лёд",
       "translit": "lyód",
@@ -12397,6 +12908,7 @@
     {
       "id": "wind",
       "en": "wind",
+      "pt": "vento",
       "ru": "ветер",
       "ru_acc": "ве́тер",
       "translit": "véter",
@@ -12419,6 +12931,7 @@
     {
       "id": "fog",
       "en": "fog",
+      "pt": "nevoeiro",
       "ru": "туман",
       "ru_acc": "тума́н",
       "translit": "tumán",
@@ -12441,6 +12954,7 @@
     {
       "id": "rainbow",
       "en": "rainbow",
+      "pt": "arco-íris",
       "ru": "радуга",
       "ru_acc": "ра́дуга",
       "translit": "ráduga",
@@ -12463,6 +12977,7 @@
     {
       "id": "fire",
       "en": "fire",
+      "pt": "fogo",
       "ru": "огонь",
       "ru_acc": "ого́нь",
       "translit": "ogón'",
@@ -12485,6 +13000,7 @@
     {
       "id": "smoke",
       "en": "smoke",
+      "pt": "fumo",
       "ru": "дым",
       "ru_acc": "ды́м",
       "translit": "dým",
@@ -12507,6 +13023,7 @@
     {
       "id": "dog",
       "en": "dog",
+      "pt": "cão",
       "ru": "собака",
       "ru_acc": "соба́ка",
       "translit": "sobáka",
@@ -12529,6 +13046,7 @@
     {
       "id": "cat",
       "en": "cat",
+      "pt": "gato",
       "ru": "кошка",
       "ru_acc": "ко́шка",
       "translit": "kóshka",
@@ -12551,6 +13069,7 @@
     {
       "id": "puppy",
       "en": "puppy",
+      "pt": "filhote de cão",
       "ru": "щенок",
       "ru_acc": "щено́к",
       "translit": "shchenók",
@@ -12573,6 +13092,7 @@
     {
       "id": "kitten",
       "en": "kitten",
+      "pt": "gatinho",
       "ru": "котёнок",
       "ru_acc": "котёнок",
       "translit": "kotyónok",
@@ -12595,6 +13115,7 @@
     {
       "id": "horse",
       "en": "horse",
+      "pt": "cavalo",
       "ru": "лошадь",
       "ru_acc": "ло́шадь",
       "translit": "lóshad'",
@@ -12617,6 +13138,7 @@
     {
       "id": "cow",
       "en": "cow",
+      "pt": "vaca",
       "ru": "корова",
       "ru_acc": "коро́ва",
       "translit": "koróva",
@@ -12639,6 +13161,7 @@
     {
       "id": "pig",
       "en": "pig",
+      "pt": "porco",
       "ru": "свинья",
       "ru_acc": "свинья́",
       "translit": "svin'yá",
@@ -12661,6 +13184,7 @@
     {
       "id": "sheep",
       "en": "sheep",
+      "pt": "ovelha",
       "ru": "овца",
       "ru_acc": "овца́",
       "translit": "ovtsá",
@@ -12683,6 +13207,7 @@
     {
       "id": "goat",
       "en": "goat",
+      "pt": "bode",
       "ru": "коза",
       "ru_acc": "коза́",
       "translit": "kozá",
@@ -12705,6 +13230,7 @@
     {
       "id": "rabbit",
       "en": "rabbit",
+      "pt": "coelho",
       "ru": "кролик",
       "ru_acc": "кро́лик",
       "translit": "królik",
@@ -12749,6 +13275,7 @@
     {
       "id": "rat",
       "en": "rat",
+      "pt": "ratazana",
       "ru": "крыса",
       "ru_acc": "кры́са",
       "translit": "krýsa",
@@ -12771,6 +13298,7 @@
     {
       "id": "hamster",
       "en": "hamster",
+      "pt": "hamster",
       "ru": "хомяк",
       "ru_acc": "хомя́к",
       "translit": "khomyák",
@@ -12793,6 +13321,7 @@
     {
       "id": "squirrel",
       "en": "squirrel",
+      "pt": "esquilo",
       "ru": "белка",
       "ru_acc": "бе́лка",
       "translit": "bélka",
@@ -12815,6 +13344,7 @@
     {
       "id": "fox",
       "en": "fox",
+      "pt": "raposa",
       "ru": "лиса",
       "ru_acc": "лиса́",
       "translit": "lisá",
@@ -12837,6 +13367,7 @@
     {
       "id": "wolf",
       "en": "wolf",
+      "pt": "lobo",
       "ru": "волк",
       "ru_acc": "во́лк",
       "translit": "vólk",
@@ -12859,6 +13390,7 @@
     {
       "id": "bear",
       "en": "bear",
+      "pt": "urso",
       "ru": "медведь",
       "ru_acc": "медве́дь",
       "translit": "medvéd'",
@@ -12881,6 +13413,7 @@
     {
       "id": "deer",
       "en": "deer",
+      "pt": "veado",
       "ru": "олень",
       "ru_acc": "оле́нь",
       "translit": "olén'",
@@ -12903,6 +13436,7 @@
     {
       "id": "elephant",
       "en": "elephant",
+      "pt": "elefante",
       "ru": "слон",
       "ru_acc": "сло́н",
       "translit": "slón",
@@ -12925,6 +13459,7 @@
     {
       "id": "lion",
       "en": "lion",
+      "pt": "leão",
       "ru": "лев",
       "ru_acc": "ле́в",
       "translit": "lév",
@@ -12947,6 +13482,7 @@
     {
       "id": "tiger",
       "en": "tiger",
+      "pt": "tigre",
       "ru": "тигр",
       "ru_acc": "ти́гр",
       "translit": "tígr",
@@ -12969,6 +13505,7 @@
     {
       "id": "monkey",
       "en": "monkey",
+      "pt": "macaco",
       "ru": "обезьяна",
       "ru_acc": "обезья́на",
       "translit": "obez'yána",
@@ -12991,6 +13528,7 @@
     {
       "id": "giraffe",
       "en": "giraffe",
+      "pt": "girafa",
       "ru": "жираф",
       "ru_acc": "жира́ф",
       "translit": "zhiráf",
@@ -13013,6 +13551,7 @@
     {
       "id": "zebra",
       "en": "zebra",
+      "pt": "zebra",
       "ru": "зебра",
       "ru_acc": "зе́бра",
       "translit": "zébra",
@@ -13035,6 +13574,7 @@
     {
       "id": "bird",
       "en": "bird",
+      "pt": "pássaro",
       "ru": "птица",
       "ru_acc": "пти́ца",
       "translit": "ptítsa",
@@ -13057,6 +13597,7 @@
     {
       "id": "pigeon",
       "en": "pigeon",
+      "pt": "pombo",
       "ru": "голубь",
       "ru_acc": "го́лубь",
       "translit": "gólub'",
@@ -13079,6 +13620,7 @@
     {
       "id": "sparrow",
       "en": "sparrow",
+      "pt": "pardal",
       "ru": "воробей",
       "ru_acc": "воробе́й",
       "translit": "vorobéy",
@@ -13101,6 +13643,7 @@
     {
       "id": "crow",
       "en": "crow",
+      "pt": "gralha-preta",
       "ru": "ворона",
       "ru_acc": "воро́на",
       "translit": "voróna",
@@ -13123,6 +13666,7 @@
     {
       "id": "duck",
       "en": "duck",
+      "pt": "pato",
       "ru": "утка",
       "ru_acc": "у́тка",
       "translit": "útka",
@@ -13145,6 +13689,7 @@
     {
       "id": "goose",
       "en": "goose",
+      "pt": "ganso",
       "ru": "гусь",
       "ru_acc": "гу́сь",
       "translit": "gús'",
@@ -13167,6 +13712,7 @@
     {
       "id": "rooster",
       "en": "rooster",
+      "pt": "galo",
       "ru": "петух",
       "ru_acc": "пету́х",
       "translit": "petúkh",
@@ -13189,6 +13735,7 @@
     {
       "id": "owl",
       "en": "owl",
+      "pt": "coruja",
       "ru": "сова",
       "ru_acc": "сова́",
       "translit": "sová",
@@ -13211,6 +13758,7 @@
     {
       "id": "eagle",
       "en": "eagle",
+      "pt": "águia",
       "ru": "орёл",
       "ru_acc": "орёл",
       "translit": "oryól",
@@ -13233,6 +13781,7 @@
     {
       "id": "penguin",
       "en": "penguin",
+      "pt": "pinguim",
       "ru": "пингвин",
       "ru_acc": "пингви́н",
       "translit": "pingvín",
@@ -13255,6 +13804,7 @@
     {
       "id": "frog",
       "en": "frog",
+      "pt": "rã",
       "ru": "лягушка",
       "ru_acc": "лягу́шка",
       "translit": "lyagúshka",
@@ -13277,6 +13827,7 @@
     {
       "id": "snake",
       "en": "snake",
+      "pt": "cobra",
       "ru": "змея",
       "ru_acc": "змея́",
       "translit": "zmeyá",
@@ -13299,6 +13850,7 @@
     {
       "id": "lizard",
       "en": "lizard",
+      "pt": "lagarto",
       "ru": "ящерица",
       "ru_acc": "я́щерица",
       "translit": "yáshcheritsa",
@@ -13321,6 +13873,7 @@
     {
       "id": "turtle",
       "en": "turtle",
+      "pt": "tartaruga",
       "ru": "черепаха",
       "ru_acc": "черепа́ха",
       "translit": "cherepákha",
@@ -13343,6 +13896,7 @@
     {
       "id": "crocodile",
       "en": "crocodile",
+      "pt": "crocodilo",
       "ru": "крокодил",
       "ru_acc": "крокоди́л",
       "translit": "krokodíl",
@@ -13365,6 +13919,7 @@
     {
       "id": "butterfly",
       "en": "butterfly",
+      "pt": "borboleta",
       "ru": "бабочка",
       "ru_acc": "ба́бочка",
       "translit": "bábochka",
@@ -13387,6 +13942,7 @@
     {
       "id": "bee",
       "en": "bee",
+      "pt": "abelha",
       "ru": "пчела",
       "ru_acc": "пчела́",
       "translit": "pchelá",
@@ -13409,6 +13965,7 @@
     {
       "id": "ant",
       "en": "ant",
+      "pt": "formiga",
       "ru": "муравей",
       "ru_acc": "мураве́й",
       "translit": "muravéy",
@@ -13431,6 +13988,7 @@
     {
       "id": "spider",
       "en": "spider",
+      "pt": "aranha",
       "ru": "паук",
       "ru_acc": "пау́к",
       "translit": "paúk",
@@ -13453,6 +14011,7 @@
     {
       "id": "fly",
       "en": "fly",
+      "pt": "díptero",
       "ru": "муха",
       "ru_acc": "му́ха",
       "translit": "múkha",
@@ -13475,6 +14034,7 @@
     {
       "id": "mosquito",
       "en": "mosquito",
+      "pt": "mosquito",
       "ru": "комар",
       "ru_acc": "кома́р",
       "translit": "komár",
@@ -13497,6 +14057,7 @@
     {
       "id": "beetle",
       "en": "beetle",
+      "pt": "escaravelho",
       "ru": "жук",
       "ru_acc": "жу́к",
       "translit": "zhúk",
@@ -13519,6 +14080,7 @@
     {
       "id": "snail",
       "en": "snail",
+      "pt": "caramujo",
       "ru": "улитка",
       "ru_acc": "ули́тка",
       "translit": "ulítka",
@@ -13541,6 +14103,7 @@
     {
       "id": "aardvark",
       "en": "aardvark",
+      "pt": "oricterope",
       "ru": "трубкозуб",
       "ru_acc": "трубкозу́б",
       "translit": "trubkozúb",
@@ -13563,6 +14126,7 @@
     {
       "id": "acorn",
       "en": "acorn",
+      "pt": "bolota",
       "ru": "жёлудь",
       "ru_acc": "жёлудь",
       "translit": "zhólud'",
@@ -13585,6 +14149,7 @@
     {
       "id": "aircraft_carrier",
       "en": "aircraft carrier",
+      "pt": "porta-aviões",
       "ru": "авианосец",
       "ru_acc": "авиано́сец",
       "translit": "avianósets",
@@ -13607,6 +14172,7 @@
     {
       "id": "alligator",
       "en": "alligator",
+      "pt": "aligátor",
       "ru": "аллигатор",
       "ru_acc": "аллига́тор",
       "translit": "alligátor",
@@ -13629,6 +14195,7 @@
     {
       "id": "aloe",
       "en": "aloe",
+      "pt": "aloé",
       "ru": "алоэ",
       "ru_acc": "ало́э",
       "translit": "alóe",
@@ -13651,6 +14218,7 @@
     {
       "id": "altar",
       "en": "altar",
+      "pt": "altar",
       "ru": "алтарь",
       "ru_acc": "алта́рь",
       "translit": "altár'",
@@ -13673,6 +14241,7 @@
     {
       "id": "ankle",
       "en": "ankle",
+      "pt": "tornozelo",
       "ru": "лодыжка",
       "ru_acc": "лоды́жка",
       "translit": "lodýzhka",
@@ -13695,6 +14264,7 @@
     {
       "id": "anteater",
       "en": "anteater",
+      "pt": "tamanduá",
       "ru": "муравьед",
       "ru_acc": "муравье́д",
       "translit": "murav'yéd",
@@ -13717,6 +14287,7 @@
     {
       "id": "antelope",
       "en": "antelope",
+      "pt": "antílope",
       "ru": "антилопа",
       "ru_acc": "антило́па",
       "translit": "antilópa",
@@ -13739,6 +14310,7 @@
     {
       "id": "appetizer",
       "en": "appetizer",
+      "pt": "aperitivo",
       "ru": "закуска",
       "ru_acc": "заку́ска",
       "translit": "zakúska",
@@ -13761,6 +14333,7 @@
     {
       "id": "apple_tree",
       "en": "apple tree",
+      "pt": "macieira",
       "ru": "яблоня",
       "ru_acc": "я́блоня",
       "translit": "yáblonya",
@@ -13783,6 +14356,7 @@
     {
       "id": "armadillo",
       "en": "armadillo",
+      "pt": "tatu",
       "ru": "броненосец",
       "ru_acc": "бронено́сец",
       "translit": "bronenósets",
@@ -13805,6 +14379,7 @@
     {
       "id": "artichoke",
       "en": "artichoke",
+      "pt": "alcachofra",
       "ru": "артишок",
       "ru_acc": "артишо́к",
       "translit": "artishók",
@@ -13827,6 +14402,7 @@
     {
       "id": "arugula",
       "en": "arugula",
+      "pt": "rúcula",
       "ru": "руккола",
       "ru_acc": "ру́ккола",
       "translit": "rúkkola",
@@ -13849,6 +14425,7 @@
     {
       "id": "ashtray",
       "en": "ashtray",
+      "pt": "cinzeiro",
       "ru": "пепельница",
       "ru_acc": "пе́пельница",
       "translit": "pépel'nitsa",
@@ -13871,6 +14448,7 @@
     {
       "id": "backgammon",
       "en": "backgammon",
+      "pt": "gamão",
       "ru": "нарды",
       "ru_acc": "на́рды",
       "translit": "nárdy",
@@ -13893,6 +14471,7 @@
     {
       "id": "badger",
       "en": "badger",
+      "pt": "texugo",
       "ru": "барсук",
       "ru_acc": "барсу́к",
       "translit": "barsúk",
@@ -13915,6 +14494,7 @@
     {
       "id": "bagel",
       "en": "bagel",
+      "pt": "bagel",
       "ru": "бублик",
       "ru_acc": "бу́блик",
       "translit": "búblik",
@@ -13937,6 +14517,7 @@
     {
       "id": "baklava",
       "en": "baklava",
+      "pt": "baclava",
       "ru": "пахлава",
       "ru_acc": "пахлава́",
       "translit": "pakhlavá",
@@ -13959,6 +14540,7 @@
     {
       "id": "banjo",
       "en": "banjo",
+      "pt": "banjo",
       "ru": "банджо",
       "ru_acc": "ба́нджо",
       "translit": "bándzho",
@@ -13981,6 +14563,7 @@
     {
       "id": "barbell",
       "en": "barbell",
+      "pt": "barra",
       "ru": "штанга",
       "ru_acc": "шта́нга",
       "translit": "shtánga",
@@ -14003,6 +14586,7 @@
     {
       "id": "barcode",
       "en": "barcode",
+      "pt": "código de barras",
       "ru": "штрихкод",
       "ru_acc": "штрихко́д",
       "translit": "shtrikhkód",
@@ -14025,6 +14609,7 @@
     {
       "id": "barrette",
       "en": "barrette",
+      "pt": "prendedor de cabelo",
       "ru": "заколка",
       "ru_acc": "зако́лка",
       "translit": "zakólka",
@@ -14047,6 +14632,7 @@
     {
       "id": "bassoon",
       "en": "bassoon",
+      "pt": "fagote",
       "ru": "фагот",
       "ru_acc": "фаго́т",
       "translit": "fagót",
@@ -14069,6 +14655,7 @@
     {
       "id": "bedpan",
       "en": "bedpan",
+      "pt": "comadre",
       "ru": "судно",
       "ru_acc": "су́дно",
       "translit": "súdno",
@@ -14091,6 +14678,7 @@
     {
       "id": "bidet",
       "en": "bidet",
+      "pt": "bidê",
       "ru": "биде",
       "ru_acc": "биде́",
       "translit": "bidé",
@@ -14113,6 +14701,7 @@
     {
       "id": "bikini",
       "en": "bikini",
+      "pt": "biquíni",
       "ru": "бикини",
       "ru_acc": "бики́ни",
       "translit": "bikíni",
@@ -14157,6 +14746,7 @@
     {
       "id": "blinder",
       "en": "blinder",
+      "pt": "antolho",
       "ru": "шоры",
       "ru_acc": "шо́ры",
       "translit": "shóry",
@@ -14179,6 +14769,7 @@
     {
       "id": "boar",
       "en": "boar",
+      "pt": "barrão",
       "ru": "кабан",
       "ru_acc": "каба́н",
       "translit": "kabán",
@@ -14201,6 +14792,7 @@
     {
       "id": "bok_choy",
       "en": "bok choy",
+      "pt": "couve-chinesa",
       "ru": "петсай",
       "ru_acc": "петса́й",
       "translit": "petsáy",
@@ -14223,6 +14815,7 @@
     {
       "id": "bongo",
       "en": "bongo",
+      "pt": "bongo",
       "ru": "бонго",
       "ru_acc": "бо́нго",
       "translit": "bóngo",
@@ -14245,6 +14838,7 @@
     {
       "id": "boomerang",
       "en": "boomerang",
+      "pt": "bumerangue",
       "ru": "бумеранг",
       "ru_acc": "бумера́нг",
       "translit": "bumeráng",
@@ -14267,6 +14861,7 @@
     {
       "id": "bottle_opener",
       "en": "bottle opener",
+      "pt": "abridor de garrafas",
       "ru": "открывашка",
       "ru_acc": "открыва́шка",
       "translit": "otkryváshka",
@@ -14289,6 +14884,7 @@
     {
       "id": "boulder",
       "en": "boulder",
+      "pt": "pedregulho",
       "ru": "валун",
       "ru_acc": "валу́н",
       "translit": "valún",
@@ -14311,6 +14907,7 @@
     {
       "id": "bowler_hat",
       "en": "bowler hat",
+      "pt": "chapéu-coco",
       "ru": "котелок",
       "ru_acc": "котело́к",
       "translit": "kotelók",
@@ -14333,6 +14930,7 @@
     {
       "id": "bra",
       "en": "bra",
+      "pt": "sutiã",
       "ru": "бюстгальтер",
       "ru_acc": "бюстга́льтер",
       "translit": "byustgál'ter",
@@ -14355,6 +14953,7 @@
     {
       "id": "brass_knuckles",
       "en": "brass knuckles",
+      "pt": "soco-inglês",
       "ru": "кастет",
       "ru_acc": "касте́т",
       "translit": "kastét",
@@ -14399,6 +14998,7 @@
     {
       "id": "breakfast",
       "en": "breakfast",
+      "pt": "café da manhã",
       "ru": "завтрак",
       "ru_acc": "за́втрак",
       "translit": "závtrak",
@@ -14421,6 +15021,7 @@
     {
       "id": "brooch",
       "en": "brooch",
+      "pt": "broche",
       "ru": "брошка",
       "ru_acc": "бро́шка",
       "translit": "bróshka",
@@ -14443,6 +15044,7 @@
     {
       "id": "bulldozer",
       "en": "bulldozer",
+      "pt": "trator (de terraplanagem/terraplenagem)",
       "ru": "бульдозер",
       "ru_acc": "бульдо́зер",
       "translit": "bul'dózer",
@@ -14465,6 +15067,7 @@
     {
       "id": "bulletproof_vest",
       "en": "bulletproof vest",
+      "pt": "colete à prova de balas",
       "ru": "бронежилет",
       "ru_acc": "бронежиле́т",
       "translit": "bronezhilét",
@@ -14487,6 +15090,7 @@
     {
       "id": "buoy",
       "en": "buoy",
+      "pt": "boia",
       "ru": "буй",
       "ru_acc": "бу́й",
       "translit": "búy",
@@ -14509,6 +15113,7 @@
     {
       "id": "burrito",
       "en": "burrito",
+      "pt": "burrito",
       "ru": "буррито",
       "ru_acc": "бурри́то",
       "translit": "burríto",
@@ -14531,6 +15136,7 @@
     {
       "id": "calamari",
       "en": "calamari",
+      "pt": "lula",
       "ru": "кальмар",
       "ru_acc": "кальма́р",
       "translit": "kal'már",
@@ -14553,6 +15159,7 @@
     {
       "id": "camel",
       "en": "camel",
+      "pt": "camelo",
       "ru": "верблюд",
       "ru_acc": "верблю́д",
       "translit": "verblyúd",
@@ -14597,6 +15204,7 @@
     {
       "id": "cantaloupe",
       "en": "cantaloupe",
+      "pt": "meloa",
       "ru": "канталупа",
       "ru_acc": "канталу́па",
       "translit": "kantalúpa",
@@ -14619,6 +15227,7 @@
     {
       "id": "cape",
       "en": "cape",
+      "pt": "cabo",
       "ru": "мыс",
       "ru_acc": "мы́с",
       "translit": "mýs",
@@ -14641,6 +15250,7 @@
     {
       "id": "cardboard",
       "en": "cardboard",
+      "pt": "papelão",
       "ru": "картон",
       "ru_acc": "карто́н",
       "translit": "kartón",
@@ -14663,6 +15273,7 @@
     {
       "id": "cardigan",
       "en": "cardigan",
+      "pt": "cardigã",
       "ru": "кардиган",
       "ru_acc": "кардига́н",
       "translit": "kardigán",
@@ -14685,6 +15296,7 @@
     {
       "id": "catfish",
       "en": "catfish",
+      "pt": "peixe-gato",
       "ru": "сом",
       "ru_acc": "со́м",
       "translit": "sóm",
@@ -14707,6 +15319,7 @@
     {
       "id": "caviar",
       "en": "caviar",
+      "pt": "caviar",
       "ru": "икра",
       "ru_acc": "икра́",
       "translit": "ikrá",
@@ -14729,6 +15342,7 @@
     {
       "id": "cello",
       "en": "cello",
+      "pt": "violoncelo",
       "ru": "виолончель",
       "ru_acc": "виолонче́ль",
       "translit": "violonchél'",
@@ -14751,6 +15365,7 @@
     {
       "id": "centipede",
       "en": "centipede",
+      "pt": "centopeia",
       "ru": "сороконожка",
       "ru_acc": "сороконо́жка",
       "translit": "sorokonózhka",
@@ -14773,6 +15388,7 @@
     {
       "id": "centrifuge",
       "en": "centrifuge",
+      "pt": "centrífuga",
       "ru": "центрифуга",
       "ru_acc": "центрифу́га",
       "translit": "tsentrifúga",
@@ -14795,6 +15411,7 @@
     {
       "id": "chainsaw",
       "en": "chainsaw",
+      "pt": "motosserra",
       "ru": "бензопила",
       "ru_acc": "бензопила́",
       "translit": "benzopilá",
@@ -14817,6 +15434,7 @@
     {
       "id": "chalice",
       "en": "chalice",
+      "pt": "cálice",
       "ru": "потир",
       "ru_acc": "поти́р",
       "translit": "potír",
@@ -14839,6 +15457,7 @@
     {
       "id": "cheeseburger",
       "en": "cheeseburger",
+      "pt": "cheeseburger",
       "ru": "чизбургер",
       "ru_acc": "чи́збургер",
       "translit": "chízburger",
@@ -14861,6 +15480,7 @@
     {
       "id": "cheetah",
       "en": "cheetah",
+      "pt": "guepardo",
       "ru": "гепард",
       "ru_acc": "гепа́рд",
       "translit": "gepárd",
@@ -14883,6 +15503,7 @@
     {
       "id": "chipmunk",
       "en": "chipmunk",
+      "pt": "tâmia",
       "ru": "бурундук",
       "ru_acc": "бурунду́к",
       "translit": "burundúk",
@@ -14905,6 +15526,7 @@
     {
       "id": "chisel",
       "en": "chisel",
+      "pt": "cinzel",
       "ru": "долото",
       "ru_acc": "долото́",
       "translit": "dolotó",
@@ -14927,6 +15549,7 @@
     {
       "id": "cigar",
       "en": "cigar",
+      "pt": "charuto",
       "ru": "сигара",
       "ru_acc": "сига́ра",
       "translit": "sigára",
@@ -14949,6 +15572,7 @@
     {
       "id": "cigarette",
       "en": "cigarette",
+      "pt": "cigarro",
       "ru": "сигарета",
       "ru_acc": "сигаре́та",
       "translit": "sigaréta",
@@ -14971,6 +15595,7 @@
     {
       "id": "cilantro",
       "en": "cilantro",
+      "pt": "coentro",
       "ru": "кинза",
       "ru_acc": "кинза́",
       "translit": "kinzá",
@@ -14993,6 +15618,7 @@
     {
       "id": "clam",
       "en": "clam",
+      "pt": "amêijoa",
       "ru": "моллюск",
       "ru_acc": "моллю́ск",
       "translit": "mollyúsk",
@@ -15015,6 +15641,7 @@
     {
       "id": "clarinet",
       "en": "clarinet",
+      "pt": "clarinete",
       "ru": "кларнет",
       "ru_acc": "кларне́т",
       "translit": "klarnét",
@@ -15037,6 +15664,7 @@
     {
       "id": "clothes",
       "en": "clothes",
+      "pt": "roupa",
       "ru": "одежда",
       "ru_acc": "оде́жда",
       "translit": "odézhda",
@@ -15059,6 +15687,7 @@
     {
       "id": "clover",
       "en": "clover",
+      "pt": "trevo",
       "ru": "клевер",
       "ru_acc": "кле́вер",
       "translit": "kléver",
@@ -15081,6 +15710,7 @@
     {
       "id": "cobra",
       "en": "cobra",
+      "pt": "cobra-capelo",
       "ru": "кобра",
       "ru_acc": "ко́бра",
       "translit": "kóbra",
@@ -15103,6 +15733,7 @@
     {
       "id": "cockatoo",
       "en": "cockatoo",
+      "pt": "cacatua",
       "ru": "какаду",
       "ru_acc": "какаду́",
       "translit": "kakadú",
@@ -15125,6 +15756,7 @@
     {
       "id": "cockroach",
       "en": "cockroach",
+      "pt": "barata",
       "ru": "таракан",
       "ru_acc": "тарака́н",
       "translit": "tarakán",
@@ -15147,6 +15779,7 @@
     {
       "id": "coffee_pot",
       "en": "coffee pot",
+      "pt": "cafeteira",
       "ru": "кофейник",
       "ru_acc": "кофе́йник",
       "translit": "koféynik",
@@ -15169,6 +15802,7 @@
     {
       "id": "coffin",
       "en": "coffin",
+      "pt": "caixão",
       "ru": "гроб",
       "ru_acc": "гро́б",
       "translit": "grób",
@@ -15191,6 +15825,7 @@
     {
       "id": "comic_book",
       "en": "comic book",
+      "pt": "(revista de) história em quadrinhos",
       "ru": "комикс",
       "ru_acc": "ко́микс",
       "translit": "kómiks",
@@ -15213,6 +15848,7 @@
     {
       "id": "compost",
       "en": "compost",
+      "pt": "composto",
       "ru": "компост",
       "ru_acc": "компо́ст",
       "translit": "kompóst",
@@ -15235,6 +15871,7 @@
     {
       "id": "confetti",
       "en": "confetti",
+      "pt": "confete",
       "ru": "конфетти",
       "ru_acc": "конфетти́",
       "translit": "konfettí",
@@ -15257,6 +15894,7 @@
     {
       "id": "coop",
       "en": "coop",
+      "pt": "galinheiro",
       "ru": "курятник",
       "ru_acc": "куря́тник",
       "translit": "kuryátnik",
@@ -15279,6 +15917,7 @@
     {
       "id": "corset",
       "en": "corset",
+      "pt": "espartilho",
       "ru": "корсет",
       "ru_acc": "корсе́т",
       "translit": "korsét",
@@ -15301,6 +15940,7 @@
     {
       "id": "countertop",
       "en": "countertop",
+      "pt": "bancada",
       "ru": "столешница",
       "ru_acc": "столе́шница",
       "translit": "stoléshnitsa",
@@ -15323,6 +15963,7 @@
     {
       "id": "crayfish",
       "en": "crayfish",
+      "pt": "lagostim",
       "ru": "рак",
       "ru_acc": "ра́к",
       "translit": "rák",
@@ -15345,6 +15986,7 @@
     {
       "id": "croissant",
       "en": "croissant",
+      "pt": "croissant",
       "ru": "круассан",
       "ru_acc": "круасса́н",
       "translit": "kruassán",
@@ -15367,6 +16009,7 @@
     {
       "id": "crossbow",
       "en": "crossbow",
+      "pt": "besta",
       "ru": "арбалет",
       "ru_acc": "арбале́т",
       "translit": "arbalét",
@@ -15411,6 +16054,7 @@
     {
       "id": "crowbar",
       "en": "crowbar",
+      "pt": "pé de cabra",
       "ru": "лом",
       "ru_acc": "ло́м",
       "translit": "lóm",
@@ -15433,6 +16077,7 @@
     {
       "id": "cufflink",
       "en": "cufflink",
+      "pt": "abotoadura",
       "ru": "запонка",
       "ru_acc": "за́понка",
       "translit": "záponka",
@@ -15455,6 +16100,7 @@
     {
       "id": "dessert",
       "en": "dessert",
+      "pt": "sobremesa",
       "ru": "десерт",
       "ru_acc": "десе́рт",
       "translit": "desért",
@@ -15477,6 +16123,7 @@
     {
       "id": "dragonfly",
       "en": "dragonfly",
+      "pt": "libélula",
       "ru": "стрекоза",
       "ru_acc": "стрекоза́",
       "translit": "strekozá",
@@ -15499,6 +16146,7 @@
     {
       "id": "duckling",
       "en": "duckling",
+      "pt": "patinho",
       "ru": "утёнок",
       "ru_acc": "утёнок",
       "translit": "utyónok",
@@ -15521,6 +16169,7 @@
     {
       "id": "duct",
       "en": "duct",
+      "pt": "duto",
       "ru": "канал",
       "ru_acc": "кана́л",
       "translit": "kanál",
@@ -15543,6 +16192,7 @@
     {
       "id": "dumpster",
       "en": "dumpster",
+      "pt": "caçamba de lixo",
       "ru": "мусорка",
       "ru_acc": "му́сорка",
       "translit": "músorka",
@@ -15587,6 +16237,7 @@
     {
       "id": "easel",
       "en": "easel",
+      "pt": "cavalete",
       "ru": "мольберт",
       "ru_acc": "мольбе́рт",
       "translit": "mol'bért",
@@ -15609,6 +16260,7 @@
     {
       "id": "eel",
       "en": "eel",
+      "pt": "enguia",
       "ru": "угорь",
       "ru_acc": "у́горь",
       "translit": "úgor'",
@@ -15631,6 +16283,7 @@
     {
       "id": "espresso",
       "en": "espresso",
+      "pt": "café expresso",
       "ru": "эспрессо",
       "ru_acc": "эспре́ссо",
       "translit": "esprésso",
@@ -15653,6 +16306,7 @@
     {
       "id": "eyepiece",
       "en": "eyepiece",
+      "pt": "ocular",
       "ru": "окуляр",
       "ru_acc": "окуля́р",
       "translit": "okulyár",
@@ -15697,6 +16351,7 @@
     {
       "id": "falcon",
       "en": "falcon",
+      "pt": "falcão",
       "ru": "сокол",
       "ru_acc": "со́кол",
       "translit": "sókol",
@@ -15719,6 +16374,7 @@
     {
       "id": "fast_food",
       "en": "fast food",
+      "pt": "fast food",
       "ru": "фастфуд",
       "ru_acc": "фастфу́д",
       "translit": "fastfúd",
@@ -15741,6 +16397,7 @@
     {
       "id": "fax",
       "en": "fax",
+      "pt": "fax",
       "ru": "факс",
       "ru_acc": "фа́кс",
       "translit": "fáks",
@@ -15763,6 +16420,7 @@
     {
       "id": "fern",
       "en": "fern",
+      "pt": "samambaia",
       "ru": "папоротник",
       "ru_acc": "па́поротник",
       "translit": "páporotnik",
@@ -15785,6 +16443,7 @@
     {
       "id": "ferret",
       "en": "ferret",
+      "pt": "furão",
       "ru": "хорёк",
       "ru_acc": "хорёк",
       "translit": "khoryók",
@@ -15807,6 +16466,7 @@
     {
       "id": "figurine",
       "en": "figurine",
+      "pt": "estatueta",
       "ru": "статуэтка",
       "ru_acc": "статуэ́тка",
       "translit": "statuétka",
@@ -15829,6 +16489,7 @@
     {
       "id": "firewood",
       "en": "firewood",
+      "pt": "lenha",
       "ru": "дрова",
       "ru_acc": "дрова́",
       "translit": "drová",
@@ -15851,6 +16512,7 @@
     {
       "id": "flagpole",
       "en": "flagpole",
+      "pt": "mastro",
       "ru": "древко",
       "ru_acc": "дре́вко",
       "translit": "drévko",
@@ -15873,6 +16535,7 @@
     {
       "id": "flamethrower",
       "en": "flamethrower",
+      "pt": "lança-chamas",
       "ru": "огнемёт",
       "ru_acc": "огнемёт",
       "translit": "ognemyót",
@@ -15895,6 +16558,7 @@
     {
       "id": "flyswatter",
       "en": "flyswatter",
+      "pt": "matamoscas",
       "ru": "мухобойка",
       "ru_acc": "мухобо́йка",
       "translit": "mukhobóyka",
@@ -15917,6 +16581,7 @@
     {
       "id": "fondue",
       "en": "fondue",
+      "pt": "fondue",
       "ru": "фондю",
       "ru_acc": "фондю́",
       "translit": "fondyú",
@@ -15939,6 +16604,7 @@
     {
       "id": "footwear",
       "en": "footwear",
+      "pt": "calçado",
       "ru": "обувь",
       "ru_acc": "о́бувь",
       "translit": "óbuv'",
@@ -15961,6 +16627,7 @@
     {
       "id": "fountain_pen",
       "en": "fountain pen",
+      "pt": "caneta de tinta permanente",
       "ru": "авторучка",
       "ru_acc": "автору́чка",
       "translit": "avtorúchka",
@@ -15983,6 +16650,7 @@
     {
       "id": "french_fries",
       "en": "french fries",
+      "pt": "batatas fritas",
       "ru": "ломтик",
       "ru_acc": "ло́мтик",
       "translit": "lómtik",
@@ -16005,6 +16673,7 @@
     {
       "id": "funnel",
       "en": "funnel",
+      "pt": "funil",
       "ru": "воронка",
       "ru_acc": "воро́нка",
       "translit": "vorónka",
@@ -16027,6 +16696,7 @@
     {
       "id": "gas_mask",
       "en": "gas mask",
+      "pt": "máscara de gás",
       "ru": "противогаз",
       "ru_acc": "противога́з",
       "translit": "protivogáz",
@@ -16049,6 +16719,7 @@
     {
       "id": "gazelle",
       "en": "gazelle",
+      "pt": "gazela",
       "ru": "газель",
       "ru_acc": "газе́ль",
       "translit": "gazél'",
@@ -16071,6 +16742,7 @@
     {
       "id": "goblet",
       "en": "goblet",
+      "pt": "cálice",
       "ru": "кубок",
       "ru_acc": "ку́бок",
       "translit": "kúbok",
@@ -16093,6 +16765,7 @@
     {
       "id": "gong",
       "en": "gong",
+      "pt": "gongo",
       "ru": "гонг",
       "ru_acc": "го́нг",
       "translit": "góng",
@@ -16115,6 +16788,7 @@
     {
       "id": "gopher",
       "en": "gopher",
+      "pt": "geômis",
       "ru": "суслик",
       "ru_acc": "су́слик",
       "translit": "súslik",
@@ -16137,6 +16811,7 @@
     {
       "id": "graffiti",
       "en": "graffiti",
+      "pt": "grafite",
       "ru": "граффити",
       "ru_acc": "граффи́ти",
       "translit": "graffíti",
@@ -16159,6 +16834,7 @@
     {
       "id": "granite",
       "en": "granite",
+      "pt": "granito",
       "ru": "гранит",
       "ru_acc": "грани́т",
       "translit": "granít",
@@ -16181,6 +16857,7 @@
     {
       "id": "grenade",
       "en": "grenade",
+      "pt": "granada",
       "ru": "граната",
       "ru_acc": "грана́та",
       "translit": "granáta",
@@ -16203,6 +16880,7 @@
     {
       "id": "gum",
       "en": "gum",
+      "pt": "gengiva",
       "ru": "десна",
       "ru_acc": "десна́",
       "translit": "desná",
@@ -16225,6 +16903,7 @@
     {
       "id": "gurney",
       "en": "gurney",
+      "pt": "marquesa",
       "ru": "каталка",
       "ru_acc": "ката́лка",
       "translit": "katálka",
@@ -16247,6 +16926,7 @@
     {
       "id": "hail",
       "en": "hail",
+      "pt": "granizo",
       "ru": "град",
       "ru_acc": "гра́д",
       "translit": "grád",
@@ -16291,6 +16971,7 @@
     {
       "id": "hairpin",
       "en": "hairpin",
+      "pt": "grampo",
       "ru": "шпилька",
       "ru_acc": "шпи́лька",
       "translit": "shpíl'ka",
@@ -16313,6 +16994,7 @@
     {
       "id": "handcuff",
       "en": "handcuff",
+      "pt": "algema",
       "ru": "наручник",
       "ru_acc": "нару́чник",
       "translit": "narúchnik",
@@ -16335,6 +17017,7 @@
     {
       "id": "handgun",
       "en": "handgun",
+      "pt": "arma de fogo curta",
       "ru": "пистолет",
       "ru_acc": "пистоле́т",
       "translit": "pistolét",
@@ -16357,6 +17040,7 @@
     {
       "id": "harp",
       "en": "harp",
+      "pt": "harpa",
       "ru": "арфа",
       "ru_acc": "а́рфа",
       "translit": "árfa",
@@ -16379,6 +17063,7 @@
     {
       "id": "harpsichord",
       "en": "harpsichord",
+      "pt": "cravo",
       "ru": "клавесин",
       "ru_acc": "клавеси́н",
       "translit": "klavesín",
@@ -16401,6 +17086,7 @@
     {
       "id": "hatchet",
       "en": "hatchet",
+      "pt": "machadinha",
       "ru": "топорик",
       "ru_acc": "топо́рик",
       "translit": "topórik",
@@ -16423,6 +17109,7 @@
     {
       "id": "hay",
       "en": "hay",
+      "pt": "feno",
       "ru": "сено",
       "ru_acc": "се́но",
       "translit": "séno",
@@ -16445,6 +17132,7 @@
     {
       "id": "headscarf",
       "en": "headscarf",
+      "pt": "xaile",
       "ru": "платок",
       "ru_acc": "плато́к",
       "translit": "platók",
@@ -16467,6 +17155,7 @@
     {
       "id": "helmet",
       "en": "helmet",
+      "pt": "capacete",
       "ru": "шлем",
       "ru_acc": "шле́м",
       "translit": "shlém",
@@ -16489,6 +17178,7 @@
     {
       "id": "hip",
       "en": "hip",
+      "pt": "quadril",
       "ru": "бедро",
       "ru_acc": "бедро́",
       "translit": "bedró",
@@ -16511,6 +17201,7 @@
     {
       "id": "hippopotamus",
       "en": "hippopotamus",
+      "pt": "hipopótamo",
       "ru": "гиппопотам",
       "ru_acc": "гиппопота́м",
       "translit": "gippopotám",
@@ -16533,6 +17224,7 @@
     {
       "id": "hoe",
       "en": "hoe",
+      "pt": "enxada",
       "ru": "тяпка",
       "ru_acc": "тя́пка",
       "translit": "tyápka",
@@ -16555,6 +17247,7 @@
     {
       "id": "hookah",
       "en": "hookah",
+      "pt": "narguilé",
       "ru": "кальян",
       "ru_acc": "калья́н",
       "translit": "kal'yán",
@@ -16577,6 +17270,7 @@
     {
       "id": "hose",
       "en": "hose",
+      "pt": "mangueira",
       "ru": "шланг",
       "ru_acc": "шла́нг",
       "translit": "shláng",
@@ -16599,6 +17293,7 @@
     {
       "id": "hubcap",
       "en": "hubcap",
+      "pt": "calota",
       "ru": "колпак",
       "ru_acc": "колпа́к",
       "translit": "kolpák",
@@ -16621,6 +17316,7 @@
     {
       "id": "humidifier",
       "en": "humidifier",
+      "pt": "umidificador",
       "ru": "увлажнитель",
       "ru_acc": "увлажни́тель",
       "translit": "uvlazhnítel'",
@@ -16643,6 +17339,7 @@
     {
       "id": "hummingbird",
       "en": "hummingbird",
+      "pt": "beija-flor",
       "ru": "колибри",
       "ru_acc": "коли́бри",
       "translit": "kolíbri",
@@ -16665,6 +17362,7 @@
     {
       "id": "hyena",
       "en": "hyena",
+      "pt": "hiena",
       "ru": "гиена",
       "ru_acc": "гие́на",
       "translit": "giyéna",
@@ -16687,6 +17385,7 @@
     {
       "id": "icicle",
       "en": "icicle",
+      "pt": "sincelo",
       "ru": "сосулька",
       "ru_acc": "сосу́лька",
       "translit": "sosúl'ka",
@@ -16709,6 +17408,7 @@
     {
       "id": "incense",
       "en": "incense",
+      "pt": "incenso",
       "ru": "ладан",
       "ru_acc": "ла́дан",
       "translit": "ládan",
@@ -16731,6 +17431,7 @@
     {
       "id": "inkwell",
       "en": "inkwell",
+      "pt": "tinteiro",
       "ru": "чернильница",
       "ru_acc": "черни́льница",
       "translit": "cherníl'nitsa",
@@ -16753,6 +17454,7 @@
     {
       "id": "insole",
       "en": "insole",
+      "pt": "palmilha",
       "ru": "стелька",
       "ru_acc": "сте́лька",
       "translit": "stél'ka",
@@ -16775,6 +17477,7 @@
     {
       "id": "invertebrate",
       "en": "invertebrate",
+      "pt": "invertebrado",
       "ru": "беспозвоночное",
       "ru_acc": "беспозвоно́чное",
       "translit": "bespozvonóchnoye",
@@ -16797,6 +17500,7 @@
     {
       "id": "isopod",
       "en": "isopod",
+      "pt": "isópode",
       "ru": "изопод",
       "ru_acc": "изопо́д",
       "translit": "izopód",
@@ -16819,6 +17523,7 @@
     {
       "id": "jacuzzi",
       "en": "jacuzzi",
+      "pt": "jacúzi",
       "ru": "джакузи",
       "ru_acc": "джаку́зи",
       "translit": "dzhakúzi",
@@ -16841,6 +17546,7 @@
     {
       "id": "jeep",
       "en": "jeep",
+      "pt": "jipe",
       "ru": "джип",
       "ru_acc": "джи́п",
       "translit": "dzhíp",
@@ -16863,6 +17569,7 @@
     {
       "id": "jet_ski",
       "en": "jet ski",
+      "pt": "jet ski",
       "ru": "гидроцикл",
       "ru_acc": "гидроци́кл",
       "translit": "gidrotsíkl",
@@ -16885,6 +17592,7 @@
     {
       "id": "joystick",
       "en": "joystick",
+      "pt": "manche",
       "ru": "джойстик",
       "ru_acc": "джо́йстик",
       "translit": "dzhóystik",
@@ -16907,6 +17615,7 @@
     {
       "id": "kangaroo",
       "en": "kangaroo",
+      "pt": "canguru",
       "ru": "кенгуру",
       "ru_acc": "кенгуру́",
       "translit": "kengurú",
@@ -16929,6 +17638,7 @@
     {
       "id": "kayak",
       "en": "kayak",
+      "pt": "caiaque",
       "ru": "байдарка",
       "ru_acc": "байда́рка",
       "translit": "baydárka",
@@ -16951,6 +17661,7 @@
     {
       "id": "keg",
       "en": "keg",
+      "pt": "barrica",
       "ru": "бочонок",
       "ru_acc": "бочо́нок",
       "translit": "bochónok",
@@ -16973,6 +17684,7 @@
     {
       "id": "ketchup",
       "en": "ketchup",
+      "pt": "ketchup",
       "ru": "кетчуп",
       "ru_acc": "ке́тчуп",
       "translit": "kétchup",
@@ -16995,6 +17707,7 @@
     {
       "id": "kilt",
       "en": "kilt",
+      "pt": "kilt",
       "ru": "килт",
       "ru_acc": "ки́лт",
       "translit": "kílt",
@@ -17017,6 +17730,7 @@
     {
       "id": "kimono",
       "en": "kimono",
+      "pt": "quimono",
       "ru": "кимоно",
       "ru_acc": "кимоно́",
       "translit": "kimonó",
@@ -17039,6 +17753,7 @@
     {
       "id": "koala",
       "en": "koala",
+      "pt": "coala",
       "ru": "коала",
       "ru_acc": "коа́ла",
       "translit": "koála",
@@ -17061,6 +17776,7 @@
     {
       "id": "lampshade",
       "en": "lampshade",
+      "pt": "abajur",
       "ru": "абажур",
       "ru_acc": "абажу́р",
       "translit": "abazhúr",
@@ -17083,6 +17799,7 @@
     {
       "id": "latte",
       "en": "latte",
+      "pt": "latte",
       "ru": "латте",
       "ru_acc": "ла́тте",
       "translit": "látte",
@@ -17105,6 +17822,7 @@
     {
       "id": "lava",
       "en": "lava",
+      "pt": "lava",
       "ru": "лава",
       "ru_acc": "ла́ва",
       "translit": "láva",
@@ -17127,6 +17845,7 @@
     {
       "id": "leek",
       "en": "leek",
+      "pt": "porro",
       "ru": "лук-порей",
       "ru_acc": "лук-поре́й",
       "translit": "luk-poréy",
@@ -17149,6 +17868,7 @@
     {
       "id": "leopard",
       "en": "leopard",
+      "pt": "leopardo",
       "ru": "леопард",
       "ru_acc": "леопа́рд",
       "translit": "leopárd",
@@ -17171,6 +17891,7 @@
     {
       "id": "lighter",
       "en": "lighter",
+      "pt": "acendedor",
       "ru": "зажигалка",
       "ru_acc": "зажига́лка",
       "translit": "zazhigálka",
@@ -17193,6 +17914,7 @@
     {
       "id": "lighthouse",
       "en": "lighthouse",
+      "pt": "farol",
       "ru": "маяк",
       "ru_acc": "мая́к",
       "translit": "mayák",
@@ -17215,6 +17937,7 @@
     {
       "id": "lily",
       "en": "lily",
+      "pt": "lírio",
       "ru": "лилия",
       "ru_acc": "ли́лия",
       "translit": "líliya",
@@ -17237,6 +17960,7 @@
     {
       "id": "llama",
       "en": "llama",
+      "pt": "lhama",
       "ru": "лама",
       "ru_acc": "ла́ма",
       "translit": "láma",
@@ -17259,6 +17983,7 @@
     {
       "id": "lobster",
       "en": "lobster",
+      "pt": "lagosta",
       "ru": "омар",
       "ru_acc": "ома́р",
       "translit": "omár",
@@ -17281,6 +18006,7 @@
     {
       "id": "locker",
       "en": "locker",
+      "pt": "armário",
       "ru": "шкафчик",
       "ru_acc": "шка́фчик",
       "translit": "shkáfchik",
@@ -17303,6 +18029,7 @@
     {
       "id": "lollipop",
       "en": "lollipop",
+      "pt": "sambapito",
       "ru": "леденец",
       "ru_acc": "ледене́ц",
       "translit": "ledenéts",
@@ -17325,6 +18052,7 @@
     {
       "id": "luggage",
       "en": "luggage",
+      "pt": "bagagem",
       "ru": "багаж",
       "ru_acc": "бага́ж",
       "translit": "bagázh",
@@ -17347,6 +18075,7 @@
     {
       "id": "lynx",
       "en": "lynx",
+      "pt": "lince",
       "ru": "рысь",
       "ru_acc": "ры́сь",
       "translit": "rýs'",
@@ -17369,6 +18098,7 @@
     {
       "id": "machete",
       "en": "machete",
+      "pt": "catana",
       "ru": "мачете",
       "ru_acc": "маче́те",
       "translit": "machéte",
@@ -17391,6 +18121,7 @@
     {
       "id": "machine_gun",
       "en": "machine gun",
+      "pt": "metralhadora",
       "ru": "автомат",
       "ru_acc": "автома́т",
       "translit": "avtomát",
@@ -17413,6 +18144,7 @@
     {
       "id": "magnet",
       "en": "magnet",
+      "pt": "ímã",
       "ru": "магнит",
       "ru_acc": "магни́т",
       "translit": "magnít",
@@ -17435,6 +18167,7 @@
     {
       "id": "magnifying_glass",
       "en": "magnifying glass",
+      "pt": "lupa",
       "ru": "лупа",
       "ru_acc": "лу́па",
       "translit": "lúpa",
@@ -17457,6 +18190,7 @@
     {
       "id": "manatee",
       "en": "manatee",
+      "pt": "peixe-boi",
       "ru": "ламантин",
       "ru_acc": "ламанти́н",
       "translit": "lamantín",
@@ -17479,6 +18213,7 @@
     {
       "id": "manhole",
       "en": "manhole",
+      "pt": "bueiro",
       "ru": "люк",
       "ru_acc": "лю́к",
       "translit": "lyúk",
@@ -17501,6 +18236,7 @@
     {
       "id": "marmalade",
       "en": "marmalade",
+      "pt": "geleia",
       "ru": "джем",
       "ru_acc": "дже́м",
       "translit": "dzhém",
@@ -17523,6 +18259,7 @@
     {
       "id": "marshmallow",
       "en": "marshmallow",
+      "pt": "marshmallow",
       "ru": "маршмэллоу",
       "ru_acc": "маршмэ́ллоу",
       "translit": "marshméllou",
@@ -17545,6 +18282,7 @@
     {
       "id": "mascara",
       "en": "mascara",
+      "pt": "rímel",
       "ru": "тушь",
       "ru_acc": "ту́шь",
       "translit": "túsh'",
@@ -17567,6 +18305,7 @@
     {
       "id": "meatball",
       "en": "meatball",
+      "pt": "almôndega",
       "ru": "фрикаделька",
       "ru_acc": "фрикаде́лька",
       "translit": "frikadél'ka",
@@ -17589,6 +18328,7 @@
     {
       "id": "medal",
       "en": "medal",
+      "pt": "medalha",
       "ru": "медаль",
       "ru_acc": "меда́ль",
       "translit": "medál'",
@@ -17611,6 +18351,7 @@
     {
       "id": "meerkat",
       "en": "meerkat",
+      "pt": "suricate",
       "ru": "сурикат",
       "ru_acc": "сурика́т",
       "translit": "surikát",
@@ -17633,6 +18374,7 @@
     {
       "id": "megaphone",
       "en": "megaphone",
+      "pt": "megafone",
       "ru": "мегафон",
       "ru_acc": "мегафо́н",
       "translit": "megafón",
@@ -17655,6 +18397,7 @@
     {
       "id": "metronome",
       "en": "metronome",
+      "pt": "metrônomo",
       "ru": "метроном",
       "ru_acc": "метроно́м",
       "translit": "metronóm",
@@ -17677,6 +18420,7 @@
     {
       "id": "microscope",
       "en": "microscope",
+      "pt": "microscópio",
       "ru": "микроскоп",
       "ru_acc": "микроско́п",
       "translit": "mikroskóp",
@@ -17699,6 +18443,7 @@
     {
       "id": "miniskirt",
       "en": "miniskirt",
+      "pt": "minissaia",
       "ru": "мини-юбка",
       "ru_acc": "мини-ю́бка",
       "translit": "mini-yúbka",
@@ -17721,6 +18466,7 @@
     {
       "id": "minivan",
       "en": "minivan",
+      "pt": "minivan",
       "ru": "минивэн",
       "ru_acc": "минивэ́н",
       "translit": "minivén",
@@ -17743,6 +18489,7 @@
     {
       "id": "modem",
       "en": "modem",
+      "pt": "modem",
       "ru": "модем",
       "ru_acc": "моде́м",
       "translit": "modém",
@@ -17765,6 +18512,7 @@
     {
       "id": "mole",
       "en": "mole",
+      "pt": "pinta",
       "ru": "родинка",
       "ru_acc": "ро́динка",
       "translit": "ródinka",
@@ -17787,6 +18535,7 @@
     {
       "id": "moose",
       "en": "moose",
+      "pt": "alce",
       "ru": "лось",
       "ru_acc": "ло́сь",
       "translit": "lós'",
@@ -17809,6 +18558,7 @@
     {
       "id": "mosquito_net",
       "en": "mosquito net",
+      "pt": "mosquiteiro",
       "ru": "накомарник",
       "ru_acc": "накома́рник",
       "translit": "nakomárnik",
@@ -17831,6 +18581,7 @@
     {
       "id": "moth",
       "en": "moth",
+      "pt": "traça",
       "ru": "моль",
       "ru_acc": "мо́ль",
       "translit": "mól'",
@@ -17853,6 +18604,7 @@
     {
       "id": "mulch",
       "en": "mulch",
+      "pt": "manta",
       "ru": "мульча",
       "ru_acc": "му́льча",
       "translit": "múl'cha",
@@ -17875,6 +18627,7 @@
     {
       "id": "nail_polish",
       "en": "nail polish",
+      "pt": "verniz",
       "ru": "лак",
       "ru_acc": "ла́к",
       "translit": "lák",
@@ -17897,6 +18650,7 @@
     {
       "id": "navel",
       "en": "navel",
+      "pt": "umbigo",
       "ru": "пупок",
       "ru_acc": "пупо́к",
       "translit": "pupók",
@@ -17919,6 +18673,7 @@
     {
       "id": "notepad",
       "en": "notepad",
+      "pt": "bloco de notas",
       "ru": "блокнот",
       "ru_acc": "блокно́т",
       "translit": "bloknót",
@@ -17941,6 +18696,7 @@
     {
       "id": "oar",
       "en": "oar",
+      "pt": "remo",
       "ru": "весло",
       "ru_acc": "весло́",
       "translit": "vesló",
@@ -17963,6 +18719,7 @@
     {
       "id": "oboe",
       "en": "oboe",
+      "pt": "oboé",
       "ru": "гобой",
       "ru_acc": "гобо́й",
       "translit": "gobóy",
@@ -17985,6 +18742,7 @@
     {
       "id": "octopus",
       "en": "octopus",
+      "pt": "polvo",
       "ru": "осьминог",
       "ru_acc": "осьмино́г",
       "translit": "os'minóg",
@@ -18007,6 +18765,7 @@
     {
       "id": "oilcan",
       "en": "oilcan",
+      "pt": "almotolia",
       "ru": "маслёнка",
       "ru_acc": "маслёнка",
       "translit": "maslyónka",
@@ -18029,6 +18788,7 @@
     {
       "id": "orangutan",
       "en": "orangutan",
+      "pt": "orangotango",
       "ru": "орангутан",
       "ru_acc": "орангута́н",
       "translit": "orangután",
@@ -18051,6 +18811,7 @@
     {
       "id": "origami",
       "en": "origami",
+      "pt": "origâmi",
       "ru": "оригами",
       "ru_acc": "орига́ми",
       "translit": "origámi",
@@ -18073,6 +18834,7 @@
     {
       "id": "ostrich",
       "en": "ostrich",
+      "pt": "avestruz",
       "ru": "страус",
       "ru_acc": "стра́ус",
       "translit": "stráus",
@@ -18095,6 +18857,7 @@
     {
       "id": "palm_tree",
       "en": "palm tree",
+      "pt": "palma",
       "ru": "пальма",
       "ru_acc": "па́льма",
       "translit": "pál'ma",
@@ -18117,6 +18880,7 @@
     {
       "id": "panda",
       "en": "panda",
+      "pt": "panda",
       "ru": "панда",
       "ru_acc": "па́нда",
       "translit": "pánda",
@@ -18139,6 +18903,7 @@
     {
       "id": "panties",
       "en": "panties",
+      "pt": "calcinha",
       "ru": "трусы",
       "ru_acc": "трусы́",
       "translit": "trusý",
@@ -18161,6 +18926,7 @@
     {
       "id": "payphone",
       "en": "payphone",
+      "pt": "orelhão",
       "ru": "таксофон",
       "ru_acc": "таксофо́н",
       "translit": "taksofón",
@@ -18183,6 +18949,7 @@
     {
       "id": "peacock",
       "en": "peacock",
+      "pt": "pavão real",
       "ru": "павлин",
       "ru_acc": "павли́н",
       "translit": "pavlín",
@@ -18205,6 +18972,7 @@
     {
       "id": "peanut",
       "en": "peanut",
+      "pt": "amendoim",
       "ru": "арахис",
       "ru_acc": "ара́хис",
       "translit": "arákhis",
@@ -18227,6 +18995,7 @@
     {
       "id": "pedal",
       "en": "pedal",
+      "pt": "pedal",
       "ru": "педаль",
       "ru_acc": "педа́ль",
       "translit": "pedál'",
@@ -18249,6 +19018,7 @@
     {
       "id": "pelican",
       "en": "pelican",
+      "pt": "pelicano",
       "ru": "пеликан",
       "ru_acc": "пелика́н",
       "translit": "pelikán",
@@ -18271,6 +19041,7 @@
     {
       "id": "pendulum",
       "en": "pendulum",
+      "pt": "pêndulo",
       "ru": "маятник",
       "ru_acc": "ма́ятник",
       "translit": "máyatnik",
@@ -18293,6 +19064,7 @@
     {
       "id": "pepper_mill",
       "en": "pepper mill",
+      "pt": "moedor de pimenta",
       "ru": "перцемолка",
       "ru_acc": "перцемо́лка",
       "translit": "pertsemólka",
@@ -18315,6 +19087,7 @@
     {
       "id": "periscope",
       "en": "periscope",
+      "pt": "periscópio",
       "ru": "перископ",
       "ru_acc": "периско́п",
       "translit": "periskóp",
@@ -18337,6 +19110,7 @@
     {
       "id": "petal",
       "en": "petal",
+      "pt": "pétala",
       "ru": "лепесток",
       "ru_acc": "лепесто́к",
       "translit": "lepestók",
@@ -18359,6 +19133,7 @@
     {
       "id": "pheasant",
       "en": "pheasant",
+      "pt": "faisão",
       "ru": "фазан",
       "ru_acc": "фаза́н",
       "translit": "fazán",
@@ -18381,6 +19156,7 @@
     {
       "id": "picture_frame",
       "en": "picture frame",
+      "pt": "porta-retratos",
       "ru": "фоторамка",
       "ru_acc": "фотора́мка",
       "translit": "fotorámka",
@@ -18403,6 +19179,7 @@
     {
       "id": "piglet",
       "en": "piglet",
+      "pt": "porquinho",
       "ru": "поросёнок",
       "ru_acc": "поросёнок",
       "translit": "porosyónok",
@@ -18425,6 +19202,7 @@
     {
       "id": "pine_needle",
       "en": "pine needle",
+      "pt": "caruma",
       "ru": "хвоя",
       "ru_acc": "хво́я",
       "translit": "khvóya",
@@ -18447,6 +19225,7 @@
     {
       "id": "pinecone",
       "en": "pinecone",
+      "pt": "pinha",
       "ru": "шишка",
       "ru_acc": "ши́шка",
       "translit": "shíshka",
@@ -18469,6 +19248,7 @@
     {
       "id": "pinwheel",
       "en": "pinwheel",
+      "pt": "cata-vento",
       "ru": "вертушка",
       "ru_acc": "верту́шка",
       "translit": "vertúshka",
@@ -18491,6 +19271,7 @@
     {
       "id": "place_mat",
       "en": "place mat",
+      "pt": "esteirinha",
       "ru": "подставка",
       "ru_acc": "подста́вка",
       "translit": "podstávka",
@@ -18513,6 +19294,7 @@
     {
       "id": "platypus",
       "en": "platypus",
+      "pt": "ornitorrinco",
       "ru": "утконос",
       "ru_acc": "утконо́с",
       "translit": "utkonós",
@@ -18535,6 +19317,7 @@
     {
       "id": "playpen",
       "en": "playpen",
+      "pt": "parque",
       "ru": "манеж",
       "ru_acc": "мане́ж",
       "translit": "manézh",
@@ -18579,6 +19362,7 @@
     {
       "id": "polo_shirt",
       "en": "polo shirt",
+      "pt": "polo",
       "ru": "поло",
       "ru_acc": "по́ло",
       "translit": "pólo",
@@ -18601,6 +19385,7 @@
     {
       "id": "polygraph",
       "en": "polygraph",
+      "pt": "polígrafo",
       "ru": "полиграф",
       "ru_acc": "полигра́ф",
       "translit": "poligráf",
@@ -18623,6 +19408,7 @@
     {
       "id": "pony",
       "en": "pony",
+      "pt": "pônei",
       "ru": "пони",
       "ru_acc": "по́ни",
       "translit": "póni",
@@ -18645,6 +19431,7 @@
     {
       "id": "poodle",
       "en": "poodle",
+      "pt": "caniche",
       "ru": "пудель",
       "ru_acc": "пу́дель",
       "translit": "púdel'",
@@ -18667,6 +19454,7 @@
     {
       "id": "popcorn",
       "en": "popcorn",
+      "pt": "pipoca",
       "ru": "попкорн",
       "ru_acc": "попко́рн",
       "translit": "popkórn",
@@ -18733,6 +19521,7 @@
     {
       "id": "propeller",
       "en": "propeller",
+      "pt": "propulsor",
       "ru": "пропеллер",
       "ru_acc": "пропе́ллер",
       "translit": "propéller",
@@ -18755,6 +19544,7 @@
     {
       "id": "puffin",
       "en": "puffin",
+      "pt": "papagaio-do-mar",
       "ru": "тупик",
       "ru_acc": "ту́пик",
       "translit": "túpik",
@@ -18777,6 +19567,7 @@
     {
       "id": "quiche",
       "en": "quiche",
+      "pt": "quiche",
       "ru": "киш",
       "ru_acc": "ки́ш",
       "translit": "kísh",
@@ -18799,6 +19590,7 @@
     {
       "id": "quilt",
       "en": "quilt",
+      "pt": "colcha",
       "ru": "перина",
       "ru_acc": "пери́на",
       "translit": "perína",
@@ -18821,6 +19613,7 @@
     {
       "id": "railing",
       "en": "railing",
+      "pt": "corrimão",
       "ru": "перила",
       "ru_acc": "пери́ла",
       "translit": "períla",
@@ -18843,6 +19636,7 @@
     {
       "id": "raisin",
       "en": "raisin",
+      "pt": "uva passa",
       "ru": "изюм",
       "ru_acc": "изю́м",
       "translit": "izyúm",
@@ -18865,6 +19659,7 @@
     {
       "id": "razor_blade",
       "en": "razor blade",
+      "pt": "lâmina de barbear",
       "ru": "лезвие",
       "ru_acc": "ле́звие",
       "translit": "lézviye",
@@ -18909,6 +19704,7 @@
     {
       "id": "record_player",
       "en": "record player",
+      "pt": "toca-discos",
       "ru": "проигрыватель",
       "ru_acc": "прои́грыватель",
       "translit": "proígryvatel'",
@@ -18931,6 +19727,7 @@
     {
       "id": "reptile",
       "en": "reptile",
+      "pt": "réptil",
       "ru": "пресмыкающееся",
       "ru_acc": "пресмыка́ющееся",
       "translit": "presmykáyushcheyesya",
@@ -18953,6 +19750,7 @@
     {
       "id": "revolver",
       "en": "revolver",
+      "pt": "revólver",
       "ru": "револьвер",
       "ru_acc": "револьве́р",
       "translit": "revol'vér",
@@ -18975,6 +19773,7 @@
     {
       "id": "rhinoceros",
       "en": "rhinoceros",
+      "pt": "rinoceronte",
       "ru": "носорог",
       "ru_acc": "носоро́г",
       "translit": "nosoróg",
@@ -18997,6 +19796,7 @@
     {
       "id": "rhubarb",
       "en": "rhubarb",
+      "pt": "ruibarbo",
       "ru": "ревень",
       "ru_acc": "реве́нь",
       "translit": "revén'",
@@ -19019,6 +19819,7 @@
     {
       "id": "rickshaw",
       "en": "rickshaw",
+      "pt": "jinriquixá",
       "ru": "рикша",
       "ru_acc": "ри́кша",
       "translit": "ríksha",
@@ -19041,6 +19842,7 @@
     {
       "id": "rifle",
       "en": "rifle",
+      "pt": "fuzil",
       "ru": "ружьё",
       "ru_acc": "ружьё",
       "translit": "ruzh'yó",
@@ -19063,6 +19865,7 @@
     {
       "id": "rocking_chair",
       "en": "rocking chair",
+      "pt": "cadeira de balanço",
       "ru": "кресло-качалка",
       "ru_acc": "кре́сло-кача́лка",
       "translit": "kréslo-kachálka",
@@ -19085,6 +19888,7 @@
     {
       "id": "salami",
       "en": "salami",
+      "pt": "salame",
       "ru": "салями",
       "ru_acc": "саля́ми",
       "translit": "salyámi",
@@ -19107,6 +19911,7 @@
     {
       "id": "sandal",
       "en": "sandal",
+      "pt": "sandália",
       "ru": "сандалия",
       "ru_acc": "санда́лия",
       "translit": "sandáliya",
@@ -19129,6 +19934,7 @@
     {
       "id": "sardine",
       "en": "sardine",
+      "pt": "sardinha",
       "ru": "сардина",
       "ru_acc": "сарди́на",
       "translit": "sardína",
@@ -19151,6 +19957,7 @@
     {
       "id": "sawhorse",
       "en": "sawhorse",
+      "pt": "cavalete",
       "ru": "козлы",
       "ru_acc": "ко́злы",
       "translit": "kózly",
@@ -19173,6 +19980,7 @@
     {
       "id": "scalpel",
       "en": "scalpel",
+      "pt": "bisturi",
       "ru": "скальпель",
       "ru_acc": "ска́льпель",
       "translit": "skál'pel'",
@@ -19195,6 +20003,7 @@
     {
       "id": "scoreboard",
       "en": "scoreboard",
+      "pt": "placar",
       "ru": "табло",
       "ru_acc": "табло́",
       "translit": "tabló",
@@ -19217,6 +20026,7 @@
     {
       "id": "scorpion",
       "en": "scorpion",
+      "pt": "escorpião",
       "ru": "скорпион",
       "ru_acc": "скорпио́н",
       "translit": "skorpión",
@@ -19283,6 +20093,7 @@
     {
       "id": "seafood",
       "en": "seafood",
+      "pt": "fruto do mar",
       "ru": "морепродукты",
       "ru_acc": "морепроду́кты",
       "translit": "moreprodúkty",
@@ -19305,6 +20116,7 @@
     {
       "id": "seal",
       "en": "seal",
+      "pt": "foca",
       "ru": "тюлень",
       "ru_acc": "тюле́нь",
       "translit": "tyulén'",
@@ -19327,6 +20139,7 @@
     {
       "id": "seaplane",
       "en": "seaplane",
+      "pt": "hidroavião",
       "ru": "гидросамолёт",
       "ru_acc": "гидросамолёт",
       "translit": "gidrosamolyót",
@@ -19349,6 +20162,7 @@
     {
       "id": "seaweed",
       "en": "seaweed",
+      "pt": "alga",
       "ru": "водоросль",
       "ru_acc": "во́доросль",
       "translit": "vódorosl'",
@@ -19393,6 +20207,7 @@
     {
       "id": "shark",
       "en": "shark",
+      "pt": "tubarão",
       "ru": "акула",
       "ru_acc": "аку́ла",
       "translit": "akúla",
@@ -19415,6 +20230,7 @@
     {
       "id": "shopping_cart",
       "en": "shopping cart",
+      "pt": "carrinho de supermercado",
       "ru": "тележка",
       "ru_acc": "теле́жка",
       "translit": "telézhka",
@@ -19437,6 +20253,7 @@
     {
       "id": "shower_cap",
       "en": "shower cap",
+      "pt": "touca de banho",
       "ru": "шапочка",
       "ru_acc": "ша́почка",
       "translit": "shápochka",
@@ -19459,6 +20276,7 @@
     {
       "id": "sickle",
       "en": "sickle",
+      "pt": "foice",
       "ru": "серп",
       "ru_acc": "се́рп",
       "translit": "sérp",
@@ -19481,6 +20299,7 @@
     {
       "id": "silicone",
       "en": "silicone",
+      "pt": "silicone",
       "ru": "силикон",
       "ru_acc": "силико́н",
       "translit": "silikón",
@@ -19503,6 +20322,7 @@
     {
       "id": "sledgehammer",
       "en": "sledgehammer",
+      "pt": "marreta",
       "ru": "кувалда",
       "ru_acc": "кува́лда",
       "translit": "kuválda",
@@ -19525,6 +20345,7 @@
     {
       "id": "slingshot",
       "en": "slingshot",
+      "pt": "estilingue",
       "ru": "рогатка",
       "ru_acc": "рога́тка",
       "translit": "rogátka",
@@ -19547,6 +20368,7 @@
     {
       "id": "snowboard",
       "en": "snowboard",
+      "pt": "snowboard",
       "ru": "сноуборд",
       "ru_acc": "сноубо́рд",
       "translit": "snoubórd",
@@ -19569,6 +20391,7 @@
     {
       "id": "snowmobile",
       "en": "snowmobile",
+      "pt": "motoneve",
       "ru": "снегоход",
       "ru_acc": "снегохо́д",
       "translit": "snegokhód",
@@ -19591,6 +20414,7 @@
     {
       "id": "snowshoe",
       "en": "snowshoe",
+      "pt": "raquete",
       "ru": "снегоступ",
       "ru_acc": "снегосту́п",
       "translit": "snegostúp",
@@ -19613,6 +20437,7 @@
     {
       "id": "soldering_iron",
       "en": "soldering iron",
+      "pt": "ferro de soldar",
       "ru": "паяльник",
       "ru_acc": "пая́льник",
       "translit": "payál'nik",
@@ -19635,6 +20460,7 @@
     {
       "id": "spool",
       "en": "spool",
+      "pt": "carretel",
       "ru": "катушка",
       "ru_acc": "кату́шка",
       "translit": "katúshka",
@@ -19657,6 +20483,7 @@
     {
       "id": "squash",
       "en": "squash",
+      "pt": "squash",
       "ru": "сквош",
       "ru_acc": "скво́ш",
       "translit": "skvósh",
@@ -19679,6 +20506,7 @@
     {
       "id": "stalagmite",
       "en": "stalagmite",
+      "pt": "estalagmite",
       "ru": "сталагмит",
       "ru_acc": "сталагми́т",
       "translit": "stalagmít",
@@ -19701,6 +20529,7 @@
     {
       "id": "star_fruit",
       "en": "star fruit",
+      "pt": "carambola",
       "ru": "карамбола",
       "ru_acc": "карамбо́ла",
       "translit": "karambóla",
@@ -19723,6 +20552,7 @@
     {
       "id": "station_wagon",
       "en": "station wagon",
+      "pt": "perua",
       "ru": "универсал",
       "ru_acc": "универса́л",
       "translit": "universál",
@@ -19745,6 +20575,7 @@
     {
       "id": "stethoscope",
       "en": "stethoscope",
+      "pt": "estetoscópio",
       "ru": "стетоскоп",
       "ru_acc": "стетоско́п",
       "translit": "stetoskóp",
@@ -19767,6 +20598,7 @@
     {
       "id": "stirrup",
       "en": "stirrup",
+      "pt": "estribo",
       "ru": "стремя",
       "ru_acc": "стре́мя",
       "translit": "strémya",
@@ -19789,6 +20621,7 @@
     {
       "id": "strainer",
       "en": "strainer",
+      "pt": "peneira",
       "ru": "сито",
       "ru_acc": "си́то",
       "translit": "síto",
@@ -19811,6 +20644,7 @@
     {
       "id": "sushi",
       "en": "sushi",
+      "pt": "sushi",
       "ru": "суши",
       "ru_acc": "су́ши",
       "translit": "súshi",
@@ -19833,6 +20667,7 @@
     {
       "id": "swan",
       "en": "swan",
+      "pt": "cisne",
       "ru": "лебедь",
       "ru_acc": "ле́бедь",
       "translit": "lébed'",
@@ -19855,6 +20690,7 @@
     {
       "id": "swordfish",
       "en": "swordfish",
+      "pt": "espadarte",
       "ru": "рыба-меч",
       "ru_acc": "ры́ба-ме́ч",
       "translit": "rýba-méch",
@@ -19877,6 +20713,7 @@
     {
       "id": "syrup",
       "en": "syrup",
+      "pt": "xarope",
       "ru": "сироп",
       "ru_acc": "сиро́п",
       "translit": "siróp",
@@ -19899,6 +20736,7 @@
     {
       "id": "tableware",
       "en": "tableware",
+      "pt": "serviço de mesa",
       "ru": "посуда",
       "ru_acc": "посу́да",
       "translit": "posúda",
@@ -19921,6 +20759,7 @@
     {
       "id": "taco",
       "en": "taco",
+      "pt": "taco",
       "ru": "тако",
       "ru_acc": "та́ко",
       "translit": "táko",
@@ -19943,6 +20782,7 @@
     {
       "id": "tadpole",
       "en": "tadpole",
+      "pt": "girino",
       "ru": "головастик",
       "ru_acc": "голова́стик",
       "translit": "golovástik",
@@ -19965,6 +20805,7 @@
     {
       "id": "tambourine",
       "en": "tambourine",
+      "pt": "pandeiro",
       "ru": "бубен",
       "ru_acc": "бу́бен",
       "translit": "búben",
@@ -19987,6 +20828,7 @@
     {
       "id": "tee",
       "en": "tee",
+      "pt": "tê",
       "ru": "ти",
       "ru_acc": "ти́",
       "translit": "tí",
@@ -20009,6 +20851,7 @@
     {
       "id": "telescope",
       "en": "telescope",
+      "pt": "telescópio",
       "ru": "телескоп",
       "ru_acc": "телеско́п",
       "translit": "teleskóp",
@@ -20031,6 +20874,7 @@
     {
       "id": "test_tube",
       "en": "test tube",
+      "pt": "proveta",
       "ru": "пробирка",
       "ru_acc": "проби́рка",
       "translit": "probírka",
@@ -20053,6 +20897,7 @@
     {
       "id": "thermos",
       "en": "thermos",
+      "pt": "garrafa térmica",
       "ru": "термос",
       "ru_acc": "те́рмос",
       "translit": "térmos",
@@ -20075,6 +20920,7 @@
     {
       "id": "thermostat",
       "en": "thermostat",
+      "pt": "termóstato",
       "ru": "термостат",
       "ru_acc": "термоста́т",
       "translit": "termostát",
@@ -20097,6 +20943,7 @@
     {
       "id": "tick",
       "en": "tick",
+      "pt": "carrapato",
       "ru": "клещ",
       "ru_acc": "кле́щ",
       "translit": "kléshch",
@@ -20119,6 +20966,7 @@
     {
       "id": "tin_can",
       "en": "tin can",
+      "pt": "latinha",
       "ru": "жестянка",
       "ru_acc": "жестя́нка",
       "translit": "zhestyánka",
@@ -20141,6 +20989,7 @@
     {
       "id": "tiramisu",
       "en": "tiramisu",
+      "pt": "tiramisu",
       "ru": "тирамису",
       "ru_acc": "тирамису́",
       "translit": "tiramisú",
@@ -20163,6 +21012,7 @@
     {
       "id": "toothpick",
       "en": "toothpick",
+      "pt": "palito",
       "ru": "зубочистка",
       "ru_acc": "зубочи́стка",
       "translit": "zubochístka",
@@ -20185,6 +21035,7 @@
     {
       "id": "top_hat",
       "en": "top hat",
+      "pt": "cartola",
       "ru": "цилиндр",
       "ru_acc": "цили́ндр",
       "translit": "tsilíndr",
@@ -20207,6 +21058,7 @@
     {
       "id": "torso",
       "en": "torso",
+      "pt": "tronco",
       "ru": "туловище",
       "ru_acc": "ту́ловище",
       "translit": "túlovishche",
@@ -20229,6 +21081,7 @@
     {
       "id": "tortilla",
       "en": "tortilla",
+      "pt": "tortilha",
       "ru": "тортилья",
       "ru_acc": "торти́лья",
       "translit": "tortíl'ya",
@@ -20251,6 +21104,7 @@
     {
       "id": "toucan",
       "en": "toucan",
+      "pt": "tucano",
       "ru": "тукан",
       "ru_acc": "тука́н",
       "translit": "tukán",
@@ -20273,6 +21127,7 @@
     {
       "id": "touchpad",
       "en": "touchpad",
+      "pt": "touchpad",
       "ru": "тачпад",
       "ru_acc": "тачпа́д",
       "translit": "tachpád",
@@ -20295,6 +21150,7 @@
     {
       "id": "tree_trunk",
       "en": "tree trunk",
+      "pt": "tronco",
       "ru": "ствол",
       "ru_acc": "ство́л",
       "translit": "stvól",
@@ -20317,6 +21173,7 @@
     {
       "id": "trident",
       "en": "trident",
+      "pt": "tridente",
       "ru": "трезубец",
       "ru_acc": "трезу́бец",
       "translit": "trezúbets",
@@ -20339,6 +21196,7 @@
     {
       "id": "tripod",
       "en": "tripod",
+      "pt": "tripé",
       "ru": "тренога",
       "ru_acc": "трено́га",
       "translit": "trenóga",
@@ -20361,6 +21219,7 @@
     {
       "id": "trombone",
       "en": "trombone",
+      "pt": "trombone",
       "ru": "тромбон",
       "ru_acc": "тромбо́н",
       "translit": "trombón",
@@ -20383,6 +21242,7 @@
     {
       "id": "tuba",
       "en": "tuba",
+      "pt": "tuba",
       "ru": "туба",
       "ru_acc": "ту́ба",
       "translit": "túba",
@@ -20405,6 +21265,7 @@
     {
       "id": "tugboat",
       "en": "tugboat",
+      "pt": "rebocador",
       "ru": "буксир",
       "ru_acc": "букси́р",
       "translit": "buksír",
@@ -20427,6 +21288,7 @@
     {
       "id": "tumbleweed",
       "en": "tumbleweed",
+      "pt": "bola de feno",
       "ru": "перекати-поле",
       "ru_acc": "перекати́-по́ле",
       "translit": "perekatí-póle",
@@ -20449,6 +21311,7 @@
     {
       "id": "tuning_fork",
       "en": "tuning fork",
+      "pt": "diapasão",
       "ru": "камертон",
       "ru_acc": "камерто́н",
       "translit": "kamertón",
@@ -20471,6 +21334,7 @@
     {
       "id": "turbine",
       "en": "turbine",
+      "pt": "turbina",
       "ru": "турбина",
       "ru_acc": "турби́на",
       "translit": "turbína",
@@ -20493,6 +21357,7 @@
     {
       "id": "turnstile",
       "en": "turnstile",
+      "pt": "roleta",
       "ru": "турникет",
       "ru_acc": "турнике́т",
       "translit": "turnikét",
@@ -20515,6 +21380,7 @@
     {
       "id": "tweezers",
       "en": "tweezers",
+      "pt": "pinça",
       "ru": "пинцет",
       "ru_acc": "пинце́т",
       "translit": "pintsét",
@@ -20537,6 +21403,7 @@
     {
       "id": "ukulele",
       "en": "ukulele",
+      "pt": "uquelele",
       "ru": "укулеле",
       "ru_acc": "укуле́ле",
       "translit": "ukuléle",
@@ -20581,6 +21448,7 @@
     {
       "id": "uniform",
       "en": "uniform",
+      "pt": "uniforme",
       "ru": "форма",
       "ru_acc": "фо́рма",
       "translit": "fórma",
@@ -20603,6 +21471,7 @@
     {
       "id": "vacuum",
       "en": "vacuum",
+      "pt": "vácuo",
       "ru": "вакуум",
       "ru_acc": "ва́куум",
       "translit": "vákuum",
@@ -20625,6 +21494,7 @@
     {
       "id": "vial",
       "en": "vial",
+      "pt": "frasco",
       "ru": "бутылочка",
       "ru_acc": "буты́лочка",
       "translit": "butýlochka",
@@ -20647,6 +21517,7 @@
     {
       "id": "videocassette",
       "en": "videocassette",
+      "pt": "videocassete",
       "ru": "видеокассета",
       "ru_acc": "видеокассе́та",
       "translit": "videokasséta",
@@ -20691,6 +21562,7 @@
     {
       "id": "vise",
       "en": "vise",
+      "pt": "torno",
       "ru": "тиски",
       "ru_acc": "тиски́",
       "translit": "tiskí",
@@ -20735,6 +21607,7 @@
     {
       "id": "walrus",
       "en": "walrus",
+      "pt": "morsa",
       "ru": "морж",
       "ru_acc": "мо́рж",
       "translit": "mórzh",
@@ -20757,6 +21630,7 @@
     {
       "id": "wand",
       "en": "wand",
+      "pt": "varinha",
       "ru": "палочка",
       "ru_acc": "па́лочка",
       "translit": "pálochka",
@@ -20779,6 +21653,7 @@
     {
       "id": "warthog",
       "en": "warthog",
+      "pt": "facochero",
       "ru": "бородавочник",
       "ru_acc": "борода́вочник",
       "translit": "borodávochnik",
@@ -20801,6 +21676,7 @@
     {
       "id": "washcloth",
       "en": "washcloth",
+      "pt": "flanela",
       "ru": "мочалка",
       "ru_acc": "моча́лка",
       "translit": "mochálka",
@@ -20823,6 +21699,7 @@
     {
       "id": "wasp",
       "en": "wasp",
+      "pt": "vespa",
       "ru": "оса",
       "ru_acc": "оса́",
       "translit": "osá",
@@ -20845,6 +21722,7 @@
     {
       "id": "water_heater",
       "en": "water heater",
+      "pt": "aquecedor de água",
       "ru": "водонагреватель",
       "ru_acc": "водонагрева́тель",
       "translit": "vodonagrevátel'",
@@ -20867,6 +21745,7 @@
     {
       "id": "watering_can",
       "en": "watering can",
+      "pt": "regador",
       "ru": "лейка",
       "ru_acc": "ле́йка",
       "translit": "léyka",
@@ -20889,6 +21768,7 @@
     {
       "id": "weather_vane",
       "en": "weather vane",
+      "pt": "cata-vento",
       "ru": "флюгер",
       "ru_acc": "флю́гер",
       "translit": "flyúger",
@@ -20911,6 +21791,7 @@
     {
       "id": "wetsuit",
       "en": "wetsuit",
+      "pt": "roupa de mergulho",
       "ru": "гидрокостюм",
       "ru_acc": "гидрокостю́м",
       "translit": "gidrokostyúm",
@@ -20933,6 +21814,7 @@
     {
       "id": "whale",
       "en": "whale",
+      "pt": "baleia",
       "ru": "кит",
       "ru_acc": "ки́т",
       "translit": "kít",
@@ -20955,6 +21837,7 @@
     {
       "id": "wheelbarrow",
       "en": "wheelbarrow",
+      "pt": "carrinho de mão",
       "ru": "тачка",
       "ru_acc": "та́чка",
       "translit": "táchka",
@@ -20977,6 +21860,7 @@
     {
       "id": "whoopee_cushion",
       "en": "whoopee cushion",
+      "pt": "almofada de peido",
       "ru": "подушка-пердушка",
       "ru_acc": "поду́шка-перду́шка",
       "translit": "podúshka-perdúshka",
@@ -20999,6 +21883,7 @@
     {
       "id": "wig",
       "en": "wig",
+      "pt": "peruca",
       "ru": "парик",
       "ru_acc": "пари́к",
       "translit": "parík",
@@ -21021,6 +21906,7 @@
     {
       "id": "willow",
       "en": "willow",
+      "pt": "salgueiro",
       "ru": "ива",
       "ru_acc": "и́ва",
       "translit": "íva",
@@ -21043,6 +21929,7 @@
     {
       "id": "windowsill",
       "en": "windowsill",
+      "pt": "parapeito",
       "ru": "подоконник",
       "ru_acc": "подоко́нник",
       "translit": "podokónnik",
@@ -21065,6 +21952,7 @@
     {
       "id": "woodpecker",
       "en": "woodpecker",
+      "pt": "pica-pau",
       "ru": "дятел",
       "ru_acc": "дя́тел",
       "translit": "dyátel",
@@ -21087,6 +21975,7 @@
     {
       "id": "workbench",
       "en": "workbench",
+      "pt": "bancada",
       "ru": "верстак",
       "ru_acc": "верста́к",
       "translit": "versták",
@@ -21109,6 +21998,7 @@
     {
       "id": "wrist",
       "en": "wrist",
+      "pt": "punho",
       "ru": "запястье",
       "ru_acc": "запя́стье",
       "translit": "zapyást'ye",
@@ -21131,6 +22021,7 @@
     {
       "id": "xylophone",
       "en": "xylophone",
+      "pt": "xilofone",
       "ru": "ксилофон",
       "ru_acc": "ксилофо́н",
       "translit": "ksilofón",
@@ -21153,6 +22044,7 @@
     {
       "id": "yak",
       "en": "yak",
+      "pt": "iaque",
       "ru": "як",
       "ru_acc": "я́к",
       "translit": "yák",
@@ -21175,6 +22067,7 @@
     {
       "id": "yolk",
       "en": "yolk",
+      "pt": "gema",
       "ru": "желток",
       "ru_acc": "желто́к",
       "translit": "zheltók",
