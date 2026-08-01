@@ -1,0 +1,144 @@
+# en	ru	ru_acc	gender	category
+car	машина	маши́на	f	veiculos
+bus	автобус	авто́бус	m	veiculos
+trolleybus	троллейбус	тролле́йбус	m	veiculos
+tram	трамвай	трамва́й	m	veiculos
+train	поезд	по́езд	m	veiculos
+subway	метро	метро́	n	veiculos
+truck	грузовик	грузови́к	m	veiculos
+taxi	такси	такси́	n	veiculos
+motorcycle	мотоцикл	мотоци́кл	m	veiculos
+scooter	самокат	самока́т	m	veiculos
+airplane	самолёт	самолёт	m	veiculos
+helicopter	вертолёт	вертолёт	m	veiculos
+rocket	ракета	раке́та	f	veiculos
+ship	корабль	кора́бль	m	veiculos
+boat	лодка	ло́дка	f	veiculos
+satellite	спутник	спу́тник	m	veiculos
+wheel	колесо	колесо́	n	veiculos
+tire	шина	ши́на	f	veiculos
+steering wheel	руль	ру́ль	m	veiculos
+engine	двигатель	дви́гатель	m	veiculos
+street	улица	у́лица	f	cidade
+road	дорога	доро́га	f	cidade
+sidewalk	тротуар	тротуа́р	m	cidade
+crosswalk	пешеходный переход	пешехо́дный перехо́д	m	cidade
+traffic light	светофор	светофо́р	m	cidade
+road sign	дорожный знак	доро́жный зна́к	m	cidade
+bridge	мост	мо́ст	m	cidade
+tunnel	туннель	тунне́ль	m	cidade
+building	здание	зда́ние	n	cidade
+house	дом	до́м	m	cidade
+skyscraper	небоскрёб	небоскрёб	m	cidade
+church	церковь	це́рковь	f	cidade
+school	школа	шко́ла	f	cidade
+university	университет	университе́т	m	cidade
+hospital	больница	больни́ца	f	cidade
+store	магазин	магази́н	m	cidade
+market	рынок	ры́нок	m	cidade
+restaurant	ресторан	рестора́н	m	cidade
+cafe	кафе	кафе́	n	cidade
+hotel	гостиница	гости́ница	f	cidade
+museum	музей	музе́й	m	cidade
+theater	театр	теа́тр	m	cidade
+library	библиотека	библиоте́ка	f	cidade
+bank	банк	ба́нк	m	cidade
+post office	почта	по́чта	f	cidade
+pharmacy	аптека	апте́ка	f	cidade
+park	парк	па́рк	m	cidade
+square	площадь	пло́щадь	f	cidade
+stadium	стадион	стадио́н	m	cidade
+airport	аэропорт	аэропо́рт	m	cidade
+station	вокзал	вокза́л	m	cidade
+bus stop	остановка	остано́вка	f	cidade
+parking lot	парковка	парко́вка	f	cidade
+bench in park	скамья	скамья́	f	cidade
+streetlight	фонарный столб	фона́рный сто́лб	m	cidade
+mailbox	почтовый ящик	почто́вый я́щик	m	cidade
+tree	дерево	де́рево	n	natureza
+bush	куст	ку́ст	m	natureza
+grass	трава	трава́	f	natureza
+flower	цветок	цвето́к	m	natureza
+leaf	лист дерева	ли́ст де́рева	m	natureza
+branch	ветка	ве́тка	f	natureza
+root	корень	ко́рень	m	natureza
+seed	семя	се́мя	n	natureza
+birch	берёза	берёза	f	natureza
+oak	дуб	ду́б	m	natureza
+pine	сосна	сосна́	f	natureza
+rose	роза	ро́за	f	natureza
+tulip	тюльпан	тюльпа́н	m	natureza
+sunflower	подсолнух	подсо́лнух	m	natureza
+cactus	кактус	ка́ктус	m	natureza
+forest	лес	ле́с	m	natureza
+field	поле	по́ле	n	natureza
+mountain	гора	гора́	f	natureza
+hill	холм	хо́лм	m	natureza
+river	река	река́	f	natureza
+lake	озеро	о́зеро	n	natureza
+sea	море	мо́ре	n	natureza
+ocean	океан	океа́н	m	natureza
+beach	пляж	пля́ж	m	natureza
+sand	песок	песо́к	m	natureza
+stone	камень	ка́мень	m	natureza
+earth	земля	земля́	f	natureza
+sky	небо	не́бо	n	natureza
+sun	солнце	со́лнце	n	natureza
+moon	луна	луна́	f	natureza
+star	звезда	звезда́	f	natureza
+cloud	облако	о́блако	n	natureza
+rain	дождь	до́ждь	m	natureza
+snow	снег	сне́г	m	natureza
+ice	лёд	лёд	m	natureza
+wind	ветер	ве́тер	m	natureza
+fog	туман	тума́н	m	natureza
+rainbow	радуга	ра́дуга	f	natureza
+fire	огонь	ого́нь	m	natureza
+smoke	дым	ды́м	m	natureza
+dog	собака	соба́ка	f	animais
+cat	кошка	ко́шка	f	animais
+puppy	щенок	щено́к	m	animais
+kitten	котёнок	котёнок	m	animais
+horse	лошадь	ло́шадь	f	animais
+cow	корова	коро́ва	f	animais
+pig	свинья	свинья́	f	animais
+sheep	овца	овца́	f	animais
+goat	коза	коза́	f	animais
+rabbit	кролик	кро́лик	m	animais
+mouse animal	мышь	мы́шь	f	animais
+rat	крыса	кры́са	f	animais
+hamster	хомяк	хомя́к	m	animais
+squirrel	белка	бе́лка	f	animais
+fox	лиса	лиса́	f	animais
+wolf	волк	во́лк	m	animais
+bear	медведь	медве́дь	m	animais
+deer	олень	оле́нь	m	animais
+elephant	слон	сло́н	m	animais
+lion	лев	ле́в	m	animais
+tiger	тигр	ти́гр	m	animais
+monkey	обезьяна	обезья́на	f	animais
+giraffe	жираф	жира́ф	m	animais
+zebra	зебра	зе́бра	f	animais
+bird	птица	пти́ца	f	animais
+pigeon	голубь	го́лубь	m	animais
+sparrow	воробей	воробе́й	m	animais
+crow	ворона	воро́на	f	animais
+duck	утка	у́тка	f	animais
+goose	гусь	гу́сь	m	animais
+rooster	петух	пету́х	m	animais
+owl	сова	сова́	f	animais
+eagle	орёл	орёл	m	animais
+penguin	пингвин	пингви́н	m	animais
+frog	лягушка	лягу́шка	f	animais
+snake	змея	змея́	f	animais
+lizard	ящерица	я́щерица	f	animais
+turtle	черепаха	черепа́ха	f	animais
+crocodile	крокодил	крокоди́л	m	animais
+butterfly	бабочка	ба́бочка	f	animais
+bee	пчела	пчела́	f	animais
+ant	муравей	мураве́й	m	animais
+spider	паук	пау́к	m	animais
+fly	муха	му́ха	f	animais
+mosquito	комар	кома́р	m	animais
+beetle	жук	жу́к	m	animais
+snail	улитка	ули́тка	f	animais

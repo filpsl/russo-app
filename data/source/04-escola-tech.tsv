@@ -1,0 +1,98 @@
+# en	ru	ru_acc	gender	category
+book	книга	кни́га	f	escola
+notebook	тетрадь	тетра́дь	f	escola
+textbook	учебник	уче́бник	m	escola
+dictionary	словарь	слова́рь	m	escola
+magazine	журнал	журна́л	m	escola
+newspaper	газета	газе́та	f	escola
+paper	бумага	бума́га	f	escola
+sheet of paper	лист	ли́ст	m	escola
+page	страница	страни́ца	f	escola
+pen	ручка	ру́чка	f	escola
+pencil	карандаш	каранда́ш	m	escola
+marker	маркер	ма́ркер	m	escola
+highlighter	текстовыделитель	текстовыдели́тель	m	escola
+eraser	ластик	ла́стик	m	escola
+pencil sharpener	точилка	точи́лка	f	escola
+ruler	линейка	лине́йка	f	escola
+compass	циркуль	ци́ркуль	m	escola
+protractor	транспортир	транспорти́р	m	escola
+calculator	калькулятор	калькуля́тор	m	escola
+glue	клей	кле́й	m	escola
+tape	скотч	ско́тч	m	escola
+stapler	степлер	сте́плер	m	escola
+paper clip	скрепка	скре́пка	f	escola
+folder	папка	па́пка	f	escola
+envelope	конверт	конве́рт	m	escola
+stamp	марка	ма́рка	f	escola
+map	карта	ка́рта	f	escola
+globe	глобус	гло́бус	m	escola
+blackboard	доска	доска́	f	escola
+chalk	мел	ме́л	m	escola
+briefcase	портфель	портфе́ль	m	escola
+pencil case	пенал	пена́л	m	escola
+diary	дневник	дневни́к	m	escola
+computer	компьютер	компью́тер	m	tech
+laptop	ноутбук	ноутбу́к	m	tech
+monitor	монитор	монито́р	m	tech
+screen	экран	экра́н	m	tech
+keyboard	клавиатура	клавиату́ра	f	tech
+mouse	мышь	мы́шь	f	tech
+printer	принтер	при́нтер	m	tech
+scanner	сканер	ска́нер	m	tech
+telephone	телефон	телефо́н	m	tech
+smartphone	смартфон	смартфо́н	m	tech
+tablet	планшет	планше́т	m	tech
+charger	зарядка	заря́дка	f	tech
+battery	батарейка	батаре́йка	f	tech
+headphones	наушники	нау́шники	pl	tech
+speaker	колонка	коло́нка	f	tech
+microphone	микрофон	микрофо́н	m	tech
+camera	фотоаппарат	фотоаппара́т	m	tech
+video camera	видеокамера	видеока́мера	f	tech
+television	телевизор	телеви́зор	m	tech
+remote control	пульт	пу́льт	m	tech
+radio	радио	ра́дио	n	tech
+router	роутер	ро́утер	m	tech
+flash drive	флешка	фле́шка	f	tech
+cable	кабель	ка́бель	m	tech
+adapter	адаптер	ада́птер	m	tech
+drone	дрон	дро́н	m	tech
+robot	робот	ро́бот	m	tech
+hammer	молоток	молото́к	m	ferramentas
+metal nail	гвоздь	гво́здь	m	ferramentas
+screw	шуруп	шуру́п	m	ferramentas
+screwdriver	отвёртка	отвёртка	f	ferramentas
+wrench	гаечный ключ	га́ечный клю́ч	m	ferramentas
+pliers	плоскогубцы	плоскогу́бцы	pl	ferramentas
+saw	пила	пила́	f	ferramentas
+drill	дрель	дре́ль	f	ferramentas
+axe	топор	топо́р	m	ferramentas
+shovel	лопата	лопа́та	f	ferramentas
+rake	грабли	гра́бли	pl	ferramentas
+tape measure	рулетка	руле́тка	f	ferramentas
+level	уровень	у́ровень	m	ferramentas
+toolbox	ящик для инструментов	я́щик для инструме́нтов	m	ferramentas
+ladder	стремянка	стремя́нка	f	ferramentas
+paintbrush	кисть	ки́сть	f	ferramentas
+paint	краска	кра́ска	f	ferramentas
+guitar	гитара	гита́ра	f	musica
+piano	пианино	пиани́но	n	musica
+violin	скрипка	скри́пка	f	musica
+drum	барабан	бараба́н	m	musica
+flute	флейта	фле́йта	f	musica
+trumpet	труба	труба́	f	musica
+accordion	гармонь	гармо́нь	f	musica
+balalaika	балалайка	балала́йка	f	musica
+saxophone	саксофон	саксофо́н	m	musica
+bicycle	велосипед	велосипе́д	m	esporte
+skateboard	скейтборд	скейтбо́рд	m	esporte
+skis	лыжи	лы́жи	pl	esporte
+skates	коньки	коньки́	pl	esporte
+racket	ракетка	раке́тка	f	esporte
+dumbbell	гантель	ганте́ль	f	esporte
+jump rope	скакалка	скака́лка	f	esporte
+tent	палатка	пала́тка	f	esporte
+sleeping bag	спальный мешок	спа́льный мешо́к	m	esporte
+fishing rod	удочка	у́дочка	f	esporte
+binoculars	бинокль	бино́кль	m	esporte

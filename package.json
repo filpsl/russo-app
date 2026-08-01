@@ -1,0 +1,15 @@
+{
+  "name": "russo-app-data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Base de dados de objetos PT/EN->RU com embeddings CLIP para reconhecimento visual offline",
+  "scripts": {
+    "build:dict": "node scripts/build-dictionary.mjs",
+    "build:embeddings": "node scripts/build-embeddings.mjs",
+    "build": "npm run build:dict && npm run build:embeddings"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.7.6"
+  }
+}

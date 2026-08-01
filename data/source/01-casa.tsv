@@ -1,0 +1,149 @@
+# en	ru	ru_acc	gender	category
+# gender: m=masculino f=feminino n=neutro pl=pluralia tantum (só plural)
+door	дверь	две́рь	f	casa
+window	окно	окно́	n	casa
+wall	стена	стена́	f	casa
+floor	пол	по́л	m	casa
+ceiling	потолок	потоло́к	m	casa
+roof	крыша	кры́ша	f	casa
+stairs	лестница	ле́стница	f	casa
+step	ступенька	ступе́нька	f	casa
+room	комната	ко́мната	f	casa
+kitchen	кухня	ку́хня	f	casa
+bathroom	ванная	ва́нная	f	casa
+bedroom	спальня	спа́льня	f	casa
+living room	гостиная	гости́ная	f	casa
+corridor	коридор	коридо́р	m	casa
+balcony	балкон	балко́н	m	casa
+attic	чердак	черда́к	m	casa
+basement	подвал	подва́л	m	casa
+elevator	лифт	ли́фт	m	casa
+gate	ворота	воро́та	pl	casa
+fence	забор	забо́р	m	casa
+garage	гараж	гара́ж	m	casa
+garden	сад	са́д	m	casa
+yard	двор	дво́р	m	casa
+chimney	труба	труба́	f	casa
+fireplace	камин	ками́н	m	casa
+table	стол	сто́л	m	moveis
+desk	письменный стол	пи́сьменный сто́л	m	moveis
+chair	стул	сту́л	m	moveis
+armchair	кресло	кре́сло	n	moveis
+sofa	диван	дива́н	m	moveis
+stool	табурет	табуре́т	m	moveis
+bench	скамейка	скаме́йка	f	moveis
+bed	кровать	крова́ть	f	moveis
+bunk bed	двухъярусная кровать	двухъя́русная крова́ть	f	moveis
+crib	колыбель	колыбе́ль	f	moveis
+shelf	полка	по́лка	f	moveis
+bookshelf	книжная полка	кни́жная по́лка	f	moveis
+bookcase	книжный шкаф	кни́жный шка́ф	m	moveis
+wardrobe	шкаф	шка́ф	m	moveis
+closet	гардероб	гардеро́б	m	moveis
+drawer	ящик	я́щик	m	moveis
+chest of drawers	комод	комо́д	m	moveis
+nightstand	тумбочка	ту́мбочка	f	moveis
+coffee table	журнальный столик	журна́льный сто́лик	m	moveis
+mirror	зеркало	зе́ркало	n	moveis
+carpet	ковёр	ковёр	m	moveis
+rug	коврик	ко́врик	m	moveis
+curtain	штора	што́ра	f	moveis
+blinds	жалюзи	жалюзи́	pl	moveis
+lamp	лампа	ла́мпа	f	iluminacao
+floor lamp	торшер	торше́р	m	iluminacao
+chandelier	люстра	лю́стра	f	iluminacao
+light bulb	лампочка	ла́мпочка	f	iluminacao
+candle	свеча	свеча́	f	iluminacao
+candlestick	подсвечник	подсве́чник	m	iluminacao
+lantern	фонарь	фона́рь	m	iluminacao
+flashlight	фонарик	фона́рик	m	iluminacao
+switch	выключатель	выключа́тель	m	casa
+socket	розетка	розе́тка	f	casa
+plug	вилка	ви́лка	f	casa
+wire	провод	про́вод	m	casa
+extension cord	удлинитель	удлини́тель	m	casa
+key	ключ	клю́ч	m	casa
+lock	замок	замо́к	m	casa
+handle	ручка	ру́чка	f	casa
+doorbell	звонок	звоно́к	m	casa
+peephole	глазок	глазо́к	m	casa
+clock	часы	часы́	pl	casa
+alarm clock	будильник	буди́льник	m	casa
+picture	картина	карти́на	f	decoracao
+poster	плакат	плака́т	m	decoracao
+photograph	фотография	фотогра́фия	f	decoracao
+frame	рамка	ра́мка	f	decoracao
+vase	ваза	ва́за	f	decoracao
+flowerpot	горшок	горшо́к	m	decoracao
+statue	статуя	ста́туя	f	decoracao
+aquarium	аквариум	аква́риум	m	decoracao
+pillow	подушка	поду́шка	f	cama
+blanket	одеяло	одея́ло	n	cama
+sheet	простыня	простыня́	f	cama
+mattress	матрас	матра́с	m	cama
+bedspread	покрывало	покрыва́ло	n	cama
+towel	полотенце	полоте́нце	n	banheiro
+bathtub	ванна	ва́нна	f	banheiro
+shower	душ	ду́ш	m	banheiro
+sink	раковина	ра́ковина	f	banheiro
+toilet	туалет	туале́т	m	banheiro
+faucet	кран	кра́н	m	banheiro
+soap	мыло	мы́ло	n	banheiro
+shampoo	шампунь	шампу́нь	m	banheiro
+toothbrush	зубная щётка	зубна́я щётка	f	banheiro
+toothpaste	зубная паста	зубна́я па́ста	f	banheiro
+comb	расчёска	расчёска	f	banheiro
+hairbrush	щётка для волос	щётка для воло́с	f	banheiro
+razor	бритва	бри́тва	f	banheiro
+hair dryer	фен	фе́н	m	banheiro
+scale	весы	весы́	pl	banheiro
+toilet paper	туалетная бумага	туале́тная бума́га	f	banheiro
+trash can	мусорное ведро	му́сорное ведро́	n	limpeza
+broom	метла	метла́	f	limpeza
+dustpan	совок	сово́к	m	limpeza
+mop	швабра	шва́бра	f	limpeza
+bucket	ведро	ведро́	n	limpeza
+sponge	губка	гу́бка	f	limpeza
+rag	тряпка	тря́пка	f	limpeza
+vacuum cleaner	пылесос	пылесо́с	m	limpeza
+washing machine	стиральная машина	стира́льная маши́на	f	limpeza
+dishwasher	посудомоечная машина	посудомо́ечная маши́на	f	limpeza
+iron	утюг	утю́г	m	limpeza
+ironing board	гладильная доска	глади́льная доска́	f	limpeza
+clothespin	прищепка	прище́пка	f	limpeza
+detergent	моющее средство	мо́ющее сре́дство	n	limpeza
+fan	вентилятор	вентиля́тор	m	casa
+heater	обогреватель	обогрева́тель	m	casa
+air conditioner	кондиционер	кондиционе́р	m	casa
+radiator	батарея	батаре́я	f	casa
+thermometer	термометр	термо́метр	m	casa
+umbrella	зонт	зо́нт	m	objetos
+bag	сумка	су́мка	f	objetos
+backpack	рюкзак	рюкза́к	m	objetos
+suitcase	чемодан	чемода́н	m	objetos
+box	коробка	коро́бка	f	objetos
+basket	корзина	корзи́на	f	objetos
+jar	банка	ба́нка	f	objetos
+bottle	бутылка	буты́лка	f	objetos
+can	консервная банка	консе́рвная ба́нка	f	objetos
+rope	верёвка	верёвка	f	objetos
+chain	цепь	це́пь	f	objetos
+wallet	кошелёк	кошелёк	m	objetos
+purse	сумочка	су́мочка	f	objetos
+money	деньги	де́ньги	pl	objetos
+coin	монета	моне́та	f	objetos
+banknote	банкнота	банкно́та	f	objetos
+credit card	кредитная карта	креди́тная ка́рта	f	objetos
+ticket	билет	биле́т	m	objetos
+gift	подарок	пода́рок	m	objetos
+balloon	воздушный шар	возду́шный ша́р	m	objetos
+toy	игрушка	игру́шка	f	brinquedos
+doll	кукла	ку́кла	f	brinquedos
+teddy bear	плюшевый мишка	плю́шевый ми́шка	m	brinquedos
+ball	мяч	мя́ч	m	brinquedos
+kite	воздушный змей	возду́шный зме́й	m	brinquedos
+puzzle	пазл	па́зл	m	brinquedos
+board game	настольная игра	насто́льная игра́	f	brinquedos
+dice	кубик	ку́бик	m	brinquedos
+playing cards	игральные карты	игра́льные ка́рты	pl	brinquedos
+chess	шахматы	ша́хматы	pl	brinquedos

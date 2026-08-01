@@ -1,0 +1,139 @@
+# en	ru	ru_acc	gender	category
+plate	тарелка	таре́лка	f	cozinha
+bowl	миска	ми́ска	f	cozinha
+cup	чашка	ча́шка	f	cozinha
+mug	кружка	кру́жка	f	cozinha
+glass	стакан	стака́н	m	cozinha
+wine glass	бокал	бока́л	m	cozinha
+saucer	блюдце	блю́дце	n	cozinha
+fork	вилка	ви́лка	f	cozinha
+knife	нож	но́ж	m	cozinha
+spoon	ложка	ло́жка	f	cozinha
+teaspoon	чайная ложка	ча́йная ло́жка	f	cozinha
+chopsticks	палочки	па́лочки	pl	cozinha
+pot	кастрюля	кастрю́ля	f	cozinha
+frying pan	сковорода	сковорода́	f	cozinha
+kettle	чайник	ча́йник	m	cozinha
+teapot	заварочный чайник	зава́рочный ча́йник	m	cozinha
+lid	крышка	кры́шка	f	cozinha
+tray	поднос	подно́с	m	cozinha
+cutting board	разделочная доска	разде́лочная доска́	f	cozinha
+grater	тёрка	тёрка	f	cozinha
+whisk	венчик	ве́нчик	m	cozinha
+ladle	половник	поло́вник	m	cozinha
+spatula	лопатка	лопа́тка	f	cozinha
+colander	дуршлаг	дуршла́г	m	cozinha
+can opener	консервный нож	консе́рвный но́ж	m	cozinha
+corkscrew	штопор	што́пор	m	cozinha
+rolling pin	скалка	ска́лка	f	cozinha
+refrigerator	холодильник	холоди́льник	m	cozinha
+freezer	морозильник	морози́льник	m	cozinha
+stove	плита	плита́	f	cozinha
+oven	духовка	духо́вка	f	cozinha
+microwave	микроволновка	микроволно́вка	f	cozinha
+toaster	тостер	то́стер	m	cozinha
+blender	блендер	бле́ндер	m	cozinha
+mixer	миксер	ми́ксер	m	cozinha
+coffee maker	кофеварка	кофева́рка	f	cozinha
+juicer	соковыжималка	соковыжима́лка	f	cozinha
+napkin	салфетка	салфе́тка	f	cozinha
+tablecloth	скатерть	ска́терть	f	cozinha
+apron	фартук	фа́ртук	m	cozinha
+oven mitt	прихватка	прихва́тка	f	cozinha
+salt shaker	солонка	соло́нка	f	cozinha
+straw	соломинка	соло́минка	f	cozinha
+bread	хлеб	хле́б	m	comida
+loaf	батон	бато́н	m	comida
+roll	булочка	бу́лочка	f	comida
+butter	масло	ма́сло	n	comida
+cheese	сыр	сы́р	m	comida
+egg	яйцо	яйцо́	n	comida
+milk	молоко	молоко́	n	comida
+yogurt	йогурт	йо́гурт	m	comida
+cream	сливки	сли́вки	pl	comida
+sour cream	сметана	смета́на	f	comida
+cottage cheese	творог	творо́г	m	comida
+meat	мясо	мя́со	n	comida
+beef	говядина	говя́дина	f	comida
+pork	свинина	свини́на	f	comida
+chicken	курица	ку́рица	f	comida
+fish	рыба	ры́ба	f	comida
+sausage	колбаса	колбаса́	f	comida
+ham	ветчина	ветчина́	f	comida
+bacon	бекон	беко́н	m	comida
+soup	суп	су́п	m	comida
+salad	салат	сала́т	m	comida
+sandwich	бутерброд	бутербро́д	m	comida
+pizza	пицца	пи́цца	f	comida
+pasta	макароны	макаро́ны	pl	comida
+rice	рис	ри́с	m	comida
+buckwheat	гречка	гре́чка	f	comida
+potato	картофель	карто́фель	m	comida
+porridge	каша	ка́ша	f	comida
+pancake	блин	бли́н	m	comida
+dumpling	пельмень	пельме́нь	m	comida
+pie	пирог	пиро́г	m	comida
+cake	торт	то́рт	m	comida
+cookie	печенье	пече́нье	n	comida
+candy	конфета	конфе́та	f	comida
+chocolate	шоколад	шокола́д	m	comida
+ice cream	мороженое	моро́женое	n	comida
+jam	варенье	варе́нье	n	comida
+honey	мёд	мёд	m	comida
+sugar	сахар	са́хар	m	comida
+salt	соль	со́ль	f	comida
+pepper	перец	пе́рец	m	comida
+oil	масло	ма́сло	n	comida
+vinegar	уксус	у́ксус	m	comida
+flour	мука	мука́	f	comida
+apple	яблоко	я́блоко	n	frutas
+pear	груша	гру́ша	f	frutas
+banana	банан	бана́н	m	frutas
+orange	апельсин	апельси́н	m	frutas
+tangerine	мандарин	мандари́н	m	frutas
+lemon	лимон	лимо́н	m	frutas
+lime	лайм	ла́йм	m	frutas
+grape	виноград	виногра́д	m	frutas
+strawberry	клубника	клубни́ка	f	frutas
+raspberry	малина	мали́на	f	frutas
+blueberry	черника	черни́ка	f	frutas
+cherry	вишня	ви́шня	f	frutas
+peach	персик	пе́рсик	m	frutas
+apricot	абрикос	абрико́с	m	frutas
+plum	слива	сли́ва	f	frutas
+watermelon	арбуз	арбу́з	m	frutas
+melon	дыня	ды́ня	f	frutas
+pineapple	ананас	анана́с	m	frutas
+mango	манго	ма́нго	n	frutas
+avocado	авокадо	авока́до	n	frutas
+kiwi	киви	ки́ви	n	frutas
+coconut	кокос	коко́с	m	frutas
+tomato	помидор	помидо́р	m	legumes
+cucumber	огурец	огуре́ц	m	legumes
+carrot	морковь	морко́вь	f	legumes
+onion	лук	лу́к	m	legumes
+garlic	чеснок	чесно́к	m	legumes
+cabbage	капуста	капу́ста	f	legumes
+beet	свёкла	свёкла	f	legumes
+pumpkin	тыква	ты́ква	f	legumes
+zucchini	кабачок	кабачо́к	m	legumes
+eggplant	баклажан	баклажа́н	m	legumes
+bell pepper	болгарский перец	болга́рский пе́рец	m	legumes
+broccoli	брокколи	бро́кколи	f	legumes
+lettuce	салат	сала́т	m	legumes
+spinach	шпинат	шпина́т	m	legumes
+mushroom	гриб	гри́б	m	legumes
+corn	кукуруза	кукуру́за	f	legumes
+pea	горох	горо́х	m	legumes
+bean	фасоль	фасо́ль	f	legumes
+nut	орех	оре́х	m	legumes
+water	вода	вода́	f	bebidas
+tea	чай	ча́й	m	bebidas
+coffee	кофе	ко́фе	m	bebidas
+juice	сок	со́к	m	bebidas
+soda	газировка	газиро́вка	f	bebidas
+beer	пиво	пи́во	n	bebidas
+wine	вино	вино́	n	bebidas
+vodka	водка	во́дка	f	bebidas
+kvass	квас	ква́с	m	bebidas
+compote	компот	компо́т	m	bebidas
