@@ -100,19 +100,53 @@ multiplicação de matriz final, que é irrisória.
 - **Cobertura é de 612 objetos**, não das milhares que uma casa qualquer pode
   ter. Ver abaixo.
 
-## Expandir a cobertura
+## Expansão automática
 
-As 612 entradas atuais foram escritas e conferidas à mão: tonicidade, gênero e
-forma do nominativo estão corretos. Esse é o limite prático do que dá pra
-verificar manualmente.
+```bash
+node scripts/expand/collect-concepts.mjs    # lista de conceitos candidatos
+node scripts/expand/build-expansion.mjs     # -> data/source/90-wiktionary.tsv
+npm run build
+```
 
-Para chegar a milhares, o caminho é puxar rótulos do **Wikidata** (tem label em
-russo para quase todo conceito, licença livre) ou do **Wiktionary** (tem
-tonicidade, mas o parsing é chato), cruzando com uma lista de classes visuais
-tipo Open Images. O gargalo não é o volume de palavras — é garantir tonicidade e
-gênero corretos, porque um app de estudo que ensina a sílaba tônica errada é
-pior que um app com menos palavras.
+Os conceitos vêm do **THINGS** (1.854 substantivos concretos e fotografáveis,
+escolhidos por consistência de nomeação humana) e do **Open Images**. As
+traduções vêm do Wiktionary em inglês, com **duas consultas por palavra**:
 
-Sugestão: manter os TSV curados como núcleo confiável e marcar as entradas
-importadas com um campo `verified: false`, exibindo-as de forma diferente no app
-até serem revisadas.
+1. página em inglês → tradução russa e gênero, em `{{t+|ru|стул|m}}`
+2. página em russo → forma com tonicidade, em `{{ru-IPA|окно́}}`
+
+A segunda não é opcional: a tabela de traduções marca acento de forma
+inconsistente (`подушка` vem acentuada, `стул` não). Monossílabos são acentuados
+automaticamente, já que a tônica é inequívoca.
+
+As respostas ficam em `.cache/wiktionary/`, então repetir a execução não gera
+tráfego. A API anônima limita a taxa: uma requisição por segundo passa, mais que
+isso volta 429 — o script já recua e tenta de novo.
+
+### Dois níveis de confiança
+
+A coluna `source` do TSV separa o que é confiável do que não é:
+
+| valor | significado |
+| --- | --- |
+| `manual` | escrito e conferido à mão |
+| `wiktionary` | verbete com **um sentido só** — desambiguação não podia falhar |
+| `wiktionary-amb` | verbete com vários sentidos — pode ter pego a acepção errada |
+
+`wiktionary-amb` fica **fora do build por padrão**; use `--incluir-ambiguos`
+para somá-las. O motivo é concreto: `antenna` traz `ус`, que é antena de inseto,
+e `pipe` traz `свирель`, que é a flauta.
+
+Amostragem manual mediu **~90% de acerto no nível `wiktionary`**, com os erros
+restantes sendo leves (gênero de estrangeirismo, sentido um pouco largo) em vez
+de palavra trocada. Toda entrada importada sai com `verified: false` no JSON — o
+app deve exibi-las de forma distinta até serem revisadas.
+
+### Por que tanta coisa é descartada
+
+Dos 1.583 candidatos, 786 sobrevivem à validação. Os descartes maiores são
+palavras russas compostas (221 — não têm página própria para consultar a
+tonicidade), duplicatas de uma palavra russa já usada (93) e traduções que não
+são substantivo (84, como `boxer shorts` → `семейные`, que é adjetivo). Preferir
+o descarte é intencional: dado errado num app de estudo custa mais caro que dado
+ausente.

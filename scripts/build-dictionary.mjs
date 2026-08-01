@@ -13,6 +13,9 @@ const dirSaida = join(raiz, 'dist');
 
 const GENEROS = new Set(['m', 'f', 'n', 'pl']);
 
+// node scripts/build-dictionary.mjs --incluir-ambiguos
+const INCLUIR_AMBIGUOS = process.argv.includes('--incluir-ambiguos');
+
 // Ensemble de prompts: a média dos embeddings destes moldes é mais robusta que
 // um texto único. Custo zero em runtime — roda só na geração dos vetores.
 const MOLDES_PROMPT = [
@@ -42,16 +45,24 @@ function validar(linhas) {
   const erros = [];
   const vistosEn = new Map();
   const entradas = [];
+  let ignorados = 0;
 
   for (const { arquivo, numero, campos } of linhas) {
     const local = `${arquivo}:${numero}`;
 
-    if (campos.length !== 5) {
-      erros.push(`${local} — esperava 5 colunas, achei ${campos.length}`);
+    if (campos.length < 5 || campos.length > 6) {
+      erros.push(`${local} — esperava 5 ou 6 colunas, achei ${campos.length}`);
       continue;
     }
 
-    const [en, ru, ruAcc, genero, categoria] = campos.map((c) => c.trim());
+    const [en, ru, ruAcc, genero, categoria, origem = 'manual'] = campos.map((c) => c.trim());
+
+    // Entradas de verbete com vários sentidos podem ter pego a acepção errada
+    // (antenna -> ус, que é antena de inseto). Ficam de fora por padrão.
+    if (origem === 'wiktionary-amb' && !INCLUIR_AMBIGUOS) {
+      ignorados++;
+      continue;
+    }
 
     if (!GENEROS.has(genero)) {
       erros.push(`${local} — gênero inválido "${genero}" (use m/f/n/pl)`);
@@ -81,6 +92,9 @@ function validar(linhas) {
       stress: indiceTonico(ruAcc),
       gender: genero,
       category: categoria,
+      source: origem,
+      // O app deve sinalizar visualmente o que não passou por revisão humana.
+      verified: origem === 'manual',
       // A frase pronta do exercício. Это não flexiona com o gênero do objeto,
       // então serve para qualquer entrada, inclusive as de plurale tantum.
       phrase: `Это ${ru}`,
@@ -89,11 +103,11 @@ function validar(linhas) {
     });
   }
 
-  return { entradas, erros };
+  return { entradas, erros, ignorados };
 }
 
 const linhas = await lerFontes();
-const { entradas, erros } = validar(linhas);
+const { entradas, erros, ignorados } = validar(linhas);
 
 if (erros.length) {
   console.error(`\n${erros.length} problema(s) encontrado(s):\n`);
@@ -118,6 +132,9 @@ const saida = {
 
 await writeFile(join(dirSaida, 'dictionary.json'), JSON.stringify(saida, null, 2) + '\n');
 
+const verificadas = entradas.filter((e) => e.verified).length;
 console.log(`✓ ${entradas.length} entradas em ${Object.keys(porCategoria).length} categorias`);
+console.log(`  ${verificadas} conferidas à mão, ${entradas.length - verificadas} importadas`);
+if (ignorados) console.log(`  ${ignorados} ambíguas fora (use --incluir-ambiguos para somar)`);
 console.log(`✓ ${entradas.length * MOLDES_PROMPT.length} prompts para gerar embeddings`);
 console.log('→ dist/dictionary.json');
